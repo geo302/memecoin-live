@@ -1,0 +1,1506 @@
+{
+ "updated": "2026-12-05T09:18:35-05:00",
+ "count": 300,
+ "lines": [
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "Fartcoin $1.532e-06 mc $153,270 liq $78,546 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $78,546 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "Base is for everyone $0.0001411 mc $141,101 liq $43,764 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $43,764 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "BENJI $0.0005758 mc $575,811 liq $160,021 5m +0.6% 1h -3.15% b/s1h 0/2 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -3.15% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 0/2 < 2x; 1h buys 0 < 25 | GATE F1 FAIL 5m +0.6% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $160,021 (need >=$30k); F4 FAIL buys/sells 0/2=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "CARV $0.0183 mc $2,288,649 liq $205,981 5m +1.02% 1h +4.39% b/s1h 91/65 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.39% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 91/65 < 2x | GATE F1 FAIL 5m +1.02% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $205,981 (need >=$30k); F4 FAIL buys/sells 91/65=1.40 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "cbXRP $0.7327 mc $120,932,061 liq $424,972 5m +1.28% 1h +4.3% b/s1h 412/532 [Chain feed (wide) + DexScreener search + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.3% < +100%; buys/sells 412/532 < 2x | GATE F1 FAIL 5m +1.28% (need +50..+150); F2 PASS vol1h/liq 1.08 (need >=0.82); F3 PASS liq $424,972 (need >=$30k); F4 FAIL buys/sells 412/532=0.77 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "SOL $56.32 mc $19,501,480 liq $207,749 5m +0.7% 1h +4.78% b/s1h 700/812 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.78% < +100%; buys/sells 700/812 < 2x | GATE F1 FAIL 5m +0.7% (need +50..+150); F2 PASS vol1h/liq 0.98 (need >=0.82); F3 PASS liq $207,749 (need >=$30k); F4 FAIL buys/sells 700/812=0.86 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "CP $0.003896 mc $5,335,243 liq $97,961 5m +1.1% 1h +4.07% b/s1h 120/93 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.07% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 120/93 < 2x | GATE F1 FAIL 5m +1.1% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $97,961 (need >=$30k); F4 FAIL buys/sells 120/93=1.29 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "ZEN $3.018 mc $63,396,425 liq $536,008 5m +1.73% 1h +4.83% b/s1h 156/139 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.83% < +100%; vol1h/liq 0.10 < 0.6; buys/sells 156/139 < 2x | GATE F1 FAIL 5m +1.73% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $536,008 (need >=$30k); F4 FAIL buys/sells 156/139=1.12 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "eUSD $0.9998 mc $11,974,617 liq $66,573 5m +0.23% 1h +0.61% b/s1h 44/37 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.61% < +100%; vol1h/liq 0.10 < 0.6; buys/sells 44/37 < 2x | GATE F1 FAIL 5m +0.23% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $66,573 (need >=$30k); F4 FAIL buys/sells 44/37=1.19 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "XDP $0.01094 mc $10,941,920 liq $619,482 5m +0.11% 1h +1.09% b/s1h 1261/1256 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.09% < +100%; vol1h/liq 0.32 < 0.6; buys/sells 1261/1256 < 2x | GATE F1 FAIL 5m +0.11% (need +50..+150); F2 FAIL vol1h/liq 0.32 (need >=0.82); F3 PASS liq $619,482 (need >=$30k); F4 FAIL buys/sells 1261/1256=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "cbLTC $32.59 mc $2,219,061 liq $39,360 5m +1.12% 1h +3.81% b/s1h 50/71 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.81% < +100%; vol1h/liq 0.24 < 0.6; buys/sells 50/71 < 2x | GATE F1 FAIL 5m +1.12% (need +50..+150); F2 FAIL vol1h/liq 0.24 (need >=0.82); F3 PASS liq $39,360 (need >=$30k); F4 FAIL buys/sells 50/71=0.70 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "SOGNI $0.002917 mc $12,137,538 liq $528,965 5m +0% 1h +1.06% b/s1h 26/24 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.06% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 26/24 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $528,965 (need >=$30k); F4 FAIL buys/sells 26/24=1.08 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "MENTE $0.0153 mc $15,302,412 liq $92,341 5m +0.69% 1h +1.46% b/s1h 84/128 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.46% < +100%; vol1h/liq 0.07 < 0.6; buys/sells 84/128 < 2x | GATE F1 FAIL 5m +0.69% (need +50..+150); F2 FAIL vol1h/liq 0.07 (need >=0.82); F3 PASS liq $92,341 (need >=$30k); F4 FAIL buys/sells 84/128=0.66 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "cbADA $0.1176 mc $344,646 liq $10,408 5m +0% 1h +2.81% b/s1h 8/12 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.81% < +100%; vol1h/liq 0.07 < 0.6; buys/sells 8/12 < 2x; 1h buys 8 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.07 (need >=0.82); F3 FAIL liq $10,408 (need >=$30k); F4 FAIL buys/sells 8/12=0.67 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "cbZEC $802.8 mc $14,035,347 liq $297,633 5m +0% 1h +7.66% b/s1h 81/1 [Chain feed (wide) + DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +7.66% < +100%; vol1h/liq 0.10 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $297,633 (need >=$30k); F4 PASS buys/sells 81/1=81.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "USCR $0.003637 mc $36,379,168 liq $5,457,007 5m +0.68% 1h +3.14% b/s1h 17/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +3.14% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 17 < 25 | GATE F1 FAIL 5m +0.68% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $5,457,007 (need >=$30k); F4 PASS buys/sells 17/1=17.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "American Crypto Reserve $0.0006546 mc $6,546,463 liq $982,101 5m +0.17% 1h +2.61% b/s1h 15/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.05 < 0.6; 1h buys 15 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.05 (need >=0.82); F3 PASS liq $982,101 (need >=$30k); F4 PASS buys/sells 15/1=15.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "ACR $0.003327 mc $33,276,242 liq $4,991,568 5m +0.17% 1h +2.61% b/s1h 16/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 16 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $4,991,568 (need >=$30k); F4 PASS buys/sells 16/1=16.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "USIO $0.001229 mc $12,291,247 liq $1,843,819 5m +0.17% 1h +2.61% b/s1h 16/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 16 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $1,843,819 (need >=$30k); F4 PASS buys/sells 16/1=16.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "AMDc $445.5 mc $526,519 liq $23,070 5m +0% 1h +1.15% b/s1h 21/1 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.15% < +100%; vol1h/liq 0.02 < 0.6; 1h buys 21 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 FAIL liq $23,070 (need >=$30k); F4 PASS buys/sells 21/1=21.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "DIEM $1886 mc $70,150,957 liq $248,489 5m +1.67% 1h +8.59% b/s1h 228/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +8.59% < +100%; vol1h/liq 0.28 < 0.6 | GATE F1 FAIL 5m +1.67% (need +50..+150); F2 FAIL vol1h/liq 0.28 (need >=0.82); F3 PASS liq $248,489 (need >=$30k); F4 PASS buys/sells 228/0=228.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "TSLAc $406.4 mc $2,482,775 liq $44,326 5m +0.03% 1h +0.72% b/s1h 23/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.72% < +100%; vol1h/liq 0.02 < 0.6; 1h buys 23 < 25 | GATE F1 FAIL 5m +0.03% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $44,326 (need >=$30k); F4 PASS buys/sells 23/0=23.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "AMZNc $252.1 mc $2,569,782 liq $28,192 5m +0% 1h +0.6% b/s1h 15/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.6% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 15 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $28,192 (need >=$30k); F4 PASS buys/sells 15/0=15.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.283e-05 mc $11,805 liq $15,788 5m +123% 1h +123% b/s1h 51/26 [Chain feed (wide) + GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.41 < 0.6; buys/sells 51/26 < 2x | GATE F1 PASS 5m +123% (need +50..+150); F2 FAIL vol1h/liq 0.41 (need >=0.82); F3 FAIL liq $15,788 (need >=$30k); F4 FAIL buys/sells 51/26=1.96 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.302e-05 mc $11,978 liq $15,756 5m +0% 1h +130% b/s1h 54/25 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.37 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.37 (need >=0.82); F3 FAIL liq $15,756 (need >=$30k); F4 PASS buys/sells 54/25=2.16 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.122e-05 mc $10,320 liq $14,651 5m +0% 1h +98.75% b/s1h 44/22 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +98.75% < +100%; vol1h/liq 0.33 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.33 (need >=0.82); F3 FAIL liq $14,651 (need >=$30k); F4 PASS buys/sells 44/22=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.278e-05 mc $11,759 liq $15,545 5m +0% 1h +130% b/s1h 54/28 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.40 < 0.6; buys/sells 54/28 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.40 (need >=0.82); F3 FAIL liq $15,545 (need >=$30k); F4 FAIL buys/sells 54/28=1.93 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.187e-05 mc $10,921 liq $15,066 5m +0% 1h +111% b/s1h 48/25 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.37 < 0.6; buys/sells 48/25 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.37 (need >=0.82); F3 FAIL liq $15,066 (need >=$30k); F4 FAIL buys/sells 48/25=1.92 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "SNDKB $1.134e-06 mc $6,352 liq $12,703 5m +0% 1h +0% b/s1h 2/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $12,703 (need >=$30k); F4 PASS buys/sells 2/1=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "P45BASE $1.288e-05 mc $12,888 liq $12,888 5m +0% 1h +0.78% b/s1h 2/2 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +0.78% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 2/2 < 2x; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $12,888 (need >=$30k); F4 FAIL buys/sells 2/2=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "VERDITUR $1.01e-07 mc $10,107 liq $10,107 5m +0% 1h -0.18% b/s1h 2/3 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h -0.18% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 2/3 < 2x; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $10,107 (need >=$30k); F4 FAIL buys/sells 2/3=0.67 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "summary: 148 addresses from {\"DexScreener latest profiles\": 0, \"DexScreener latest boosts\": 0, \"DexScreener top boosts\": 0, \"GeckoTerminal trending\": 40, \"GeckoTerminal new pools\": 40, \"DexScreener search\": 86, \"Chain feed (wide)\": 70, \"chain pools tracked\": 6000}, 148 priced, 61 hard-filtered, 0 honeypot-checked, 0 buys"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "F7",
+   "text": "summary: 0 checked (pass 0, fail 0, unknown 0), 0 fresh GoPlus fetches, 0 cached, 0 rate-capped"
+  },
+  {
+   "t": "2026-12-05T09:18:06-05:00",
+   "type": "SCOUT",
+   "text": "stats: round 2.8s, ledger lock held 0.41s, new pools first seen 0, 429s {}"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "HOPE $1.386e-05 mc $13,870 liq $10,680 5m +19.01% 1h +36.75% b/s1h 36/11 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +36.75% < +100%; vol1h/liq 0.24 < 0.6 | GATE F1 FAIL 5m +19.01% (need +50..+150); F2 FAIL vol1h/liq 0.24 (need >=0.82); F3 FAIL liq $10,680 (need >=$30k); F4 PASS buys/sells 36/11=3.27 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "SQT $0.004528 mc $905,660 liq $180,882 5m +1.28% 1h +41.44% b/s1h 262/65 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: 1h +41.44% < +100%; vol1h/liq 0.09 < 0.6 | GATE F1 FAIL 5m +1.28% (need +50..+150); F2 FAIL vol1h/liq 0.09 (need >=0.82); F3 PASS liq $180,882 (need >=$30k); F4 PASS buys/sells 262/65=4.03 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "DRB $6.375e-05 mc $6,291,995 liq $626,944 5m +1.99% 1h +5.31% b/s1h 59/12 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.31% < +100%; vol1h/liq 0.02 < 0.6 | GATE F1 FAIL 5m +1.99% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $626,944 (need >=$30k); F4 PASS buys/sells 59/12=4.92 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.729e-05 mc $15,902 liq $18,301 5m +10.73% 1h +206% b/s1h 87/43 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern ok but failed gate (F1-F7)/score/liq | GATE F1 FAIL 5m +10.73% (need +50..+150); F2 FAIL vol1h/liq 0.62 (need >=0.82); F3 FAIL liq $18,301 (need >=$30k); F4 PASS buys/sells 87/43=2.02 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "bsdETH $1453 mc $158,690 liq $160,995 5m +0.7% 1h +3.45% b/s1h 244/20 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.45% < +100%; vol1h/liq 0.00 < 0.6 | GATE F1 FAIL 5m +0.7% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $160,995 (need >=$30k); F4 PASS buys/sells 244/20=12.20 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "Basecat $0.003474 mc $3,474,051 liq $197,860 5m +0% 1h +3.83% b/s1h 11/1 [DexScreener search + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.83% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 11 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $197,860 (need >=$30k); F4 PASS buys/sells 11/1=11.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "MUc $726.6 mc $1,126,784 liq $25,063 5m +0.27% 1h +1.9% b/s1h 28/4 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.9% < +100%; vol1h/liq 0.04 < 0.6 | GATE F1 FAIL 5m +0.27% (need +50..+150); F2 FAIL vol1h/liq 0.04 (need >=0.82); F3 FAIL liq $25,063 (need >=$30k); F4 PASS buys/sells 28/4=7.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "MfT $1.938e-07 mc $19,385 liq $18,825 5m +0% 1h +2.68% b/s1h 48/10 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.68% < +100%; vol1h/liq 0.01 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $18,825 (need >=$30k); F4 PASS buys/sells 48/10=4.80 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "CHIP $0.01822 mc $36,454,521 liq $136,829 5m +1.77% 1h +7.15% b/s1h 76/30 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +7.15% < +100%; vol1h/liq 0.01 < 0.6 | GATE F1 FAIL 5m +1.77% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $136,829 (need >=$30k); F4 PASS buys/sells 76/30=2.53 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "ANTS $0.1953 mc $7,998,834 liq $2,824,159 5m +0.01% 1h -0.73% b/s1h 47/11 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -0.73% < +100%; vol1h/liq 0.00 < 0.6 | GATE F1 FAIL 5m +0.01% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $2,824,159 (need >=$30k); F4 PASS buys/sells 47/11=4.27 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "A\u200aB\u200aR $3.093e-05 mc $3,093,113 liq $376,929 5m -0.3% 1h +2.97% b/s1h 18/8 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: 1h +2.97% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 18 < 25; 5m -0.3% <= 0 | GATE F1 FAIL 5m -0.3% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $376,929 (need >=$30k); F4 PASS buys/sells 18/8=2.25 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "Surplus $0.0001433 mc $14,330,739 liq $901,985 5m +0% 1h +14.43% b/s1h 7/9 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +14.43% < +100%; vol1h/liq 0.06 < 0.6; buys/sells 7/9 < 2x; 1h buys 7 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.06 (need >=0.82); F3 PASS liq $901,985 (need >=$30k); F4 FAIL buys/sells 7/9=0.78 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "HOPE $0.0005387 mc $538,732 liq $52,064 5m -4.68% 1h +13.72% b/s1h 110/126 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +13.72% < +100%; buys/sells 110/126 < 2x; 5m -4.68% <= 0 | GATE F1 FAIL 5m -4.68% (need +50..+150); F2 FAIL vol1h/liq 0.78 (need >=0.82); F3 PASS liq $52,064 (need >=$30k); F4 FAIL buys/sells 110/126=0.87 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.957e-05 mc $18,004 liq $19,263 5m +0% 1h +249% b/s1h 94/43 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.56 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.56 (need >=0.82); F3 FAIL liq $19,263 (need >=$30k); F4 PASS buys/sells 94/43=2.19 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "NOCK $0.01009 mc $24,256,139 liq $657,723 5m +1.19% 1h +0.76% b/s1h 54/24 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.76% < +100%; vol1h/liq 0.03 < 0.6 | GATE F1 FAIL 5m +1.19% (need +50..+150); F2 FAIL vol1h/liq 0.03 (need >=0.82); F3 PASS liq $657,723 (need >=$30k); F4 PASS buys/sells 54/24=2.25 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.999e-05 mc $18,385 liq $19,520 5m +0% 1h +252% b/s1h 96/45 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.64 (need >=0.82); F3 FAIL liq $19,520 (need >=$30k); F4 PASS buys/sells 96/45=2.13 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "OTF $1.213e-06 mc $121,387 liq $108,028 5m +0.7% 1h +3.6% b/s1h 18/9 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.6% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 18 < 25 | GATE F1 FAIL 5m +0.7% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $108,028 (need >=$30k); F4 PASS buys/sells 18/9=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "NOF $2.406e-06 mc $240,627 liq $191,278 5m +0.68% 1h +3.52% b/s1h 18/9 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.52% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 18 < 25 | GATE F1 FAIL 5m +0.68% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $191,278 (need >=$30k); F4 PASS buys/sells 18/9=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "MSFTc $445.8 mc $1,278,902 liq $176,282 5m +0.14% 1h +0.69% b/s1h 145/77 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.69% < +100%; buys/sells 145/77 < 2x | GATE F1 FAIL 5m +0.14% (need +50..+150); F2 FAIL vol1h/liq 0.65 (need >=0.82); F3 PASS liq $176,282 (need >=$30k); F4 FAIL buys/sells 145/77=1.88 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "cbHYPE $58.16 mc $5,259,592 liq $434,173 5m +1.42% 1h +4.5% b/s1h 283/190 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.5% < +100%; buys/sells 283/190 < 2x | GATE F1 FAIL 5m +1.42% (need +50..+150); F2 FAIL vol1h/liq 0.63 (need >=0.82); F3 PASS liq $434,173 (need >=$30k); F4 FAIL buys/sells 283/190=1.49 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "AXIS $0.05259 mc $8,678,826 liq $2,370,858 5m +2.41% 1h +3.75% b/s1h 98/58 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.75% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 98/58 < 2x | GATE F1 FAIL 5m +2.41% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $2,370,858 (need >=$30k); F4 FAIL buys/sells 98/58=1.69 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "BIO $0.01091 mc $23,415,136 liq $206,679 5m +1.35% 1h +4.34% b/s1h 49/28 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.34% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 49/28 < 2x | GATE F1 FAIL 5m +1.35% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $206,679 (need >=$30k); F4 FAIL buys/sells 49/28=1.75 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "RIVER $0.5546 mc $10,871,978 liq $10,101 5m +3.56% 1h +8.85% b/s1h 116/122 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +8.85% < +100%; vol1h/liq 0.47 < 0.6; buys/sells 116/122 < 2x | GATE F1 FAIL 5m +3.56% (need +50..+150); F2 FAIL vol1h/liq 0.47 (need >=0.82); F3 FAIL liq $10,101 (need >=$30k); F4 FAIL buys/sells 116/122=0.95 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "ACR $0.000135 mc $134,994 liq $53,143 5m -19.31% 1h +36.56% b/s1h 183/123 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: 1h +36.56% < +100%; buys/sells 183/123 < 2x; 5m -19.31% <= 0 | GATE F1 FAIL 5m -19.31% (need +50..+150); F2 PASS vol1h/liq 2.02 (need >=0.82); F3 PASS liq $53,143 (need >=$30k); F4 FAIL buys/sells 183/123=1.49 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "ACR $7.272e-07 mc $72,723 liq $13,811 5m +0.12% 1h +4.09% b/s1h 132/89 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.09% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 132/89 < 2x | GATE F1 FAIL 5m +0.12% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $13,811 (need >=$30k); F4 FAIL buys/sells 132/89=1.48 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "MAGIC $0.06002 mc $20,377,672 liq $196,057 5m +1.81% 1h +3.88% b/s1h 43/34 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.88% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 43/34 < 2x | GATE F1 FAIL 5m +1.81% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $196,057 (need >=$30k); F4 FAIL buys/sells 43/34=1.26 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "WBR $2.171e-07 mc $21,716 liq $23,866 5m +0.06% 1h +3.51% b/s1h 132/89 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.51% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 132/89 < 2x | GATE F1 FAIL 5m +0.06% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $23,866 (need >=$30k); F4 FAIL buys/sells 132/89=1.48 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "KNTQ $0.185 mc $526,328 liq $505,716 5m +0.75% 1h +3.54% b/s1h 542/428 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.54% < +100%; vol1h/liq 0.26 < 0.6; buys/sells 542/428 < 2x | GATE F1 FAIL 5m +0.75% (need +50..+150); F2 FAIL vol1h/liq 0.26 (need >=0.82); F3 PASS liq $505,716 (need >=$30k); F4 FAIL buys/sells 542/428=1.27 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "AAPLc $346.8 mc $2,195,618 liq $355,104 5m +0.01% 1h +0.36% b/s1h 147/105 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.36% < +100%; vol1h/liq 0.48 < 0.6; buys/sells 147/105 < 2x | GATE F1 FAIL 5m +0.01% (need +50..+150); F2 FAIL vol1h/liq 0.48 (need >=0.82); F3 PASS liq $355,104 (need >=$30k); F4 FAIL buys/sells 147/105=1.40 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "FLOCK $0.02013 mc $10,693,228 liq $384,750 5m +0.47% 1h +4.02% b/s1h 60/46 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.02% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 60/46 < 2x | GATE F1 FAIL 5m +0.47% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $384,750 (need >=$30k); F4 FAIL buys/sells 60/46=1.30 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "ANTc $128.7 mc $1,529,989 liq $111,312 5m +0.09% 1h +0.34% b/s1h 6/2 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.34% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 6 < 25 | GATE F1 FAIL 5m +0.09% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $111,312 (need >=$30k); F4 PASS buys/sells 6/2=3.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "AIDOG $0.003867 mc $3,867,429 liq $220,379 5m +0% 1h +0.4% b/s1h 3/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.4% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 3 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $220,379 (need >=$30k); F4 PASS buys/sells 3/0=3.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "ICP $1.47 mc $474,348 liq $216,272 5m +1.09% 1h +4.75% b/s1h 185/180 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.75% < +100%; vol1h/liq 0.24 < 0.6; buys/sells 185/180 < 2x | GATE F1 FAIL 5m +1.09% (need +50..+150); F2 FAIL vol1h/liq 0.24 (need >=0.82); F3 PASS liq $216,272 (need >=$30k); F4 FAIL buys/sells 185/180=1.03 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "SNDKc $832.1 mc $1,907,519 liq $1,156,436 5m +0.17% 1h +3.21% b/s1h 448/426 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.21% < +100%; vol1h/liq 0.56 < 0.6; buys/sells 448/426 < 2x | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.56 (need >=0.82); F3 PASS liq $1,156,436 (need >=$30k); F4 FAIL buys/sells 448/426=1.05 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "TAO $143.6 mc $2,245,756 liq $188,654 5m +0.74% 1h +6.25% b/s1h 55/57 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +6.25% < +100%; vol1h/liq 0.15 < 0.6; buys/sells 55/57 < 2x | GATE F1 FAIL 5m +0.74% (need +50..+150); F2 FAIL vol1h/liq 0.15 (need >=0.82); F3 PASS liq $188,654 (need >=$30k); F4 FAIL buys/sells 55/57=0.96 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "METAc $619.5 mc $5,965,257 liq $1,137,422 5m +0.03% 1h +0.94% b/s1h 174/141 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.94% < +100%; vol1h/liq 0.22 < 0.6; buys/sells 174/141 < 2x | GATE F1 FAIL 5m +0.03% (need +50..+150); F2 FAIL vol1h/liq 0.22 (need >=0.82); F3 PASS liq $1,137,422 (need >=$30k); F4 FAIL buys/sells 174/141=1.23 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "CTR $0.01477 mc $22,166,236 liq $625,279 5m -0.15% 1h +6.9% b/s1h 405/456 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +6.9% < +100%; vol1h/liq 0.21 < 0.6; buys/sells 405/456 < 2x; 5m -0.15% <= 0 | GATE F1 FAIL 5m -0.15% (need +50..+150); F2 FAIL vol1h/liq 0.21 (need >=0.82); F3 PASS liq $625,279 (need >=$30k); F4 FAIL buys/sells 405/456=0.89 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "NVDAc $133.7 mc $10,683,244 liq $2,070,210 5m +0.16% 1h +2.03% b/s1h 479/556 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.03% < +100%; vol1h/liq 0.51 < 0.6; buys/sells 479/556 < 2x | GATE F1 FAIL 5m +0.16% (need +50..+150); F2 FAIL vol1h/liq 0.51 (need >=0.82); F3 PASS liq $2,070,210 (need >=$30k); F4 FAIL buys/sells 479/556=0.86 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "VELVET $0.06566 mc $16,301,697 liq $1,086,012 5m +0.6% 1h +0.85% b/s1h 374/349 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.85% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 374/349 < 2x | GATE F1 FAIL 5m +0.6% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $1,086,012 (need >=$30k); F4 FAIL buys/sells 374/349=1.07 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "ZRO $0.7142 mc $4,024,995 liq $133,674 5m +0.75% 1h +5.12% b/s1h 151/251 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.12% < +100%; vol1h/liq 0.32 < 0.6; buys/sells 151/251 < 2x | GATE F1 FAIL 5m +0.75% (need +50..+150); F2 FAIL vol1h/liq 0.32 (need >=0.82); F3 PASS liq $133,674 (need >=$30k); F4 FAIL buys/sells 151/251=0.60 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "PEPE $3.013e-09 mc $1,267,691 liq $168,196 5m +0% 1h +1.48% b/s1h 5/2 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.48% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 5 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $168,196 (need >=$30k); F4 PASS buys/sells 5/2=2.50 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "GOOGLc $280.4 mc $10,580,491 liq $1,747,419 5m -0.19% 1h +0.9% b/s1h 271/308 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.9% < +100%; vol1h/liq 0.26 < 0.6; buys/sells 271/308 < 2x; 5m -0.19% <= 0 | GATE F1 FAIL 5m -0.19% (need +50..+150); F2 FAIL vol1h/liq 0.26 (need >=0.82); F3 PASS liq $1,747,419 (need >=$30k); F4 FAIL buys/sells 271/308=0.88 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "SPCXc $132 mc $4,291,571 liq $992,400 5m +0.03% 1h +0.98% b/s1h 270/324 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.98% < +100%; vol1h/liq 0.27 < 0.6; buys/sells 270/324 < 2x | GATE F1 FAIL 5m +0.03% (need +50..+150); F2 FAIL vol1h/liq 0.27 (need >=0.82); F3 PASS liq $992,400 (need >=$30k); F4 FAIL buys/sells 270/324=0.83 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "FLOWER $0.0906 mc $1,941,663 liq $177,852 5m -0.02% 1h -0.73% b/s1h 8/15 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -0.73% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 8/15 < 2x; 1h buys 8 < 25; 5m -0.02% <= 0 | GATE F1 FAIL 5m -0.02% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $177,852 (need >=$30k); F4 FAIL buys/sells 8/15=0.53 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "ALB $0.002178 mc $566,897 liq $46,156 5m +0% 1h +5.23% b/s1h 6/35 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.23% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 6/35 < 2x; 1h buys 6 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $46,156 (need >=$30k); F4 FAIL buys/sells 6/35=0.17 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "BGCI $1.3 mc $101,917 liq $178,339 5m -0.46% 1h +0.34% b/s1h 21/241 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.34% < +100%; vol1h/liq 0.47 < 0.6; buys/sells 21/241 < 2x; 1h buys 21 < 25; 5m -0.46% <= 0 | GATE F1 FAIL 5m -0.46% (need +50..+150); F2 FAIL vol1h/liq 0.47 (need >=0.82); F3 PASS liq $178,339 (need >=$30k); F4 FAIL buys/sells 21/241=0.09 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "MSTRc $57.39 mc $1,559,296 liq $74,685 5m +0% 1h +2.07% b/s1h 0/19 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.07% < +100%; vol1h/liq 0.03 < 0.6; buys/sells 0/19 < 2x; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.03 (need >=0.82); F3 PASS liq $74,685 (need >=$30k); F4 FAIL buys/sells 0/19=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "TIBBIR $0.09553 mc $38,884,171 liq $1,278,553 5m +0% 1h +0.26% b/s1h 6/70 [DexScreener search + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.26% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 6/70 < 2x; 1h buys 6 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $1,278,553 (need >=$30k); F4 FAIL buys/sells 6/70=0.09 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "BTCB $0.0263 mc $416,602 liq $124,019 5m +1.14% 1h +4.59% b/s1h 3/3 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.59% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 3/3 < 2x; 1h buys 3 < 25 | GATE F1 FAIL 5m +1.14% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $124,019 (need >=$30k); F4 FAIL buys/sells 3/3=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "AVNT $0.04614 mc $16,384,330 liq $383,850 5m +0.65% 1h +5.86% b/s1h 119/64 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.86% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 119/64 < 2x | GATE F1 FAIL 5m +0.65% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $383,850 (need >=$30k); F4 FAIL buys/sells 119/64=1.86 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "BEATS $9.79e-05 mc $67,480 liq $54,079 5m +0% 1h +2.74% b/s1h 1/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.74% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 1 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $54,079 (need >=$30k); F4 FAIL buys/sells 1/0=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "POD $0.2758 mc $23,519,615 liq $2,347,558 5m +0% 1h +2.8% b/s1h 12/4 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.8% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 12 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $2,347,558 (need >=$30k); F4 PASS buys/sells 12/4=3.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "TYBG $3.39e-06 mc $416,855 liq $83,487 5m +1.07% 1h +2.41% b/s1h 1/8 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.41% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 1/8 < 2x; 1h buys 1 < 25 | GATE F1 FAIL 5m +1.07% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $83,487 (need >=$30k); F4 FAIL buys/sells 1/8=0.12 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "RSGP $0.000455 mc $620,893 liq $111,096 5m +0% 1h -0.02% b/s1h 1/5 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -0.02% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 1/5 < 2x; 1h buys 1 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $111,096 (need >=$30k); F4 FAIL buys/sells 1/5=0.20 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "HOME $1.26e-05 mc $1,260,373 liq $201,028 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $201,028 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "Fartcoin $1.532e-06 mc $153,270 liq $78,546 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $78,546 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "Base is for everyone $0.0001411 mc $141,101 liq $43,764 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $43,764 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "BENJI $0.0005758 mc $575,811 liq $160,021 5m +0.6% 1h -3.15% b/s1h 0/2 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -3.15% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 0/2 < 2x; 1h buys 0 < 25 | GATE F1 FAIL 5m +0.6% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $160,021 (need >=$30k); F4 FAIL buys/sells 0/2=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "CARV $0.01831 mc $2,289,488 liq $205,989 5m +1.06% 1h +4.43% b/s1h 92/65 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.43% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 92/65 < 2x | GATE F1 FAIL 5m +1.06% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $205,989 (need >=$30k); F4 FAIL buys/sells 92/65=1.42 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "cbXRP $0.7327 mc $120,932,061 liq $424,972 5m +1.28% 1h +4.3% b/s1h 412/532 [Chain feed (wide) + DexScreener search + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.3% < +100%; buys/sells 412/532 < 2x | GATE F1 FAIL 5m +1.28% (need +50..+150); F2 PASS vol1h/liq 1.08 (need >=0.82); F3 PASS liq $424,972 (need >=$30k); F4 FAIL buys/sells 412/532=0.77 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "SOL $56.32 mc $19,501,480 liq $207,749 5m +0.7% 1h +4.78% b/s1h 700/812 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.78% < +100%; buys/sells 700/812 < 2x | GATE F1 FAIL 5m +0.7% (need +50..+150); F2 PASS vol1h/liq 0.98 (need >=0.82); F3 PASS liq $207,749 (need >=$30k); F4 FAIL buys/sells 700/812=0.86 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "CP $0.003896 mc $5,334,662 liq $97,954 5m +1.07% 1h +4.13% b/s1h 120/92 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.13% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 120/92 < 2x | GATE F1 FAIL 5m +1.07% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $97,954 (need >=$30k); F4 FAIL buys/sells 120/92=1.30 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "ZEN $3.018 mc $63,396,425 liq $536,008 5m +1.73% 1h +4.83% b/s1h 156/139 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.83% < +100%; vol1h/liq 0.10 < 0.6; buys/sells 156/139 < 2x | GATE F1 FAIL 5m +1.73% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $536,008 (need >=$30k); F4 FAIL buys/sells 156/139=1.12 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "eUSD $0.9996 mc $11,972,219 liq $66,566 5m +0.21% 1h +0.59% b/s1h 44/39 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.59% < +100%; vol1h/liq 0.10 < 0.6; buys/sells 44/39 < 2x | GATE F1 FAIL 5m +0.21% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $66,566 (need >=$30k); F4 FAIL buys/sells 44/39=1.13 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "XDP $0.01094 mc $10,941,920 liq $619,482 5m +0.11% 1h +1.09% b/s1h 1261/1256 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.09% < +100%; vol1h/liq 0.32 < 0.6; buys/sells 1261/1256 < 2x | GATE F1 FAIL 5m +0.11% (need +50..+150); F2 FAIL vol1h/liq 0.32 (need >=0.82); F3 PASS liq $619,482 (need >=$30k); F4 FAIL buys/sells 1261/1256=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "cbLTC $32.59 mc $2,219,061 liq $39,360 5m +1.12% 1h +3.81% b/s1h 50/71 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.81% < +100%; vol1h/liq 0.24 < 0.6; buys/sells 50/71 < 2x | GATE F1 FAIL 5m +1.12% (need +50..+150); F2 FAIL vol1h/liq 0.24 (need >=0.82); F3 PASS liq $39,360 (need >=$30k); F4 FAIL buys/sells 50/71=0.70 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "SOGNI $0.002917 mc $12,137,538 liq $528,965 5m +0% 1h +1.06% b/s1h 26/24 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.06% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 26/24 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $528,965 (need >=$30k); F4 FAIL buys/sells 26/24=1.08 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "MENTE $0.0153 mc $15,302,412 liq $92,341 5m +0.69% 1h +1.46% b/s1h 84/128 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.46% < +100%; vol1h/liq 0.07 < 0.6; buys/sells 84/128 < 2x | GATE F1 FAIL 5m +0.69% (need +50..+150); F2 FAIL vol1h/liq 0.07 (need >=0.82); F3 PASS liq $92,341 (need >=$30k); F4 FAIL buys/sells 84/128=0.66 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "cbZEC $802.8 mc $14,035,347 liq $297,633 5m +0% 1h +7.66% b/s1h 81/1 [Chain feed (wide) + DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +7.66% < +100%; vol1h/liq 0.10 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $297,633 (need >=$30k); F4 PASS buys/sells 81/1=81.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "USCR $0.003637 mc $36,379,168 liq $5,457,007 5m +0.68% 1h +3.14% b/s1h 17/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +3.14% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 17 < 25 | GATE F1 FAIL 5m +0.68% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $5,457,007 (need >=$30k); F4 PASS buys/sells 17/1=17.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "American Crypto Reserve $0.0006546 mc $6,546,463 liq $982,101 5m +0.17% 1h +2.61% b/s1h 15/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.05 < 0.6; 1h buys 15 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.05 (need >=0.82); F3 PASS liq $982,101 (need >=$30k); F4 PASS buys/sells 15/1=15.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "ACR $0.003327 mc $33,276,242 liq $4,991,568 5m +0.17% 1h +2.61% b/s1h 16/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 16 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $4,991,568 (need >=$30k); F4 PASS buys/sells 16/1=16.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "USIO $0.001229 mc $12,291,247 liq $1,843,819 5m +0.17% 1h +2.61% b/s1h 16/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 16 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $1,843,819 (need >=$30k); F4 PASS buys/sells 16/1=16.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "AMDc $445.5 mc $526,519 liq $23,070 5m +0% 1h +1.15% b/s1h 21/1 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.15% < +100%; vol1h/liq 0.02 < 0.6; 1h buys 21 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 FAIL liq $23,070 (need >=$30k); F4 PASS buys/sells 21/1=21.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "DIEM $1886 mc $70,150,957 liq $248,489 5m +1.3% 1h +8.4% b/s1h 226/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +8.4% < +100%; vol1h/liq 0.28 < 0.6 | GATE F1 FAIL 5m +1.3% (need +50..+150); F2 FAIL vol1h/liq 0.28 (need >=0.82); F3 PASS liq $248,489 (need >=$30k); F4 PASS buys/sells 226/0=226.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "TSLAc $406.4 mc $2,482,775 liq $44,326 5m +0.03% 1h +0.72% b/s1h 23/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.72% < +100%; vol1h/liq 0.02 < 0.6; 1h buys 23 < 25 | GATE F1 FAIL 5m +0.03% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $44,326 (need >=$30k); F4 PASS buys/sells 23/0=23.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "AMZNc $252.1 mc $2,569,782 liq $28,192 5m +0% 1h +0.6% b/s1h 15/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.6% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 15 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $28,192 (need >=$30k); F4 PASS buys/sells 15/0=15.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.283e-05 mc $11,805 liq $15,788 5m +123% 1h +123% b/s1h 51/26 [Chain feed (wide) + GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.41 < 0.6; buys/sells 51/26 < 2x | GATE F1 PASS 5m +123% (need +50..+150); F2 FAIL vol1h/liq 0.41 (need >=0.82); F3 FAIL liq $15,788 (need >=$30k); F4 FAIL buys/sells 51/26=1.96 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.302e-05 mc $11,978 liq $15,756 5m +0% 1h +130% b/s1h 54/25 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.37 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.37 (need >=0.82); F3 FAIL liq $15,756 (need >=$30k); F4 PASS buys/sells 54/25=2.16 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.122e-05 mc $10,320 liq $14,651 5m +0% 1h +98.75% b/s1h 44/22 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +98.75% < +100%; vol1h/liq 0.33 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.33 (need >=0.82); F3 FAIL liq $14,651 (need >=$30k); F4 PASS buys/sells 44/22=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.278e-05 mc $11,759 liq $15,545 5m +0% 1h +130% b/s1h 54/28 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.40 < 0.6; buys/sells 54/28 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.40 (need >=0.82); F3 FAIL liq $15,545 (need >=$30k); F4 FAIL buys/sells 54/28=1.93 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.187e-05 mc $10,921 liq $15,066 5m +0% 1h +111% b/s1h 48/25 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.37 < 0.6; buys/sells 48/25 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.37 (need >=0.82); F3 FAIL liq $15,066 (need >=$30k); F4 FAIL buys/sells 48/25=1.92 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "SNDKB $1.134e-06 mc $6,352 liq $12,703 5m +0% 1h +0% b/s1h 2/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $12,703 (need >=$30k); F4 PASS buys/sells 2/1=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "P45BASE $1.288e-05 mc $12,888 liq $12,888 5m +0% 1h +0.78% b/s1h 2/2 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +0.78% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 2/2 < 2x; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $12,888 (need >=$30k); F4 FAIL buys/sells 2/2=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "VERDITUR $1.01e-07 mc $10,107 liq $10,107 5m +0% 1h -0.18% b/s1h 2/3 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h -0.18% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 2/3 < 2x; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $10,107 (need >=$30k); F4 FAIL buys/sells 2/3=0.67 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "summary: 146 addresses from {\"DexScreener latest profiles\": 0, \"DexScreener latest boosts\": 0, \"DexScreener top boosts\": 0, \"GeckoTerminal trending\": 40, \"GeckoTerminal new pools\": 40, \"DexScreener search\": 86, \"Chain feed (wide)\": 67, \"chain pools tracked\": 6000}, 146 priced, 61 hard-filtered, 0 honeypot-checked, 0 buys"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "F7",
+   "text": "summary: 0 checked (pass 0, fail 0, unknown 0), 0 fresh GoPlus fetches, 0 cached, 0 rate-capped"
+  },
+  {
+   "t": "2026-12-05T09:18:15-05:00",
+   "type": "SCOUT",
+   "text": "stats: round 3.2s, ledger lock held 0.41s, new pools first seen 0, 429s {}"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "HOPE $1.386e-05 mc $13,870 liq $10,680 5m +19.01% 1h +36.75% b/s1h 36/11 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +36.75% < +100%; vol1h/liq 0.24 < 0.6 | GATE F1 FAIL 5m +19.01% (need +50..+150); F2 FAIL vol1h/liq 0.24 (need >=0.82); F3 FAIL liq $10,680 (need >=$30k); F4 PASS buys/sells 36/11=3.27 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "SQT $0.004542 mc $908,411 liq $181,157 5m +1.58% 1h +41.87% b/s1h 263/65 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: 1h +41.87% < +100%; vol1h/liq 0.09 < 0.6 | GATE F1 FAIL 5m +1.58% (need +50..+150); F2 FAIL vol1h/liq 0.09 (need >=0.82); F3 PASS liq $181,157 (need >=$30k); F4 PASS buys/sells 263/65=4.05 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "DRB $6.375e-05 mc $6,291,995 liq $626,944 5m +1.99% 1h +5.31% b/s1h 59/12 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.31% < +100%; vol1h/liq 0.02 < 0.6 | GATE F1 FAIL 5m +1.99% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $626,944 (need >=$30k); F4 PASS buys/sells 59/12=4.92 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.729e-05 mc $15,902 liq $18,301 5m +10.73% 1h +206% b/s1h 87/43 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern ok but failed gate (F1-F7)/score/liq | GATE F1 FAIL 5m +10.73% (need +50..+150); F2 FAIL vol1h/liq 0.62 (need >=0.82); F3 FAIL liq $18,301 (need >=$30k); F4 PASS buys/sells 87/43=2.02 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "bsdETH $1453 mc $158,690 liq $160,995 5m +0.22% 1h +4.35% b/s1h 243/20 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.35% < +100%; vol1h/liq 0.00 < 0.6 | GATE F1 FAIL 5m +0.22% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $160,995 (need >=$30k); F4 PASS buys/sells 243/20=12.15 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "Basecat $0.003474 mc $3,474,051 liq $197,860 5m +0% 1h +3.83% b/s1h 11/1 [DexScreener search + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.83% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 11 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $197,860 (need >=$30k); F4 PASS buys/sells 11/1=11.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "MUc $726.6 mc $1,126,784 liq $25,063 5m +0.27% 1h +1.9% b/s1h 28/4 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.9% < +100%; vol1h/liq 0.04 < 0.6 | GATE F1 FAIL 5m +0.27% (need +50..+150); F2 FAIL vol1h/liq 0.04 (need >=0.82); F3 FAIL liq $25,063 (need >=$30k); F4 PASS buys/sells 28/4=7.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "MfT $1.938e-07 mc $19,385 liq $18,825 5m +0% 1h +2.68% b/s1h 48/10 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.68% < +100%; vol1h/liq 0.01 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $18,825 (need >=$30k); F4 PASS buys/sells 48/10=4.80 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "CHIP $0.01822 mc $36,454,521 liq $136,829 5m +1.77% 1h +7.15% b/s1h 76/30 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +7.15% < +100%; vol1h/liq 0.01 < 0.6 | GATE F1 FAIL 5m +1.77% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $136,829 (need >=$30k); F4 PASS buys/sells 76/30=2.53 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "A\u200aB\u200aR $3.093e-05 mc $3,093,113 liq $376,929 5m -0.3% 1h +2.97% b/s1h 18/8 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: 1h +2.97% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 18 < 25; 5m -0.3% <= 0 | GATE F1 FAIL 5m -0.3% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $376,929 (need >=$30k); F4 PASS buys/sells 18/8=2.25 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "ANTS $0.1953 mc $7,999,068 liq $2,824,194 5m +0.01% 1h -0.73% b/s1h 45/13 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -0.73% < +100%; vol1h/liq 0.00 < 0.6 | GATE F1 FAIL 5m +0.01% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $2,824,194 (need >=$30k); F4 PASS buys/sells 45/13=3.46 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "Surplus $0.0001433 mc $14,330,739 liq $901,985 5m +0% 1h +16.3% b/s1h 7/8 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +16.3% < +100%; vol1h/liq 0.06 < 0.6; buys/sells 7/8 < 2x; 1h buys 7 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.06 (need >=0.82); F3 PASS liq $901,985 (need >=$30k); F4 FAIL buys/sells 7/8=0.88 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "HOPE $0.0005387 mc $538,732 liq $52,064 5m -4.68% 1h +13.72% b/s1h 110/126 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +13.72% < +100%; buys/sells 110/126 < 2x; 5m -4.68% <= 0 | GATE F1 FAIL 5m -4.68% (need +50..+150); F2 FAIL vol1h/liq 0.78 (need >=0.82); F3 PASS liq $52,064 (need >=$30k); F4 FAIL buys/sells 110/126=0.87 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.957e-05 mc $18,004 liq $19,263 5m +0% 1h +249% b/s1h 94/43 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.56 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.56 (need >=0.82); F3 FAIL liq $19,263 (need >=$30k); F4 PASS buys/sells 94/43=2.19 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "NOCK $0.01009 mc $24,256,139 liq $657,723 5m +1.19% 1h +0.76% b/s1h 54/24 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.76% < +100%; vol1h/liq 0.03 < 0.6 | GATE F1 FAIL 5m +1.19% (need +50..+150); F2 FAIL vol1h/liq 0.03 (need >=0.82); F3 PASS liq $657,723 (need >=$30k); F4 PASS buys/sells 54/24=2.25 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.999e-05 mc $18,385 liq $19,520 5m +0% 1h +252% b/s1h 96/45 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.64 (need >=0.82); F3 FAIL liq $19,520 (need >=$30k); F4 PASS buys/sells 96/45=2.13 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.867e-05 mc $17,172 liq $18,851 5m +0% 1h +229% b/s1h 92/46 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.62 (need >=0.82); F3 FAIL liq $18,851 (need >=$30k); F4 PASS buys/sells 92/46=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "OTF $1.213e-06 mc $121,387 liq $108,028 5m +0.7% 1h +3.6% b/s1h 18/9 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.6% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 18 < 25 | GATE F1 FAIL 5m +0.7% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $108,028 (need >=$30k); F4 PASS buys/sells 18/9=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "NOF $2.406e-06 mc $240,627 liq $191,278 5m +0.68% 1h +3.52% b/s1h 18/9 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.52% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 18 < 25 | GATE F1 FAIL 5m +0.68% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $191,278 (need >=$30k); F4 PASS buys/sells 18/9=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "MSFTc $445.8 mc $1,278,902 liq $176,282 5m +0.14% 1h +0.69% b/s1h 145/77 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.69% < +100%; buys/sells 145/77 < 2x | GATE F1 FAIL 5m +0.14% (need +50..+150); F2 FAIL vol1h/liq 0.65 (need >=0.82); F3 PASS liq $176,282 (need >=$30k); F4 FAIL buys/sells 145/77=1.88 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "cbHYPE $58.16 mc $5,259,592 liq $434,173 5m +1.42% 1h +4.5% b/s1h 283/190 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.5% < +100%; buys/sells 283/190 < 2x | GATE F1 FAIL 5m +1.42% (need +50..+150); F2 FAIL vol1h/liq 0.63 (need >=0.82); F3 PASS liq $434,173 (need >=$30k); F4 FAIL buys/sells 283/190=1.49 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "AXIS $0.05259 mc $8,678,826 liq $2,370,858 5m +2.41% 1h +3.75% b/s1h 98/58 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.75% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 98/58 < 2x | GATE F1 FAIL 5m +2.41% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $2,370,858 (need >=$30k); F4 FAIL buys/sells 98/58=1.69 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "BIO $0.01091 mc $23,415,136 liq $206,679 5m +1.35% 1h +4.34% b/s1h 49/28 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.34% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 49/28 < 2x | GATE F1 FAIL 5m +1.35% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $206,679 (need >=$30k); F4 FAIL buys/sells 49/28=1.75 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "RIVER $0.5546 mc $10,871,978 liq $10,101 5m +3.56% 1h +8.85% b/s1h 116/122 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +8.85% < +100%; vol1h/liq 0.47 < 0.6; buys/sells 116/122 < 2x | GATE F1 FAIL 5m +3.56% (need +50..+150); F2 FAIL vol1h/liq 0.47 (need >=0.82); F3 FAIL liq $10,101 (need >=$30k); F4 FAIL buys/sells 116/122=0.95 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "ACR $0.000135 mc $134,994 liq $53,143 5m -19.31% 1h +36.56% b/s1h 183/123 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: 1h +36.56% < +100%; buys/sells 183/123 < 2x; 5m -19.31% <= 0 | GATE F1 FAIL 5m -19.31% (need +50..+150); F2 PASS vol1h/liq 2.02 (need >=0.82); F3 PASS liq $53,143 (need >=$30k); F4 FAIL buys/sells 183/123=1.49 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "ACR $7.325e-07 mc $73,255 liq $13,911 5m +0.85% 1h +4.85% b/s1h 133/89 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.85% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 133/89 < 2x | GATE F1 FAIL 5m +0.85% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $13,911 (need >=$30k); F4 FAIL buys/sells 133/89=1.49 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "WBR $2.187e-07 mc $21,872 liq $24,037 5m +0.79% 1h +4.26% b/s1h 133/89 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.26% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 133/89 < 2x | GATE F1 FAIL 5m +0.79% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $24,037 (need >=$30k); F4 FAIL buys/sells 133/89=1.49 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "KNTQ $0.1853 mc $527,193 liq $506,324 5m +0.91% 1h +3.71% b/s1h 545/428 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.71% < +100%; vol1h/liq 0.26 < 0.6; buys/sells 545/428 < 2x | GATE F1 FAIL 5m +0.91% (need +50..+150); F2 FAIL vol1h/liq 0.26 (need >=0.82); F3 PASS liq $506,324 (need >=$30k); F4 FAIL buys/sells 545/428=1.27 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "AAPLc $346.8 mc $2,195,709 liq $352,612 5m +0.02% 1h +0.37% b/s1h 151/105 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.37% < +100%; vol1h/liq 0.48 < 0.6; buys/sells 151/105 < 2x | GATE F1 FAIL 5m +0.02% (need +50..+150); F2 FAIL vol1h/liq 0.48 (need >=0.82); F3 PASS liq $352,612 (need >=$30k); F4 FAIL buys/sells 151/105=1.44 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "MAGIC $0.06002 mc $20,377,672 liq $196,057 5m +1.81% 1h +3.88% b/s1h 43/34 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.88% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 43/34 < 2x | GATE F1 FAIL 5m +1.81% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $196,057 (need >=$30k); F4 FAIL buys/sells 43/34=1.26 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "FLOCK $0.02013 mc $10,693,228 liq $384,750 5m +0.47% 1h +4.02% b/s1h 60/46 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.02% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 60/46 < 2x | GATE F1 FAIL 5m +0.47% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $384,750 (need >=$30k); F4 FAIL buys/sells 60/46=1.30 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "ANTc $128.7 mc $1,529,989 liq $111,312 5m +0.09% 1h +0.34% b/s1h 6/2 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.34% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 6 < 25 | GATE F1 FAIL 5m +0.09% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $111,312 (need >=$30k); F4 PASS buys/sells 6/2=3.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "AIDOG $0.003867 mc $3,867,429 liq $220,379 5m +0% 1h +0.4% b/s1h 3/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.4% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 3 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $220,379 (need >=$30k); F4 PASS buys/sells 3/0=3.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "ICP $1.47 mc $474,348 liq $216,272 5m +1.09% 1h +4.75% b/s1h 185/180 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.75% < +100%; vol1h/liq 0.24 < 0.6; buys/sells 185/180 < 2x | GATE F1 FAIL 5m +1.09% (need +50..+150); F2 FAIL vol1h/liq 0.24 (need >=0.82); F3 PASS liq $216,272 (need >=$30k); F4 FAIL buys/sells 185/180=1.03 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "SNDKc $832 mc $1,907,373 liq $1,156,406 5m +0.19% 1h +3.04% b/s1h 435/418 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.04% < +100%; vol1h/liq 0.54 < 0.6; buys/sells 435/418 < 2x | GATE F1 FAIL 5m +0.19% (need +50..+150); F2 FAIL vol1h/liq 0.54 (need >=0.82); F3 PASS liq $1,156,406 (need >=$30k); F4 FAIL buys/sells 435/418=1.04 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "TAO $143.6 mc $2,245,756 liq $188,654 5m +0.74% 1h +6.25% b/s1h 55/57 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +6.25% < +100%; vol1h/liq 0.15 < 0.6; buys/sells 55/57 < 2x | GATE F1 FAIL 5m +0.74% (need +50..+150); F2 FAIL vol1h/liq 0.15 (need >=0.82); F3 PASS liq $188,654 (need >=$30k); F4 FAIL buys/sells 55/57=0.96 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "METAc $619.5 mc $5,965,257 liq $1,137,422 5m +0.03% 1h +0.94% b/s1h 174/141 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.94% < +100%; vol1h/liq 0.22 < 0.6; buys/sells 174/141 < 2x | GATE F1 FAIL 5m +0.03% (need +50..+150); F2 FAIL vol1h/liq 0.22 (need >=0.82); F3 PASS liq $1,137,422 (need >=$30k); F4 FAIL buys/sells 174/141=1.23 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "CTR $0.01477 mc $22,166,236 liq $625,279 5m -0.15% 1h +6.9% b/s1h 405/456 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +6.9% < +100%; vol1h/liq 0.21 < 0.6; buys/sells 405/456 < 2x; 5m -0.15% <= 0 | GATE F1 FAIL 5m -0.15% (need +50..+150); F2 FAIL vol1h/liq 0.21 (need >=0.82); F3 PASS liq $625,279 (need >=$30k); F4 FAIL buys/sells 405/456=0.89 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "NVDAc $133.7 mc $10,683,244 liq $2,070,210 5m +0.16% 1h +2.03% b/s1h 479/556 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.03% < +100%; vol1h/liq 0.51 < 0.6; buys/sells 479/556 < 2x | GATE F1 FAIL 5m +0.16% (need +50..+150); F2 FAIL vol1h/liq 0.51 (need >=0.82); F3 PASS liq $2,070,210 (need >=$30k); F4 FAIL buys/sells 479/556=0.86 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "VELVET $0.06563 mc $16,295,973 liq $1,085,865 5m +0.44% 1h +0.71% b/s1h 371/349 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.71% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 371/349 < 2x | GATE F1 FAIL 5m +0.44% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $1,085,865 (need >=$30k); F4 FAIL buys/sells 371/349=1.06 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "ZRO $0.7146 mc $4,026,886 liq $133,715 5m +0.8% 1h +5.17% b/s1h 153/251 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.17% < +100%; vol1h/liq 0.32 < 0.6; buys/sells 153/251 < 2x | GATE F1 FAIL 5m +0.8% (need +50..+150); F2 FAIL vol1h/liq 0.32 (need >=0.82); F3 PASS liq $133,715 (need >=$30k); F4 FAIL buys/sells 153/251=0.61 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "PEPE $3.013e-09 mc $1,267,691 liq $168,196 5m +0% 1h +1.48% b/s1h 5/2 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.48% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 5 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $168,196 (need >=$30k); F4 PASS buys/sells 5/2=2.50 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "SPCXc $132 mc $4,292,152 liq $992,487 5m +0.05% 1h +1.05% b/s1h 269/317 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.05% < +100%; vol1h/liq 0.27 < 0.6; buys/sells 269/317 < 2x | GATE F1 FAIL 5m +0.05% (need +50..+150); F2 FAIL vol1h/liq 0.27 (need >=0.82); F3 PASS liq $992,487 (need >=$30k); F4 FAIL buys/sells 269/317=0.85 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "GOOGLc $280.4 mc $10,580,491 liq $1,747,419 5m -0.19% 1h +0.9% b/s1h 271/308 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.9% < +100%; vol1h/liq 0.26 < 0.6; buys/sells 271/308 < 2x; 5m -0.19% <= 0 | GATE F1 FAIL 5m -0.19% (need +50..+150); F2 FAIL vol1h/liq 0.26 (need >=0.82); F3 PASS liq $1,747,419 (need >=$30k); F4 FAIL buys/sells 271/308=0.88 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "FLOWER $0.0906 mc $1,941,663 liq $177,852 5m -0.02% 1h -0.73% b/s1h 8/15 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -0.73% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 8/15 < 2x; 1h buys 8 < 25; 5m -0.02% <= 0 | GATE F1 FAIL 5m -0.02% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $177,852 (need >=$30k); F4 FAIL buys/sells 8/15=0.53 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "ALB $0.002178 mc $566,897 liq $46,156 5m +0% 1h +5.23% b/s1h 6/35 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.23% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 6/35 < 2x; 1h buys 6 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $46,156 (need >=$30k); F4 FAIL buys/sells 6/35=0.17 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "BGCI $1.3 mc $101,917 liq $178,339 5m -0.46% 1h +0.34% b/s1h 21/241 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.34% < +100%; vol1h/liq 0.47 < 0.6; buys/sells 21/241 < 2x; 1h buys 21 < 25; 5m -0.46% <= 0 | GATE F1 FAIL 5m -0.46% (need +50..+150); F2 FAIL vol1h/liq 0.47 (need >=0.82); F3 PASS liq $178,339 (need >=$30k); F4 FAIL buys/sells 21/241=0.09 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "MSTRc $57.39 mc $1,559,296 liq $74,685 5m +0% 1h +2.59% b/s1h 0/16 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.59% < +100%; vol1h/liq 0.03 < 0.6; buys/sells 0/16 < 2x; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.03 (need >=0.82); F3 PASS liq $74,685 (need >=$30k); F4 FAIL buys/sells 0/16=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "TIBBIR $0.09553 mc $38,884,171 liq $1,278,553 5m +0% 1h +0.26% b/s1h 6/70 [DexScreener search + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.26% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 6/70 < 2x; 1h buys 6 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $1,278,553 (need >=$30k); F4 FAIL buys/sells 6/70=0.09 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "AVNT $0.04614 mc $16,384,330 liq $383,850 5m +0.65% 1h +5.86% b/s1h 119/64 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.86% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 119/64 < 2x | GATE F1 FAIL 5m +0.65% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $383,850 (need >=$30k); F4 FAIL buys/sells 119/64=1.86 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "BEATS $9.79e-05 mc $67,480 liq $54,079 5m +0% 1h +2.74% b/s1h 1/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.74% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 1 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $54,079 (need >=$30k); F4 FAIL buys/sells 1/0=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "BTCB $0.0263 mc $416,602 liq $124,019 5m +0% 1h +2.89% b/s1h 2/3 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.89% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 2/3 < 2x; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $124,019 (need >=$30k); F4 FAIL buys/sells 2/3=0.67 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "POD $0.2758 mc $23,519,615 liq $2,347,558 5m +0% 1h +2.8% b/s1h 12/4 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.8% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 12 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $2,347,558 (need >=$30k); F4 PASS buys/sells 12/4=3.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "TYBG $3.39e-06 mc $416,855 liq $83,487 5m -0.05% 1h +2.41% b/s1h 1/8 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.41% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 1/8 < 2x; 1h buys 1 < 25; 5m -0.05% <= 0 | GATE F1 FAIL 5m -0.05% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $83,487 (need >=$30k); F4 FAIL buys/sells 1/8=0.12 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "RSGP $0.000455 mc $620,893 liq $111,096 5m +0% 1h -0.02% b/s1h 1/5 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -0.02% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 1/5 < 2x; 1h buys 1 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $111,096 (need >=$30k); F4 FAIL buys/sells 1/5=0.20 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "HOME $1.26e-05 mc $1,260,373 liq $201,028 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $201,028 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "Fartcoin $1.532e-06 mc $153,270 liq $78,546 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $78,546 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "Base is for everyone $0.0001411 mc $141,101 liq $43,764 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $43,764 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "BENJI $0.0005758 mc $575,811 liq $160,021 5m +0.6% 1h -3.15% b/s1h 0/2 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -3.15% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 0/2 < 2x; 1h buys 0 < 25 | GATE F1 FAIL 5m +0.6% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $160,021 (need >=$30k); F4 FAIL buys/sells 0/2=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "CARV $0.01831 mc $2,289,488 liq $205,989 5m +1.06% 1h +4.43% b/s1h 92/65 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.43% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 92/65 < 2x | GATE F1 FAIL 5m +1.06% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $205,989 (need >=$30k); F4 FAIL buys/sells 92/65=1.42 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "SOL $56.32 mc $19,501,480 liq $207,749 5m +0.7% 1h +4.78% b/s1h 700/812 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.78% < +100%; buys/sells 700/812 < 2x | GATE F1 FAIL 5m +0.7% (need +50..+150); F2 PASS vol1h/liq 0.98 (need >=0.82); F3 PASS liq $207,749 (need >=$30k); F4 FAIL buys/sells 700/812=0.86 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "CP $0.003896 mc $5,334,662 liq $97,954 5m +1.07% 1h +4.13% b/s1h 120/92 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.13% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 120/92 < 2x | GATE F1 FAIL 5m +1.07% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $97,954 (need >=$30k); F4 FAIL buys/sells 120/92=1.30 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "cbXRP $0.7329 mc $120,969,846 liq $425,014 5m +0.25% 1h +3.32% b/s1h 408/530 [Chain feed (wide) + DexScreener search + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.32% < +100%; buys/sells 408/530 < 2x | GATE F1 FAIL 5m +0.25% (need +50..+150); F2 PASS vol1h/liq 1.07 (need >=0.82); F3 PASS liq $425,014 (need >=$30k); F4 FAIL buys/sells 408/530=0.77 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "ZEN $3.021 mc $63,458,989 liq $536,305 5m +0.66% 1h +3.82% b/s1h 155/138 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.82% < +100%; vol1h/liq 0.10 < 0.6; buys/sells 155/138 < 2x | GATE F1 FAIL 5m +0.66% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $536,305 (need >=$30k); F4 FAIL buys/sells 155/138=1.12 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "XDP $0.01094 mc $10,941,920 liq $619,482 5m +0.11% 1h +1.09% b/s1h 1261/1256 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.09% < +100%; vol1h/liq 0.32 < 0.6; buys/sells 1261/1256 < 2x | GATE F1 FAIL 5m +0.11% (need +50..+150); F2 FAIL vol1h/liq 0.32 (need >=0.82); F3 PASS liq $619,482 (need >=$30k); F4 FAIL buys/sells 1261/1256=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "eUSD $0.9996 mc $11,972,181 liq $66,565 5m +0.21% 1h +0.59% b/s1h 44/40 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.59% < +100%; vol1h/liq 0.10 < 0.6; buys/sells 44/40 < 2x | GATE F1 FAIL 5m +0.21% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $66,565 (need >=$30k); F4 FAIL buys/sells 44/40=1.10 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "SOGNI $0.002917 mc $12,137,538 liq $528,965 5m +0% 1h +1.06% b/s1h 26/24 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.06% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 26/24 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $528,965 (need >=$30k); F4 FAIL buys/sells 26/24=1.08 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "cbLTC $32.59 mc $2,219,061 liq $39,360 5m +0.04% 1h +2.71% b/s1h 48/71 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.71% < +100%; vol1h/liq 0.24 < 0.6; buys/sells 48/71 < 2x | GATE F1 FAIL 5m +0.04% (need +50..+150); F2 FAIL vol1h/liq 0.24 (need >=0.82); F3 PASS liq $39,360 (need >=$30k); F4 FAIL buys/sells 48/71=0.68 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "MENTE $0.0153 mc $15,302,412 liq $92,341 5m +0.69% 1h +1.46% b/s1h 84/128 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.46% < +100%; vol1h/liq 0.07 < 0.6; buys/sells 84/128 < 2x | GATE F1 FAIL 5m +0.69% (need +50..+150); F2 FAIL vol1h/liq 0.07 (need >=0.82); F3 PASS liq $92,341 (need >=$30k); F4 FAIL buys/sells 84/128=0.66 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "cbZEC $802.8 mc $14,035,347 liq $297,633 5m +0% 1h +7.66% b/s1h 81/1 [Chain feed (wide) + DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +7.66% < +100%; vol1h/liq 0.10 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $297,633 (need >=$30k); F4 PASS buys/sells 81/1=81.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "USCR $0.003637 mc $36,379,168 liq $5,457,007 5m +0.68% 1h +3.14% b/s1h 17/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +3.14% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 17 < 25 | GATE F1 FAIL 5m +0.68% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $5,457,007 (need >=$30k); F4 PASS buys/sells 17/1=17.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "American Crypto Reserve $0.0006546 mc $6,546,463 liq $982,101 5m +0.17% 1h +2.61% b/s1h 15/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.05 < 0.6; 1h buys 15 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.05 (need >=0.82); F3 PASS liq $982,101 (need >=$30k); F4 PASS buys/sells 15/1=15.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "ACR $0.003327 mc $33,276,242 liq $4,991,568 5m +0.17% 1h +2.61% b/s1h 16/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 16 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $4,991,568 (need >=$30k); F4 PASS buys/sells 16/1=16.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "USIO $0.001229 mc $12,291,247 liq $1,843,819 5m +0.17% 1h +2.61% b/s1h 16/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 16 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $1,843,819 (need >=$30k); F4 PASS buys/sells 16/1=16.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "AMDc $445.5 mc $526,519 liq $23,070 5m +0% 1h +1.15% b/s1h 21/1 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.15% < +100%; vol1h/liq 0.02 < 0.6; 1h buys 21 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 FAIL liq $23,070 (need >=$30k); F4 PASS buys/sells 21/1=21.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "DIEM $1886 mc $70,150,957 liq $248,489 5m +1.3% 1h +8.4% b/s1h 226/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +8.4% < +100%; vol1h/liq 0.28 < 0.6 | GATE F1 FAIL 5m +1.3% (need +50..+150); F2 FAIL vol1h/liq 0.28 (need >=0.82); F3 PASS liq $248,489 (need >=$30k); F4 PASS buys/sells 226/0=226.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "TSLAc $406.4 mc $2,482,775 liq $44,326 5m +0.03% 1h +0.72% b/s1h 23/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.72% < +100%; vol1h/liq 0.02 < 0.6; 1h buys 23 < 25 | GATE F1 FAIL 5m +0.03% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $44,326 (need >=$30k); F4 PASS buys/sells 23/0=23.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "AMZNc $252.1 mc $2,569,782 liq $28,192 5m +0% 1h +0.6% b/s1h 15/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.6% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 15 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $28,192 (need >=$30k); F4 PASS buys/sells 15/0=15.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.283e-05 mc $11,805 liq $15,788 5m +123% 1h +123% b/s1h 51/26 [Chain feed (wide) + GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.41 < 0.6; buys/sells 51/26 < 2x | GATE F1 PASS 5m +123% (need +50..+150); F2 FAIL vol1h/liq 0.41 (need >=0.82); F3 FAIL liq $15,788 (need >=$30k); F4 FAIL buys/sells 51/26=1.96 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.302e-05 mc $11,978 liq $15,756 5m +0% 1h +130% b/s1h 54/25 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.37 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.37 (need >=0.82); F3 FAIL liq $15,756 (need >=$30k); F4 PASS buys/sells 54/25=2.16 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.122e-05 mc $10,320 liq $14,651 5m +0% 1h +98.75% b/s1h 44/22 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +98.75% < +100%; vol1h/liq 0.33 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.33 (need >=0.82); F3 FAIL liq $14,651 (need >=$30k); F4 PASS buys/sells 44/22=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.278e-05 mc $11,759 liq $15,545 5m +0% 1h +130% b/s1h 54/28 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.40 < 0.6; buys/sells 54/28 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.40 (need >=0.82); F3 FAIL liq $15,545 (need >=$30k); F4 FAIL buys/sells 54/28=1.93 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.187e-05 mc $10,921 liq $15,066 5m +0% 1h +111% b/s1h 48/25 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.37 < 0.6; buys/sells 48/25 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.37 (need >=0.82); F3 FAIL liq $15,066 (need >=$30k); F4 FAIL buys/sells 48/25=1.92 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "SNDKB $1.134e-06 mc $6,352 liq $12,703 5m +0% 1h +0% b/s1h 2/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $12,703 (need >=$30k); F4 PASS buys/sells 2/1=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "P45BASE $1.288e-05 mc $12,888 liq $12,888 5m +0% 1h +0.78% b/s1h 2/2 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +0.78% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 2/2 < 2x; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $12,888 (need >=$30k); F4 FAIL buys/sells 2/2=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "VERDITUR $1.01e-07 mc $10,107 liq $10,107 5m +0% 1h -0.18% b/s1h 2/3 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h -0.18% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 2/3 < 2x; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $10,107 (need >=$30k); F4 FAIL buys/sells 2/3=0.67 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "summary: 146 addresses from {\"DexScreener latest profiles\": 0, \"DexScreener latest boosts\": 0, \"DexScreener top boosts\": 0, \"GeckoTerminal trending\": 40, \"GeckoTerminal new pools\": 40, \"DexScreener search\": 86, \"Chain feed (wide)\": 67, \"chain pools tracked\": 6000}, 146 priced, 60 hard-filtered, 0 honeypot-checked, 0 buys"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "F7",
+   "text": "summary: 0 checked (pass 0, fail 0, unknown 0), 0 fresh GoPlus fetches, 0 cached, 0 rate-capped"
+  },
+  {
+   "t": "2026-12-05T09:18:25-05:00",
+   "type": "SCOUT",
+   "text": "stats: round 4.2s, ledger lock held 0.43s, new pools first seen 0, 429s {}"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "HOPE $1.397e-05 mc $13,978 liq $10,740 5m +19.94% 1h +37.83% b/s1h 37/11 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +37.83% < +100%; vol1h/liq 0.24 < 0.6 | GATE F1 FAIL 5m +19.94% (need +50..+150); F2 FAIL vol1h/liq 0.24 (need >=0.82); F3 FAIL liq $10,740 (need >=$30k); F4 PASS buys/sells 37/11=3.36 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "SQT $0.004542 mc $908,577 liq $181,173 5m +1.6% 1h +41.89% b/s1h 264/65 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: 1h +41.89% < +100%; vol1h/liq 0.09 < 0.6 | GATE F1 FAIL 5m +1.6% (need +50..+150); F2 FAIL vol1h/liq 0.09 (need >=0.82); F3 PASS liq $181,173 (need >=$30k); F4 PASS buys/sells 264/65=4.06 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "DRB $6.375e-05 mc $6,291,995 liq $626,944 5m +0.3% 1h +5.31% b/s1h 59/12 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.31% < +100%; vol1h/liq 0.02 < 0.6 | GATE F1 FAIL 5m +0.3% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $626,944 (need >=$30k); F4 PASS buys/sells 59/12=4.92 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.729e-05 mc $15,902 liq $18,301 5m +1.39% 1h +206% b/s1h 87/43 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern ok but failed gate (F1-F7)/score/liq | GATE F1 FAIL 5m +1.39% (need +50..+150); F2 FAIL vol1h/liq 0.62 (need >=0.82); F3 FAIL liq $18,301 (need >=$30k); F4 PASS buys/sells 87/43=2.02 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "bsdETH $1453 mc $158,690 liq $160,995 5m +0.22% 1h +4.35% b/s1h 243/20 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.35% < +100%; vol1h/liq 0.00 < 0.6 | GATE F1 FAIL 5m +0.22% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $160,995 (need >=$30k); F4 PASS buys/sells 243/20=12.15 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "Basecat $0.003474 mc $3,474,051 liq $197,860 5m +0% 1h +3.83% b/s1h 11/1 [DexScreener search + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.83% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 11 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $197,860 (need >=$30k); F4 PASS buys/sells 11/1=11.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "MUc $726.6 mc $1,126,784 liq $25,063 5m +0.27% 1h +1.9% b/s1h 28/4 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.9% < +100%; vol1h/liq 0.04 < 0.6 | GATE F1 FAIL 5m +0.27% (need +50..+150); F2 FAIL vol1h/liq 0.04 (need >=0.82); F3 FAIL liq $25,063 (need >=$30k); F4 PASS buys/sells 28/4=7.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "MfT $1.938e-07 mc $19,385 liq $18,825 5m +0% 1h +2.68% b/s1h 48/10 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.68% < +100%; vol1h/liq 0.01 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $18,825 (need >=$30k); F4 PASS buys/sells 48/10=4.80 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "CHIP $0.01822 mc $36,454,521 liq $136,829 5m +1.77% 1h +7.15% b/s1h 76/30 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +7.15% < +100%; vol1h/liq 0.01 < 0.6 | GATE F1 FAIL 5m +1.77% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $136,829 (need >=$30k); F4 PASS buys/sells 76/30=2.53 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "A\u200aB\u200aR $3.093e-05 mc $3,093,113 liq $376,929 5m -0.3% 1h +2.97% b/s1h 18/8 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: 1h +2.97% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 18 < 25; 5m -0.3% <= 0 | GATE F1 FAIL 5m -0.3% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $376,929 (need >=$30k); F4 PASS buys/sells 18/8=2.25 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "ANTS $0.1953 mc $7,999,068 liq $2,824,194 5m +0.01% 1h -0.73% b/s1h 45/13 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -0.73% < +100%; vol1h/liq 0.00 < 0.6 | GATE F1 FAIL 5m +0.01% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $2,824,194 (need >=$30k); F4 PASS buys/sells 45/13=3.46 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "Surplus $0.0001433 mc $14,330,739 liq $901,985 5m +0% 1h +16.3% b/s1h 7/8 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +16.3% < +100%; vol1h/liq 0.06 < 0.6; buys/sells 7/8 < 2x; 1h buys 7 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.06 (need >=0.82); F3 PASS liq $901,985 (need >=$30k); F4 FAIL buys/sells 7/8=0.88 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "HOPE $0.0005387 mc $538,732 liq $52,064 5m -4.68% 1h +13.72% b/s1h 110/126 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +13.72% < +100%; buys/sells 110/126 < 2x; 5m -4.68% <= 0 | GATE F1 FAIL 5m -4.68% (need +50..+150); F2 FAIL vol1h/liq 0.78 (need >=0.82); F3 PASS liq $52,064 (need >=$30k); F4 FAIL buys/sells 110/126=0.87 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.957e-05 mc $18,004 liq $19,263 5m +0% 1h +249% b/s1h 94/43 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.56 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.56 (need >=0.82); F3 FAIL liq $19,263 (need >=$30k); F4 PASS buys/sells 94/43=2.19 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "NOCK $0.01009 mc $24,256,139 liq $657,723 5m +1.19% 1h +0.76% b/s1h 54/24 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.76% < +100%; vol1h/liq 0.03 < 0.6 | GATE F1 FAIL 5m +1.19% (need +50..+150); F2 FAIL vol1h/liq 0.03 (need >=0.82); F3 PASS liq $657,723 (need >=$30k); F4 PASS buys/sells 54/24=2.25 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.999e-05 mc $18,385 liq $19,520 5m +0% 1h +252% b/s1h 96/45 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.64 (need >=0.82); F3 FAIL liq $19,520 (need >=$30k); F4 PASS buys/sells 96/45=2.13 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.867e-05 mc $17,172 liq $18,851 5m +0% 1h +229% b/s1h 92/46 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.62 (need >=0.82); F3 FAIL liq $18,851 (need >=$30k); F4 PASS buys/sells 92/46=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "OTF $1.213e-06 mc $121,387 liq $108,028 5m +0.7% 1h +3.6% b/s1h 18/9 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.6% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 18 < 25 | GATE F1 FAIL 5m +0.7% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $108,028 (need >=$30k); F4 PASS buys/sells 18/9=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "NOF $2.406e-06 mc $240,627 liq $191,278 5m +0.68% 1h +3.52% b/s1h 18/9 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.52% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 18 < 25 | GATE F1 FAIL 5m +0.68% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $191,278 (need >=$30k); F4 PASS buys/sells 18/9=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "MSFTc $445.8 mc $1,278,902 liq $176,282 5m +0.14% 1h +0.69% b/s1h 145/77 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.69% < +100%; buys/sells 145/77 < 2x | GATE F1 FAIL 5m +0.14% (need +50..+150); F2 FAIL vol1h/liq 0.65 (need >=0.82); F3 PASS liq $176,282 (need >=$30k); F4 FAIL buys/sells 145/77=1.88 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "cbHYPE $58.16 mc $5,259,592 liq $442,064 5m +1.42% 1h +4.5% b/s1h 283/190 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.5% < +100%; buys/sells 283/190 < 2x | GATE F1 FAIL 5m +1.42% (need +50..+150); F2 FAIL vol1h/liq 0.62 (need >=0.82); F3 PASS liq $442,064 (need >=$30k); F4 FAIL buys/sells 283/190=1.49 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "AXIS $0.05259 mc $8,678,826 liq $2,370,858 5m +2.41% 1h +3.75% b/s1h 98/58 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.75% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 98/58 < 2x | GATE F1 FAIL 5m +2.41% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $2,370,858 (need >=$30k); F4 FAIL buys/sells 98/58=1.69 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "BIO $0.01091 mc $23,415,136 liq $206,679 5m +1.35% 1h +4.34% b/s1h 49/28 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.34% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 49/28 < 2x | GATE F1 FAIL 5m +1.35% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $206,679 (need >=$30k); F4 FAIL buys/sells 49/28=1.75 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "RIVER $0.5546 mc $10,871,978 liq $10,101 5m +3.56% 1h +8.85% b/s1h 116/122 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +8.85% < +100%; vol1h/liq 0.47 < 0.6; buys/sells 116/122 < 2x | GATE F1 FAIL 5m +3.56% (need +50..+150); F2 FAIL vol1h/liq 0.47 (need >=0.82); F3 FAIL liq $10,101 (need >=$30k); F4 FAIL buys/sells 116/122=0.95 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "ACR $0.000135 mc $134,994 liq $53,143 5m -19.31% 1h +36.56% b/s1h 183/123 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: 1h +36.56% < +100%; buys/sells 183/123 < 2x; 5m -19.31% <= 0 | GATE F1 FAIL 5m -19.31% (need +50..+150); F2 PASS vol1h/liq 2.02 (need >=0.82); F3 PASS liq $53,143 (need >=$30k); F4 FAIL buys/sells 183/123=1.49 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "ACR $7.325e-07 mc $73,255 liq $13,911 5m +0.85% 1h +4.85% b/s1h 133/89 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.85% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 133/89 < 2x | GATE F1 FAIL 5m +0.85% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $13,911 (need >=$30k); F4 FAIL buys/sells 133/89=1.49 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "WBR $2.187e-07 mc $21,872 liq $24,037 5m +0.79% 1h +4.26% b/s1h 133/89 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.26% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 133/89 < 2x | GATE F1 FAIL 5m +0.79% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $24,037 (need >=$30k); F4 FAIL buys/sells 133/89=1.49 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "KNTQ $0.1853 mc $527,193 liq $506,324 5m +0.91% 1h +3.71% b/s1h 545/428 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.71% < +100%; vol1h/liq 0.26 < 0.6; buys/sells 545/428 < 2x | GATE F1 FAIL 5m +0.91% (need +50..+150); F2 FAIL vol1h/liq 0.26 (need >=0.82); F3 PASS liq $506,324 (need >=$30k); F4 FAIL buys/sells 545/428=1.27 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "AAPLc $346.8 mc $2,195,709 liq $352,612 5m +0.02% 1h +0.37% b/s1h 151/105 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.37% < +100%; vol1h/liq 0.48 < 0.6; buys/sells 151/105 < 2x | GATE F1 FAIL 5m +0.02% (need +50..+150); F2 FAIL vol1h/liq 0.48 (need >=0.82); F3 PASS liq $352,612 (need >=$30k); F4 FAIL buys/sells 151/105=1.44 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "MAGIC $0.06002 mc $20,377,672 liq $196,057 5m +1.81% 1h +3.88% b/s1h 43/34 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.88% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 43/34 < 2x | GATE F1 FAIL 5m +1.81% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $196,057 (need >=$30k); F4 FAIL buys/sells 43/34=1.26 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "FLOCK $0.02013 mc $10,693,228 liq $384,750 5m +0.47% 1h +4.02% b/s1h 60/46 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.02% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 60/46 < 2x | GATE F1 FAIL 5m +0.47% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $384,750 (need >=$30k); F4 FAIL buys/sells 60/46=1.30 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "ANTc $128.7 mc $1,529,989 liq $111,312 5m +0.09% 1h +0.34% b/s1h 6/2 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.34% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 6 < 25 | GATE F1 FAIL 5m +0.09% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $111,312 (need >=$30k); F4 PASS buys/sells 6/2=3.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "AIDOG $0.003867 mc $3,867,429 liq $220,379 5m +0% 1h +0.4% b/s1h 3/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.4% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 3 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $220,379 (need >=$30k); F4 PASS buys/sells 3/0=3.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "ICP $1.47 mc $474,348 liq $216,272 5m +1.09% 1h +4.75% b/s1h 185/180 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.75% < +100%; vol1h/liq 0.24 < 0.6; buys/sells 185/180 < 2x | GATE F1 FAIL 5m +1.09% (need +50..+150); F2 FAIL vol1h/liq 0.24 (need >=0.82); F3 PASS liq $216,272 (need >=$30k); F4 FAIL buys/sells 185/180=1.03 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "SNDKc $832 mc $1,907,373 liq $1,156,406 5m +0.19% 1h +3.04% b/s1h 435/418 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.04% < +100%; vol1h/liq 0.54 < 0.6; buys/sells 435/418 < 2x | GATE F1 FAIL 5m +0.19% (need +50..+150); F2 FAIL vol1h/liq 0.54 (need >=0.82); F3 PASS liq $1,156,406 (need >=$30k); F4 FAIL buys/sells 435/418=1.04 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "TAO $143.6 mc $2,245,756 liq $188,654 5m +0.74% 1h +6.25% b/s1h 55/57 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +6.25% < +100%; vol1h/liq 0.15 < 0.6; buys/sells 55/57 < 2x | GATE F1 FAIL 5m +0.74% (need +50..+150); F2 FAIL vol1h/liq 0.15 (need >=0.82); F3 PASS liq $188,654 (need >=$30k); F4 FAIL buys/sells 55/57=0.96 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "CTR $0.01477 mc $22,166,236 liq $625,279 5m -0.15% 1h +6.9% b/s1h 405/456 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +6.9% < +100%; vol1h/liq 0.21 < 0.6; buys/sells 405/456 < 2x; 5m -0.15% <= 0 | GATE F1 FAIL 5m -0.15% (need +50..+150); F2 FAIL vol1h/liq 0.21 (need >=0.82); F3 PASS liq $625,279 (need >=$30k); F4 FAIL buys/sells 405/456=0.89 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "NVDAc $133.7 mc $10,684,398 liq $2,070,395 5m +0.15% 1h +1.62% b/s1h 464/549 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.62% < +100%; vol1h/liq 0.49 < 0.6; buys/sells 464/549 < 2x | GATE F1 FAIL 5m +0.15% (need +50..+150); F2 FAIL vol1h/liq 0.49 (need >=0.82); F3 PASS liq $2,070,395 (need >=$30k); F4 FAIL buys/sells 464/549=0.85 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "VELVET $0.06563 mc $16,295,973 liq $1,085,865 5m +0.44% 1h +0.71% b/s1h 371/349 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.71% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 371/349 < 2x | GATE F1 FAIL 5m +0.44% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $1,085,865 (need >=$30k); F4 FAIL buys/sells 371/349=1.06 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "ZRO $0.7153 mc $4,031,060 liq $133,808 5m +0.9% 1h +5.27% b/s1h 156/251 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.27% < +100%; vol1h/liq 0.32 < 0.6; buys/sells 156/251 < 2x | GATE F1 FAIL 5m +0.9% (need +50..+150); F2 FAIL vol1h/liq 0.32 (need >=0.82); F3 PASS liq $133,808 (need >=$30k); F4 FAIL buys/sells 156/251=0.62 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "PEPE $3.013e-09 mc $1,267,691 liq $168,196 5m +0% 1h +1.48% b/s1h 5/2 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.48% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 5 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $168,196 (need >=$30k); F4 PASS buys/sells 5/2=2.50 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "SPCXc $132 mc $4,292,152 liq $992,487 5m +0.05% 1h +1.05% b/s1h 269/317 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.05% < +100%; vol1h/liq 0.27 < 0.6; buys/sells 269/317 < 2x | GATE F1 FAIL 5m +0.05% (need +50..+150); F2 FAIL vol1h/liq 0.27 (need >=0.82); F3 PASS liq $992,487 (need >=$30k); F4 FAIL buys/sells 269/317=0.85 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "GOOGLc $280.5 mc $10,582,495 liq $1,747,655 5m -0.15% 1h +0.88% b/s1h 268/308 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.88% < +100%; vol1h/liq 0.26 < 0.6; buys/sells 268/308 < 2x; 5m -0.15% <= 0 | GATE F1 FAIL 5m -0.15% (need +50..+150); F2 FAIL vol1h/liq 0.26 (need >=0.82); F3 PASS liq $1,747,655 (need >=$30k); F4 FAIL buys/sells 268/308=0.87 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "FLOWER $0.0906 mc $1,941,663 liq $177,852 5m -0.02% 1h -0.73% b/s1h 8/15 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -0.73% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 8/15 < 2x; 1h buys 8 < 25; 5m -0.02% <= 0 | GATE F1 FAIL 5m -0.02% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $177,852 (need >=$30k); F4 FAIL buys/sells 8/15=0.53 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "ALB $0.002178 mc $566,897 liq $46,156 5m +0% 1h +5.23% b/s1h 6/35 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.23% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 6/35 < 2x; 1h buys 6 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $46,156 (need >=$30k); F4 FAIL buys/sells 6/35=0.17 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "TIBBIR $0.09688 mc $39,434,334 liq $1,296,381 5m +1.41% 1h +1.68% b/s1h 7/70 [DexScreener search + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.68% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 7/70 < 2x; 1h buys 7 < 25 | GATE F1 FAIL 5m +1.41% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $1,296,381 (need >=$30k); F4 FAIL buys/sells 7/70=0.10 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "BGCI $1.3 mc $101,917 liq $178,339 5m -0.46% 1h +0.34% b/s1h 21/241 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.34% < +100%; vol1h/liq 0.47 < 0.6; buys/sells 21/241 < 2x; 1h buys 21 < 25; 5m -0.46% <= 0 | GATE F1 FAIL 5m -0.46% (need +50..+150); F2 FAIL vol1h/liq 0.47 (need >=0.82); F3 PASS liq $178,339 (need >=$30k); F4 FAIL buys/sells 21/241=0.09 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "MSTRc $57.39 mc $1,559,296 liq $74,685 5m +0% 1h +2.59% b/s1h 0/16 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.59% < +100%; vol1h/liq 0.03 < 0.6; buys/sells 0/16 < 2x; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.03 (need >=0.82); F3 PASS liq $74,685 (need >=$30k); F4 FAIL buys/sells 0/16=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "AVNT $0.04614 mc $16,384,330 liq $383,850 5m +0.65% 1h +5.86% b/s1h 119/64 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +5.86% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 119/64 < 2x | GATE F1 FAIL 5m +0.65% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $383,850 (need >=$30k); F4 FAIL buys/sells 119/64=1.86 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "BEATS $9.79e-05 mc $67,480 liq $54,079 5m +0% 1h +2.74% b/s1h 1/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.74% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 1 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $54,079 (need >=$30k); F4 FAIL buys/sells 1/0=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "BTCB $0.0263 mc $416,602 liq $124,019 5m +0% 1h +2.89% b/s1h 2/3 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.89% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 2/3 < 2x; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $124,019 (need >=$30k); F4 FAIL buys/sells 2/3=0.67 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "POD $0.2758 mc $23,519,615 liq $2,347,558 5m +0% 1h +3.69% b/s1h 11/4 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.69% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 11 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $2,347,558 (need >=$30k); F4 PASS buys/sells 11/4=2.75 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "TYBG $3.39e-06 mc $416,855 liq $83,487 5m -0.05% 1h +2.41% b/s1h 1/8 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.41% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 1/8 < 2x; 1h buys 1 < 25; 5m -0.05% <= 0 | GATE F1 FAIL 5m -0.05% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $83,487 (need >=$30k); F4 FAIL buys/sells 1/8=0.12 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "RSGP $0.000455 mc $620,893 liq $111,096 5m +0% 1h -0.02% b/s1h 1/5 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -0.02% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 1/5 < 2x; 1h buys 1 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $111,096 (need >=$30k); F4 FAIL buys/sells 1/5=0.20 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "HOME $1.26e-05 mc $1,260,373 liq $201,028 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $201,028 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "Fartcoin $1.532e-06 mc $153,270 liq $78,546 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $78,546 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "Base is for everyone $0.0001411 mc $141,101 liq $43,764 5m +0% 1h +0% b/s1h 0/0 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 0 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $43,764 (need >=$30k); F4 FAIL buys/sells 0/0=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "BENJI $0.0005758 mc $575,811 liq $160,021 5m +0.6% 1h -3.15% b/s1h 0/2 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h -3.15% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 0/2 < 2x; 1h buys 0 < 25 | GATE F1 FAIL 5m +0.6% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 PASS liq $160,021 (need >=$30k); F4 FAIL buys/sells 0/2=0.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "CARV $0.01831 mc $2,289,488 liq $205,989 5m +1.06% 1h +4.43% b/s1h 92/65 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.43% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 92/65 < 2x | GATE F1 FAIL 5m +1.06% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $205,989 (need >=$30k); F4 FAIL buys/sells 92/65=1.42 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "CP $0.003896 mc $5,334,662 liq $97,954 5m +1.07% 1h +4.13% b/s1h 120/92 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.13% < +100%; vol1h/liq 0.02 < 0.6; buys/sells 120/92 < 2x | GATE F1 FAIL 5m +1.07% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $97,954 (need >=$30k); F4 FAIL buys/sells 120/92=1.30 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "SOL $56.21 mc $19,464,993 liq $207,439 5m +0.6% 1h +4.5% b/s1h 696/820 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +4.5% < +100%; buys/sells 696/820 < 2x | GATE F1 FAIL 5m +0.6% (need +50..+150); F2 PASS vol1h/liq 0.99 (need >=0.82); F3 PASS liq $207,439 (need >=$30k); F4 FAIL buys/sells 696/820=0.85 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "cbXRP $0.7329 mc $120,969,846 liq $425,014 5m +0.25% 1h +3.32% b/s1h 408/530 [Chain feed (wide) + DexScreener search + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.32% < +100%; buys/sells 408/530 < 2x | GATE F1 FAIL 5m +0.25% (need +50..+150); F2 PASS vol1h/liq 1.07 (need >=0.82); F3 PASS liq $425,014 (need >=$30k); F4 FAIL buys/sells 408/530=0.77 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "ZEN $3.021 mc $63,458,989 liq $536,305 5m +0.66% 1h +3.82% b/s1h 155/138 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +3.82% < +100%; vol1h/liq 0.10 < 0.6; buys/sells 155/138 < 2x | GATE F1 FAIL 5m +0.66% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $536,305 (need >=$30k); F4 FAIL buys/sells 155/138=1.12 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "XDP $0.01093 mc $10,938,162 liq $619,370 5m +0.04% 1h +1.2% b/s1h 1269/1257 [Chain feed (wide) + GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.2% < +100%; vol1h/liq 0.32 < 0.6; buys/sells 1269/1257 < 2x | GATE F1 FAIL 5m +0.04% (need +50..+150); F2 FAIL vol1h/liq 0.32 (need >=0.82); F3 PASS liq $619,370 (need >=$30k); F4 FAIL buys/sells 1269/1257=1.01 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "eUSD $0.9996 mc $11,972,181 liq $66,565 5m +0.21% 1h +0.59% b/s1h 44/40 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.59% < +100%; vol1h/liq 0.10 < 0.6; buys/sells 44/40 < 2x | GATE F1 FAIL 5m +0.21% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $66,565 (need >=$30k); F4 FAIL buys/sells 44/40=1.10 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "SOGNI $0.002919 mc $12,143,025 liq $529,084 5m +0.05% 1h +1.04% b/s1h 26/24 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.04% < +100%; vol1h/liq 0.01 < 0.6; buys/sells 26/24 < 2x | GATE F1 FAIL 5m +0.05% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $529,084 (need >=$30k); F4 FAIL buys/sells 26/24=1.08 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "cbLTC $32.59 mc $2,219,061 liq $39,360 5m +0.04% 1h +2.71% b/s1h 48/71 [DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +2.71% < +100%; vol1h/liq 0.24 < 0.6; buys/sells 48/71 < 2x | GATE F1 FAIL 5m +0.04% (need +50..+150); F2 FAIL vol1h/liq 0.24 (need >=0.82); F3 PASS liq $39,360 (need >=$30k); F4 FAIL buys/sells 48/71=0.68 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "MENTE $0.0153 mc $15,302,808 liq $92,356 5m -0.31% 1h +0.37% b/s1h 83/129 [GeckoTerminal trending] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.37% < +100%; vol1h/liq 0.07 < 0.6; buys/sells 83/129 < 2x; 5m -0.31% <= 0 | GATE F1 FAIL 5m -0.31% (need +50..+150); F2 FAIL vol1h/liq 0.07 (need >=0.82); F3 PASS liq $92,356 (need >=$30k); F4 FAIL buys/sells 83/129=0.64 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "cbZEC $802.8 mc $14,035,347 liq $297,633 5m +0% 1h +7.66% b/s1h 81/1 [Chain feed (wide) + DexScreener search] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +7.66% < +100%; vol1h/liq 0.10 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.10 (need >=0.82); F3 PASS liq $297,633 (need >=$30k); F4 PASS buys/sells 81/1=81.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "USCR $0.003637 mc $36,379,168 liq $5,457,007 5m +0.68% 1h +3.14% b/s1h 17/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +3.14% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 17 < 25 | GATE F1 FAIL 5m +0.68% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $5,457,007 (need >=$30k); F4 PASS buys/sells 17/1=17.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "American Crypto Reserve $0.0006546 mc $6,546,463 liq $982,101 5m +0.17% 1h +2.61% b/s1h 15/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.05 < 0.6; 1h buys 15 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.05 (need >=0.82); F3 PASS liq $982,101 (need >=$30k); F4 PASS buys/sells 15/1=15.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "ACR $0.003327 mc $33,276,242 liq $4,991,568 5m +0.17% 1h +2.61% b/s1h 16/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 16 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $4,991,568 (need >=$30k); F4 PASS buys/sells 16/1=16.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "USIO $0.001229 mc $12,291,247 liq $1,843,819 5m +0.17% 1h +2.61% b/s1h 16/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +2.61% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 16 < 25 | GATE F1 FAIL 5m +0.17% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 PASS liq $1,843,819 (need >=$30k); F4 PASS buys/sells 16/1=16.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "AMDc $445.5 mc $526,519 liq $23,070 5m +0% 1h +1.15% b/s1h 21/1 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +1.15% < +100%; vol1h/liq 0.02 < 0.6; 1h buys 21 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 FAIL liq $23,070 (need >=$30k); F4 PASS buys/sells 21/1=21.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "DIEM $1886 mc $70,150,957 liq $248,489 5m +1.3% 1h +8.4% b/s1h 226/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +8.4% < +100%; vol1h/liq 0.28 < 0.6 | GATE F1 FAIL 5m +1.3% (need +50..+150); F2 FAIL vol1h/liq 0.28 (need >=0.82); F3 PASS liq $248,489 (need >=$30k); F4 PASS buys/sells 226/0=226.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "TSLAc $406.4 mc $2,482,775 liq $44,326 5m +0.03% 1h +0.72% b/s1h 23/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.72% < +100%; vol1h/liq 0.02 < 0.6; 1h buys 23 < 25 | GATE F1 FAIL 5m +0.03% (need +50..+150); F2 FAIL vol1h/liq 0.02 (need >=0.82); F3 PASS liq $44,326 (need >=$30k); F4 PASS buys/sells 23/0=23.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "AMZNc $252.1 mc $2,569,782 liq $28,192 5m +0% 1h +0.6% b/s1h 15/0 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: age>=6h/unknown (needs fresh_launch <6h); 1h +0.6% < +100%; vol1h/liq 0.01 < 0.6; 1h buys 15 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.01 (need >=0.82); F3 FAIL liq $28,192 (need >=$30k); F4 PASS buys/sells 15/0=15.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.283e-05 mc $11,805 liq $15,788 5m +123% 1h +123% b/s1h 51/26 [Chain feed (wide) + GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.41 < 0.6; buys/sells 51/26 < 2x | GATE F1 PASS 5m +123% (need +50..+150); F2 FAIL vol1h/liq 0.41 (need >=0.82); F3 FAIL liq $15,788 (need >=$30k); F4 FAIL buys/sells 51/26=1.96 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.302e-05 mc $11,978 liq $15,756 5m +0% 1h +130% b/s1h 54/25 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.37 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.37 (need >=0.82); F3 FAIL liq $15,756 (need >=$30k); F4 PASS buys/sells 54/25=2.16 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.122e-05 mc $10,320 liq $14,651 5m +0% 1h +98.75% b/s1h 44/22 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +98.75% < +100%; vol1h/liq 0.33 < 0.6; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.33 (need >=0.82); F3 FAIL liq $14,651 (need >=$30k); F4 PASS buys/sells 44/22=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.278e-05 mc $11,759 liq $15,545 5m +0% 1h +130% b/s1h 54/28 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.40 < 0.6; buys/sells 54/28 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.40 (need >=0.82); F3 FAIL liq $15,545 (need >=$30k); F4 FAIL buys/sells 54/28=1.93 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "988 $1.187e-05 mc $10,921 liq $15,066 5m +0% 1h +111% b/s1h 48/25 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: vol1h/liq 0.37 < 0.6; buys/sells 48/25 < 2x; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.37 (need >=0.82); F3 FAIL liq $15,066 (need >=$30k); F4 FAIL buys/sells 48/25=1.92 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "988 $6.651e-06 mc $6,117 liq $11,371 5m +15.45% 1h +15.45% b/s1h 7/2 [Chain feed (wide)] -> Pass: Pass: winner_pattern unmet: 1h +15.45% < +100%; vol1h/liq 0.07 < 0.6; 1h buys 7 < 25 | GATE F1 FAIL 5m +15.45% (need +50..+150); F2 FAIL vol1h/liq 0.07 (need >=0.82); F3 FAIL liq $11,371 (need >=$30k); F4 PASS buys/sells 7/2=3.50 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "SNDKB $1.134e-06 mc $6,352 liq $12,703 5m +0% 1h +0% b/s1h 2/1 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +0% < +100%; vol1h/liq 0.00 < 0.6; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $12,703 (need >=$30k); F4 PASS buys/sells 2/1=2.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "P45BASE $1.288e-05 mc $12,888 liq $12,888 5m +0% 1h +0.78% b/s1h 2/2 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h +0.78% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 2/2 < 2x; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $12,888 (need >=$30k); F4 FAIL buys/sells 2/2=1.00 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "VERDITUR $1.01e-07 mc $10,107 liq $10,107 5m +0% 1h -0.18% b/s1h 2/3 [GeckoTerminal new pools] -> Pass: Pass: winner_pattern unmet: 1h -0.18% < +100%; vol1h/liq 0.00 < 0.6; buys/sells 2/3 < 2x; 1h buys 2 < 25; 5m +0% <= 0 | GATE F1 FAIL 5m +0% (need +50..+150); F2 FAIL vol1h/liq 0.00 (need >=0.82); F3 FAIL liq $10,107 (need >=$30k); F4 FAIL buys/sells 2/3=0.67 (need >=2); F5 PASS fresh (no TP on ticker/address <6h); F6 PASS exit rule: +10% within 8m or sell; F7 SKIP not checked (2+ other checks failed); F8 SKIP recheck not run (runs only after every other check passes)"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "summary: 145 addresses from {\"DexScreener latest profiles\": 0, \"DexScreener latest boosts\": 0, \"DexScreener top boosts\": 0, \"GeckoTerminal trending\": 40, \"GeckoTerminal new pools\": 40, \"DexScreener search\": 86, \"Chain feed (wide)\": 67, \"chain pools tracked\": 6000}, 145 priced, 59 hard-filtered, 0 honeypot-checked, 0 buys"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "F7",
+   "text": "summary: 0 checked (pass 0, fail 0, unknown 0), 0 fresh GoPlus fetches, 0 cached, 0 rate-capped"
+  },
+  {
+   "t": "2026-12-05T09:18:33-05:00",
+   "type": "SCOUT",
+   "text": "stats: round 3.1s, ledger lock held 0.39s, new pools first seen 0, 429s {}"
+  }
+ ]
+}
