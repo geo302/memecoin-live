@@ -17,8 +17,8 @@ const demoState = { n: 1, real: null, timer: null };
 
 function readBook() {
   const q = new URLSearchParams(location.search).get('book');
-  if (q === 'rio2' || q === 'rio1') return q;
-  try { const s = localStorage.getItem('rioBook'); if (s === 'rio2' || s === 'rio1') return s; } catch (e) {}
+  if (q === 'rio2' || q === 'rio1' || q === 'rio3') return q;
+  try { const s = localStorage.getItem('rioBook'); if (s === 'rio2' || s === 'rio1' || s === 'rio3') return s; } catch (e) {}
   return 'rio1';
 }
 
@@ -35,9 +35,9 @@ export const ctx = {
   },
   bookTrades: (book) => {
     const raw = ctx.raw || {};
-    if (book === 'rio2') {
-      const r = raw.rio2 || {};
-      return [...(r.positions || []), ...(r.trades || [])].map(t => ({ ...t, book: 'rio2' }));
+    if (book === 'rio2' || book === 'rio3') {
+      const r = raw[book] || {};
+      return [...(r.positions || []), ...(r.trades || [])].map(t => ({ ...t, book }));
     }
     const open = (raw.positions && raw.positions.positions) || [];
     const closed = (raw.trades && raw.trades.trades) || [];
@@ -79,7 +79,7 @@ if (booksw) booksw.addEventListener('click', e => {
 
 function viewForBook(raw, book) {
   if (!raw) return raw;
-  if (book !== 'rio2') {
+  if (book !== 'rio2' && book !== 'rio3') {
     return {
       ...raw,
       _book: 'rio1',
@@ -87,13 +87,14 @@ function viewForBook(raw, book) {
       status: { ...(raw.status || {}), book_label: (raw.status && raw.status.book_label) || 'Rio 1', book_id: 'rio1', display_run_name: 'Rio 1' },
     };
   }
-  const r = raw.rio2 || {};
-  const start = r.starting_capital_usd ?? 10000;
+  const r = raw[book] || {};
+  const BK = book === 'rio3' ? { id: 'rio3', label: 'Rio 3', name: r.display_name || 'Rio 3 (Early Runner Lottery)', start: 2000 } : { id: 'rio2', label: 'Rio 2', name: 'Rio 2 (No 25s Wait)', start: 10000 };
+  const start = r.starting_capital_usd ?? BK.start;
   const status = {
     paper_trading: true,
-    book_label: 'Rio 2',
-    book_id: 'rio2',
-    display_run_name: 'Rio 2 (No 25s Wait)',
+    book_label: BK.label,
+    book_id: BK.id,
+    display_run_name: BK.name,
     run_number: r.run_number,
     run_start: r.run_start,
     starting_capital_usd: start,
@@ -127,9 +128,9 @@ function viewForBook(raw, book) {
   };
   return {
     ...raw,
-    _book: 'rio2',
+    _book: BK.id,
     status,
-    meta: { ...(raw.meta || {}), book_label: 'Rio 2', book_id: 'rio2', display_run_name: 'Rio 2 (No 25s Wait)', starting_capital_usd: start },
+    meta: { ...(raw.meta || {}), book_label: BK.label, book_id: BK.id, display_run_name: BK.name, starting_capital_usd: start },
     positions: { run: r.run_number, count: (r.positions || []).length, positions: r.positions || [] },
     trades: { run: r.run_number, count: (r.trades || []).length, trades: r.trades || [] },
     equity: r.equity || { starting_capital_usd: start, points: [], realized_steps: [] },
@@ -137,6 +138,7 @@ function viewForBook(raw, book) {
     feed: { updated: r.last_update, count: (r.feed || []).length, lines: r.feed || [] },
     rules: r.rules || raw.rules,
     rio2: raw.rio2,
+    rio3: raw.rio3,
   };
 }
 
@@ -152,12 +154,12 @@ function applyBook(raw, opts = {}) {
 }
 
 function setBook(book) {
-  if (book !== 'rio1' && book !== 'rio2') book = 'rio1';
+  if (book !== 'rio1' && book !== 'rio2' && book !== 'rio3') book = 'rio1';
   const changed = ctx.book !== book;
   ctx.book = book;
   try { localStorage.setItem('rioBook', book); } catch (e) {}
   const usp = new URLSearchParams(location.search);
-  if (book === 'rio2') usp.set('book', 'rio2'); else usp.delete('book');
+  if (book === 'rio2' || book === 'rio3') usp.set('book', book); else usp.delete('book');
   // keep demo/speed if present
   const q = usp.toString();
   history.replaceState(null, '', (q ? '?' + q : '') + (location.hash || ''));
@@ -189,7 +191,7 @@ function renderHeader() {
   const r2s = raw.rio2 || r1s.rio2_summary || {};
   const r1eq = r1s.equity_usd, r1start = r1s.starting_capital_usd ?? 10000;
   const r2eq = r2s.equity_usd ?? 10000, r2start = r2s.starting_capital_usd ?? 10000;
-  const active = ctx.book === 'rio2' ? 'rio2' : 'rio1';
+  const active = ctx.book === 'rio2' || ctx.book === 'rio3' ? ctx.book : 'rio1';
   $('kpis').innerHTML = [
     kpi('Equity · Rio 1', usd(r1eq), 'start ' + usd(r1start, 0) + (active === 'rio1' ? ' · active' : ' · click to view'), cls((r1eq ?? r1start) - r1start), true,
       `data-book="rio1" class="kpi big${active === 'rio1' ? ' on' : ''}"`),
@@ -221,7 +223,7 @@ function renderSrc(now) {
   const m = d.meta || {}, s = d.status || {};
   const key = d.source === SOURCES.LIVE ? 'LIVE' : d.source === SOURCES.SHA ? 'SHA' : d.source === SOURCES.DEMO ? 'DEMO' : 'CACHE';
   const api = apiInfo();
-  const book = ctx.book === 'rio2' ? 'RIO 2' : 'RIO 1';
+  const book = ctx.book === 'rio2' ? 'RIO 2' : ctx.book === 'rio3' ? 'RIO 3' : 'RIO 1';
   $('srcline').innerHTML = [
     `<span>BOOK <b class="yel">${book}</b></span>`,
     `<span>SOURCE <span class="src ${key}">${esc(d.source)}</span></span>`,

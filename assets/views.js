@@ -324,6 +324,18 @@ export function initRio2(el, ctx) {
       positions: r2.positions || [],
       note: '0s F8 wait · instant entry at scout +1%',
     };
+    const r3 = raw.rio3 || null;
+    const c = r3 && {
+      label: 'RIO 3', start: r3.starting_capital_usd ?? 2000,
+      equity: r3.equity_usd, pnl: r3.total_pnl_usd, cash: r3.cash_usd,
+      closed: r3.closed_trades ?? 0, open: r3.open_trades ?? 0,
+      wins: r3.wins ?? 0, losses: r3.losses ?? 0, wr: r3.win_rate_pct,
+      best: r3.best_trade, worst: r3.worst_trade,
+      brk: r3.exit_type_breakdown || {},
+      trades: r3.trades || [],
+      positions: r3.positions || [],
+      note: 'early runner lottery',
+    };
     const block = (x) => `<div>
       <div class="hdr sub">${x.label} · ${esc(x.note)}</div>
       <div class="cards">
@@ -338,7 +350,7 @@ export function initRio2(el, ctx) {
     </div>`;
     el.innerHTML = `<div class="hdr">RIO 1 vs RIO 2 · PAPER TRADING / SIMULATED<span class="sp"></span><span class="dim">use the RIO 1 / RIO 2 switch in the top bar to flip Map, Charts, Trades, Feed, Rules, and Calendar</span></div>
       <div class="pad dim">Same F1–F7, sizing, and exits. Only difference: Rio 2 skips the 25-second F8 wait and enters at the scout price +1%.</div>
-      <div class="bd">${block(a)}${block(b)}</div>
+      <div class="bd">${block(a)}${block(b)}${c ? block(c) : ''}</div>
       <div class="chartgrid">
         <div class="cpanel"><div class="ttl">RIO 1 EXIT TYPES</div><div class="donut" id="vs-dn1"></div><div id="vs-bd1"></div></div>
         <div class="cpanel"><div class="ttl">RIO 2 EXIT TYPES</div><div class="donut" id="vs-dn2"></div><div id="vs-bd2"></div></div>
