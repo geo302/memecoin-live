@@ -1,0 +1,150 @@
+{
+ "run": 2,
+ "updated": "2026-12-12T14:52:50-05:00",
+ "source_note": "Numbers parsed read-only from the bot's round.py at publish time; text rules from ledger.json live_rules.",
+ "entry_gates": [
+  {
+   "id": "F1",
+   "rule": "5m change between +50% and +300%, and 1h change no more than +3500% (skips coins that already ran)",
+   "min": 50.0,
+   "max": 300.0,
+   "h1_max": 3500.0
+  },
+  {
+   "id": "F2",
+   "rule": "1h volume / liquidity >= 0.82",
+   "min": 0.82
+  },
+  {
+   "id": "F3",
+   "rule": "liquidity >= $20,000",
+   "min": 20000.0
+  },
+  {
+   "id": "F4",
+   "rule": "1h buys/sells >= 2",
+   "min": 2.0
+  },
+  {
+   "id": "F5",
+   "rule": "no take-profit exit (runner hard TP +100%) on the same ticker or contract in the last 6h; a +18%/+20% partial take-profit followed by a trailing, breakeven or time-stop exit does not count",
+   "hours": 6.0
+  },
+  {
+   "id": "F6",
+   "rule": "fast move: must touch +10% within 8 min or it is sold (exit rule)",
+   "minutes": 8.0,
+   "min_peak_pct": 10.0
+  },
+  {
+   "id": "F7",
+   "added": "2026-11-23",
+   "rule": "contract safety (GoPlus token_security chain 8453 + honeypot.is): block honeypot/cannot sell, buy or sell tax > 10%, owner can mint/pause/blacklist/change balances (unless renounced), hidden owner, self-destruct, top-10 holders excl. LP/pool/burn > 40%; API error or token not indexed = UNKNOWN = blocked (fail closed); cached 10 min. LP lock/burn % is info only, not a gate (dropped 2026-11-23 07:40 ET). Missing data does not block (rio25b 2026-12-05 02:40 ET: F7 PASS NO_DATA again, as before rio25). rio25 rug guard at entry stays on: pool key + LP provider read on-chain; LP provider / pool initializer on the rugger blacklist = blocked; on-chain liquidity must be live",
+   "max_tax_pct": 10,
+   "max_top10_pct": 40,
+   "min_lp_locked_pct": null,
+   "lp_lock": "info only, not a gate",
+   "fail_closed": true,
+   "no_data_blocks": false,
+   "strict_no_data_shadow": "lab E10",
+   "rug_guard": "rio25: rugger blacklist /home/box/memecoin-paper/state/rugger_blacklist.json"
+  },
+  {
+   "id": "F8",
+   "added": "2026-11-24",
+   "rule": "recheck: wait ~25s after the scout quote, re-quote; skip if price < scout -5% (up-moves do not block; entry = re-quote +1%), liquidity < scout -5%, or the fresh 5m (F1) / buys-sells (F4) now fail",
+   "wait_s": 25.0,
+   "max_price_drop_pct": 5.0,
+   "max_liq_drop_pct": 5.0,
+   "fresh_quote": "since 2026-11-24 (SEAL #7): cache-busted re-quote of the exact pair; identical to the scout or fetch failure = stale = skip"
+  }
+ ],
+ "exits": {
+  "take_profit_pct": 18.0,
+  "take_profit_note": "at +18% sell 50%; runner stop moves to entry +2%, trails 15% below its peak, hard take-profit at +100%",
+  "tp1_sell_pct": 50.0,
+  "runner_trail_pct": 15.0,
+  "runner_hard_tp_pct": 100.0,
+  "exit_speed": "exits trigger on the block the swap lands in (websocket swap feed) with a sell quote kept ready; modeled landing ~3 blocks (~0.5s) after the trigger block (rio23)",
+  "sell_routes": "all sells, stops included, use the private MEV-protected route (rio23c 2026-12-01; the public route for stops was tried 01:52-02:59 ET and reverted: ~3% expected front-run cost vs ~0.8 pt faster fill)",
+  "stop_loss_pct": -7.000000000000001,
+  "breakeven_arm_pct": 10.0,
+  "breakeven_stop_pct": 2.0,
+  "breakeven_note": "once price touches +arm%, stop moves to entry +stop% (covers fees)",
+  "f6_minutes": 8.0,
+  "f6_min_peak_pct": 10.0,
+  "liquidity_exit": "liquidity < $5k or down >50% from entry"
+ },
+ "extra_entry_filters": {
+  "min_score": 12.0,
+  "min_liquidity_usd": 20000.0,
+  "reentry_block_after_tp_h": 2.0,
+  "requote": "instant +-5% re-quote replaced 2026-11-24 by F8 (25s recheck; blocks price or liquidity down > 5%)"
+ },
+ "sizing": {
+  "rule": "1% of pool liquidity (cap 5% of equity); half size for pools under 1h old or of unknown age",
+  "young_pool_h": 1.0,
+  "young_pool_size_mult": 0.5,
+  "pct_of_pool_liquidity": 1.0,
+  "cap_pct_of_equity": 5.0,
+  "min_ticket_usd": 10.0,
+  "cash_cap": "95% of cash",
+  "bankroll_usd": 10000.0,
+  "max_new_per_round": null,
+  "max_open": 6.0,
+  "fees_model": "1% slippage+fees on each buy and each sell"
+ },
+ "halt": {
+  "halt_equity_usd": 5000.0,
+  "note": "no new positions at or below this equity"
+ },
+ "exit_trial": {
+  "id": "exit_e_v1",
+  "start": "2026-11-22T23:23:52-05:00",
+  "note": "couple-of-days trial (USER 23:17 ET Nov 22): TP +20% full sell, breakeven entry+2% after +10%, F6 +10% within 8 min, -10% stop, no trail. Compare against run 1 (archive). | 2026-12-01 rio22b USER: stop -10% -> -7%. | 2026-12-01 rio23 USER: option (e) - 50% at +20%, runner trail 15% / +100% hard TP / stop entry+2%; exit_trial_v1 ended. | 2026-12-01 rio23b USER: first-half trigger +20% -> +18%."
+ },
+ "near_misses": {
+  "definition": "fails exactly ONE of F1-F5, F7, F8, (b), WP; never traded; tracked 30 min; hypothetical outcome under our exit rules",
+  "file": "data/near_misses.json"
+ },
+ "smart_wallets": {
+  "log_only": true,
+  "note": "never blocks or allows a trade",
+  "file": "data/smart_wallets.json"
+ },
+ "live_rules_text": [
+  "ENTRY setup: Only winner_pattern: fresh <6h, 1h >= +100%, vol1h/liq >= 0.6, buys >= 2x sells, buys >= 25, liq >= $10k, 5m > 0 (USER Nov 20 02:25)",
+  "ENTRY (a): No same symbol OR address entry for 2h after a take-profit win (lessons #93, #98)",
+  "ENTRY (b): winner_pattern score >= 12 (lesson #99)",
+  "ENTRY (c): winner_pattern liquidity >= $20,000 (lesson #99)",
+  "GATE F1: 5m change between +50% and +300% inclusive AND 1h change <= +3500% (1h cap rio28b 2026-12-06: replay Nov 28-Dec 6 beat the F1 300 / F3 $20k rules in all 15 runs (5 entry timings x full / 7d / 3d), +$18.8 avg; actual trades with 1h > +3000% across both books: 9 trades, 2 wins, -$71.46. 5m range: +150 -> +300 on rio27b 2026-12-06; 185 -> 150 on 2026-11-24 after SVAG #5). Also re-checked on the F8 fresh quote.",
+  "GATE F2: vol1h/liq >= 0.82 (Nov 22 winner study)",
+  "GATE F3: liquidity >= $20,000 (rio27b 2026-12-06, USER-approved: $30k -> $20k, same as Rio 2 and filter (c); was $26k Nov 22, $30k from 2026-11-24 after SEAL #7)",
+  "GATE F4: 1h buys/sells >= 2.0 (2.0 -> 2.3 on 2026-11-24 after SVAG #5; back to 2.0 on 2026-11-28, USER, after offline backtest: ~2.2 trades/day vs 0.73, 58% wins, est. +$66/day vs +$39/day vs current; small sample)",
+  "GATE F5: No new entry on the same ticker OR contract for 6h after a trade whose FINAL exit is a profitable take-profit (exit 'Take-profit hit': today the +100% runner hard TP; legacy full-TP exits before Dec 1 also count). A TP1 partial take-profit followed by a trailing, breakeven or F6 time-stop exit does NOT start the block (codified rio27b 2026-12-06 to match the code).",
+  "GATE F7 (added 2026-11-23 00:51 ET, user-approved; LP part dropped 2026-11-23 07:4x ET by USER): contract safety via GoPlus token_security (Base 8453) + honeypot.is. BLOCK if honeypot/cannot sell, buy or sell tax > 10%, owner can mint/pause/blacklist/change balances (unless ownership renounced), hidden owner, self-destruct, or top-10 holders excl. LP/pool/burn > 40%. GoPlus error/timeout/token not indexed = F7 UNKNOWN = BLOCK. MISSING FIELDS DO NOT BLOCK: shown as 'F7 PASS NO_DATA' (the strict NO_DATA block ran live 2026-11-24 10:53-12:0x ET after SVAG #5 and was moved by the USER to the Experiments Lab as shadow E10, log only). LP lock/burn % is info only. Cached 10 min per contract (NO_DATA and errors re-checked after 60s); max 20 GoPlus calls/min, 8 new per round.",
+  "GATE F8 (2026-11-24, USER, after SVAG #5 dumped -29% 19s after entry): recheck. A candidate that passes every other check waits until 25s after the scout quote, then is re-quoted (DexScreener). SKIP if price < scout price -5%, liquidity < scout liquidity -5%, price > scout price +10% (spike cap, 2026-11-27 USER), or the fresh 5m change fails F1 (+50..+300% since rio27b), the fresh 1h change is above the F1 1h cap (+3500%, rio28b), or 1h buys/sells fails F4 (>= 2.0). Logged as F8 PASS/FAIL with values in the gate string; F8 FAIL is logged as a near miss. Up-moves up to +10% do not block (entry = re-quote +1%). Runs inside round.py, so watcher.py keeps managing open positions while it waits; no ledger lock is held during the wait. | 2026-11-24 (SEAL #7) FIX: the re-quote is a cache-busted fetch of the exact scouted pair (DexScreener pairs endpoint + nonce + no-cache headers; tokens/v1 fallback). If price + liquidity + 5m/1h txns are byte-identical to the scout after one retry 6s later, or the fetch fails, F8 FAILS as stale. GeckoTerminal pool data is logged as a cross-check only.",
+  "EXIT F6: Time stop: sell at market if the price has not touched +10% within 8 min of entry (before TP1 only; a runner is never time-stopped)",
+  "EXIT TP1 + runner (rio23 2026-12-01, USER, option e; was 'TP +20% full sell'): at +18% sell 50% of the position (+20% until rio23b 2026-12-01, USER); the stop on the rest moves to entry +2%; the runner exits on a 15% fall from its peak, at a +100% hard take-profit, or on its stop. Rio 1's own exit code (rio1_exits.py).",
+  "EXIT breakeven: Once the price touches +10%, stop moves to entry +2% (fees)",
+  "EXIT stop: -7% stop-loss (was -10% until 2026-12-01 rio22b, USER); liquidity collapse exits kept (< $5k or -50% from entry)",
+  "BUY re-quote: replaced 2026-11-24 by GATE F8 (25s recheck); entry = F8 re-quote +1%",
+  "SIZE (2026-11-23 23:4x ET, USER): 1% of pool liquidity per entry, capped at 5% of equity (and 95% of cash); skip if < $10 (e.g. $35k pool -> $350; $200k pool -> 5% cap ~$502 on $10k). Max 3 new per round, max 6 open winner_pattern positions | 2026-11-24 USER (SVAG #5 gap): pools younger than 1h (or unknown age) get HALF size = 0.5 * min(1% liq, 5% equity, 95% cash); skip if < $10 | 2026-11-24 ~20:2x ET: half size for pools < 1h or unknown age remains in force (it was replaced by gate F9 for a few minutes after SEAL #7, then restored when F9 was removed).",
+  "HALT: If equity <= $5,000 (half the $10,000 bankroll): no new positions; status.json halted=true with reason",
+  "OPS: Continuous scanning (next round 10s after the previous ends, so a full scan about every 12-15s; GeckoTerminal responses cached 20s to stay under ~30 req/min; 60s backoff after an HTTP 429); watcher checks every ~3s; supervisor restarts watcher if heartbeat > 20s stale; scout holds the ledger lock only for the booking write",
+  "SAFETY: Honeypot/high-tax block, one-sided flow rug filters, same-symbol-after-loss 2h block, same-contract-after-loss no re-entry (carried from run 1)",
+  "LOG near-misses (2026-11-23): coins failing exactly ONE of F1-F5, F7, F8, (b), WP (2026-11-24: F8 FAIL included; F7 NO_DATA is a PASS, not a failed check) are recorded in near_misses.json/csv with the failed check and margin, tracked 30 min by sidecar.py (max gain, max drawdown, 30m change, TP+20% vs -10% first touch, our exit rules simulated). NEVER traded.",
+  "LOG smart wallets (2026-11-23): buyer wallets of candidates/trades from GeckoTerminal pool trades, scored over time in smart_wallets.json (hit = coin later >= +50% above the wallet's buy; known-good = >= 2 hits and >= 40% hit rate). LOG ONLY: never blocks or allows a trade.",
+  "FEED (rio16 2026-11-28): wide on-chain feed (memecoin-wide/chainfeed.py) watches every new Base pool (Uniswap v2/v3/v4, Aerodrome, Slipstream, forks) + live swaps, ~1s; its shortlist joins DexScreener/GeckoTerminal candidates. Gates unchanged; DexScreener numbers kept when indexed, on-chain metrics only for unindexed pools with full 1h chain history.",
+  "EXECUTION (rio16 2026-11-28): paper fills from REAL quotes for the actual size (KyberSwap route or on-chain V4Quoter/QuoterV2/getAmountOut), 0.8s latency re-quote = fill, swap reverts beyond 8% (buy) / 20% (exit) tolerance (gas still paid), honeypot.is buy/sell tax applied, honeypots refused, Base L2+L1 gas in USD. Replaces the flat 1% slippage (kept only as a flagged fallback when no quote exists on exit).",
+  "SPEED (rio16 2026-11-28): exits checked every 1s on-chain (was 2s); chain pre-gate trigger starts a scout round immediately.",
+  "EXECUTION TIMING (rio17 2026-11-28): fills now use a live-like inclusion model. Decision -> build quote (measured) -> sign 50ms -> submit (measured one-way RTT) -> next 200ms Base block (+1 block with 10% miss chance) -> price = real on-chain pool state at that landing block, blended by our priority-fee percentile. Route: PRIVATE (protected RPC, no sandwich), priority fee p75 from eth_feeHistory added to gas. Token approval charged once per token (Permit2 path). Slippage caps kept (8% buy / 20% sell); reverts pay gas. Each trade also logs ideal/instant/public/private shadow fills (state/exec_shadow.csv). Paper only: no wallet, no keys, nothing sent.",
+  "SPEED (rio23 2026-12-01, USER): exits trigger on the block the swap lands in. Websocket swap feed for open pools (wss://base.drpc.org, fallback publicnode; RPC poll every 0.2s stays as backup and cross-check) wakes the watcher at once; a verified sell quote for each open position size is kept ready (refreshed ~1.5s), so a triggered sell needs no network call before submit. Inclusion model unchanged and honest: sign 50ms + measured one-way RTT + 100ms private relay, block publish assumed 80ms before our socket saw it -> lands ~3 blocks (~0.5s) after the trigger block (was ~8 blocks / 1.6s). A one-block wick (ABR #15) still cannot be caught from the box: replay +3.5% before and after.",
+  "ROUTE (rio23c 2026-12-01, USER): all sells, including stop-loss, breakeven stop and runner +2% stop, use the private MEV-protected route (public route for stops, rio23b 01:52 ET, reverted: modeled ~3% expected front-run cost outweighed the ~0.8 pt faster fill).",
+  "RIO25 (USER 2026-12-05 00:04 ET) RUG GUARD after entry: pool liquidity read on-chain every ~1s (v4 StateView.getLiquidity / v3 liquidity() / v2 reserves); active liquidity 0, on-chain depth < 50% of entry, or < $5k -> immediate exit on the private route; no sell quote -> unsellable",
+  "RIO25 VALUATION: no price or no verified sell quote for > 60s -> position valued at its executable value ($0 without a quote) in equity and on the dashboard + alert in state/position_alerts.json",
+  "RIO25 POOL KEY: pool id/type, currencies, quote token, fee, tick spacing, hooks, decimals cached in the position at open; pricing never depends on DexScreener",
+  "RIO25b ENTRY: F7 NO_DATA does not block (F7 PASS NO_DATA, approved 2026-12-05 02:40 ET). Blacklist, pool-key/LP, and live on-chain liquidity entry checks stay on."
+ ],
+ "assumptions": "Paper trading only. Prices from DexScreener Base pairs. Fills priced from real quotes for the actual size (impact, LP fee, 0.8s latency, taxes, gas); flat 1% only as a flagged fallback."
+}
