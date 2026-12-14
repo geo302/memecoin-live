@@ -3,7 +3,7 @@
 // The active book (Rio 1 or Rio 2) fills the inner orbits (oldest innermost).
 // The other book can be overlaid on the outer orbits via the "rio-2 trades" / "rio-1 trades" toggle.
 // Green / red halos = won / lost, pulsing white = live/open. Rendered on canvas; positions are stable across polls.
-import { tradeState, ago, usdSigned, pct } from './fmt.js?v=b27rio2';
+import { tradeState, ago, usdSigned, pct } from './fmt.js?v=r3run2';
 
 const COL = { win: '#22c55e', loss: '#ef4444', open: '#f4f6fb' };
 const RGB = { win: '34,197,94', loss: '239,68,68', open: '244,246,251' };
@@ -55,7 +55,7 @@ export function initMap(el, ctx) {
 
   // ---------- data -> orbital layout ----------
   function overlayLabel() {
-    return ctx.book === 'rio2' ? 'rio-1 trades' : 'rio-2 trades';
+    return ctx.book === 'rio3' ? 'rio-3 run 1 trades' : ctx.book === 'rio2' ? 'rio-1 trades' : 'rio-2 trades';
   }
   function syncOverlayLabel() {
     const lab = el.querySelector('#mapoverlay-lab');
@@ -65,7 +65,7 @@ export function initMap(el, ctx) {
     const active = ctx.allTrades().map(t => ({ ...t, layer: 'active', book: t.book || ctx.book || 'rio1' }));
     let other = [];
     if (S.overlay && typeof ctx.bookTrades === 'function') {
-      const ob = ctx.book === 'rio2' ? 'rio1' : 'rio2';
+      const ob = ctx.book === 'rio3' ? 'rio3run1' : ctx.book === 'rio2' ? 'rio1' : 'rio2';   // rio3-restart: Rio 3 overlays its archived run 1
       other = ctx.bookTrades(ob).map(t => ({ ...t, layer: 'other', book: ob }));
     }
     return [...active, ...other];
@@ -109,7 +109,7 @@ export function initMap(el, ctx) {
     const empty = el.querySelector('#mapempty');
     if (!tradesN) {
       const s = ctx.d && ctx.d.scout, st = ctx.d && ctx.d.status;
-      const book = (ctx.book === 'rio2') ? 'Rio 2' : 'Rio 1';
+      const book = (ctx.book === 'rio3') ? 'Rio 3 (run ' + ((ctx.d && ctx.d.status && ctx.d.status.run_number) || 2) + ')' : (ctx.book === 'rio2') ? 'Rio 2' : 'Rio 1';
       empty.innerHTML = `<div class="empty"><b>No trades yet in ${book} — scanner is running</b>
         last scan ${s ? `${s.count ?? (s.rows || []).length} coins · ${s.buys ?? 0} buys` : '—'} · ${st ? `${st.scanner_rounds_last_10min ?? '—'} scans in 10 min · last ${ago(st.scanner_last_round)}` : ''}<br><br>
         <span class="dim">tick “${overlayLabel()}” to overlay the other book’s coins</span></div>`;
@@ -230,7 +230,7 @@ export function initMap(el, ctx) {
         g.fillStyle = '#e8ecf4'; g.fillText(n.label, n.sx, ly);
         if (n === focus) {
           const open = n.st === 'open';
-          g.fillStyle = COL[n.st]; g.fillText(`${usdSigned(open ? n.t.unrealized_pnl_usd : n.t.pnl_usd)} ${pct(open ? n.t.unrealized_pnl_pct : n.t.pnl_pct)} · #${n.t.id}${n.layer === 'other' ? ' · ' + (n.t.book === 'rio2' ? 'Rio 2' : 'Rio 1') : ''}`, n.sx, ly + 14);
+          g.fillStyle = COL[n.st]; g.fillText(`${usdSigned(open ? n.t.unrealized_pnl_usd : n.t.pnl_usd)} ${pct(open ? n.t.unrealized_pnl_pct : n.t.pnl_pct)} · #${n.t.id}${n.layer === 'other' ? ' · ' + (n.t.book === 'rio3run1' ? 'Rio 3 run 1' : n.t.book === 'rio2' ? 'Rio 2' : 'Rio 1') : ''}`, n.sx, ly + 14);
         }
         g.globalAlpha = 1; g.globalCompositeOperation = 'lighter';
       }

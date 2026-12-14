@@ -1,8 +1,8 @@
 // TRADES (+ exit-type breakdown), FEED, RULES and RIO 2 (no 25s wait) views.
-import { price, priceFull, usd, usdSigned, pct, cls, esc, ts, tm, dt, dur, isNum, num, big, md } from './fmt.js?v=b27rio2';
-import { makeTable, toCSV, download } from './table.js?v=b27rio2';
-import { f7tag } from './board.js?v=b27rio2';
-import { loadExtra } from './data.js?v=b27rio2';
+import { price, priceFull, usd, usdSigned, pct, cls, esc, ts, tm, dt, dur, isNum, num, big, md } from './fmt.js?v=r3run2';
+import { makeTable, toCSV, download } from './table.js?v=r3run2';
+import { f7tag } from './board.js?v=r3run2';
+import { loadExtra } from './data.js?v=r3run2';
 
 const EXIT_ORDER = ['TP', 'BREAKEVEN', 'F6_TIME', 'STOP', 'LIQUIDITY', 'TRAIL', 'DISCRETIONARY', 'RESET', 'OTHER'];
 const EXIT_COL = { TP: '#22c55e', BREAKEVEN: '#f4f6fb', F6_TIME: '#9aa3b5', STOP: '#ef4444', LIQUIDITY: '#a5b4fc', TRAIL: '#8b5cf6', DISCRETIONARY: '#6b7590', RESET: '#444c5e', OTHER: '#333' };
@@ -326,7 +326,7 @@ export function initRio2(el, ctx) {
     };
     const r3 = raw.rio3 || null;
     const c = r3 && {
-      label: 'RIO 3', start: r3.starting_capital_usd ?? 2000,
+      label: 'RIO 3', start: r3.starting_capital_usd ?? 10000, exp: r3.expectancy_usd, exp4: r3.expectancy_ex_top4_usd,
       equity: r3.equity_usd, pnl: r3.total_pnl_usd, cash: r3.cash_usd,
       closed: r3.closed_trades ?? 0, open: r3.open_trades ?? 0,
       wins: r3.wins ?? 0, losses: r3.losses ?? 0, wr: r3.win_rate_pct,
@@ -334,7 +334,7 @@ export function initRio2(el, ctx) {
       brk: r3.exit_type_breakdown || {},
       trades: r3.trades || [],
       positions: r3.positions || [],
-      note: 'early runner lottery',
+      note: 'early runner lottery · run ' + (r3.run_number ?? '—'),
     };
     const block = (x) => `<div>
       <div class="hdr sub">${x.label} · ${esc(x.note)}</div>
@@ -343,7 +343,9 @@ export function initRio2(el, ctx) {
         ${card('P&L', usdSigned(x.pnl), cls(x.pnl))}
         ${card('Cash', usd(x.cash ?? x.start))}
         ${card('Closed · open', `${x.closed} · <span class="yel">${x.open}</span>`)}
-        ${card('Win rate', `${isNum(x.wr) ? x.wr.toFixed(1) + '%' : '—'} <span class="dim" style="font-size:12px">${x.wins}W/${x.losses}L</span>`)}
+        ${x.label === 'RIO 3'   // Rio 3 standing rule: expectancy, never win rate
+          ? card('Expectancy / trade', `${isNum(x.exp) ? usdSigned(x.exp) : '—'} <span class="dim" style="font-size:12px">ex-top-4 ${isNum(x.exp4) ? usdSigned(x.exp4) : '—'}</span>`)
+          : card('Win rate', `${isNum(x.wr) ? x.wr.toFixed(1) + '%' : '—'} <span class="dim" style="font-size:12px">${x.wins}W/${x.losses}L</span>`)}
         ${card('Best', x.best ? `#${x.best.id} ${esc(x.best.symbol)} <span class="up">${pct(x.best.pnl_pct)}</span>` : '—')}
         ${card('Worst', x.worst ? `#${x.worst.id} ${esc(x.worst.symbol)} <span class="dn">${pct(x.worst.pnl_pct)}</span>` : '—')}
       </div>

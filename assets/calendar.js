@@ -1,18 +1,18 @@
 // CALENDAR: black P&L calendar (green / red days) + Day Breakdown + @whatscoinbase Trophy Room flex-card generator.
 // Days are bucketed by the ET date of each closed trade's exit_time. Reads ctx data only; never writes anything.
 // Trophy cards are drawn on a <canvas> (what you see is exactly what downloads). Spec: CLAUDE_PROMPT.md "CALENDAR".
-import { usd, usdSigned, pct, cls, esc, isNum, dur, tm, TZ } from './fmt.js?v=b27rio2';
-import { openTradeReplay } from './replay.js?v=b27rio2';
-import { seedFrom, preloadArtLayer, drawAnimeBackdrop } from './backdrop.js?v=b27rio2';
-import { preloadPfp, drawPfp } from './pfp.js?v=b27rio2';
+import { usd, usdSigned, pct, cls, esc, isNum, dur, tm, TZ } from './fmt.js?v=r3run2';
+import { openTradeReplay } from './replay.js?v=r3run2';
+import { seedFrom, preloadArtLayer, drawAnimeBackdrop } from './backdrop.js?v=r3run2';
+import { preloadPfp, drawPfp } from './pfp.js?v=r3run2';
 preloadPfp();
 
 const BACKDROPS = [
   { id: 'auto', name: 'Auto · coin' },
-  { id: 'win-emerald', name: 'Emerald', src: 'assets/trophy/win-emerald.webp?v=b27rio2' },
-  { id: 'trophy-gold', name: 'Gold', src: 'assets/trophy/trophy-gold.webp?v=b27rio2' },
-  { id: 'galaxy-void', name: 'Void', src: 'assets/trophy/galaxy-void.webp?v=b27rio2' },
-  { id: 'battle-crimson', name: 'Crimson', src: 'assets/trophy/battle-crimson.webp?v=b27rio2' },
+  { id: 'win-emerald', name: 'Emerald', src: 'assets/trophy/win-emerald.webp?v=r3run2' },
+  { id: 'trophy-gold', name: 'Gold', src: 'assets/trophy/trophy-gold.webp?v=r3run2' },
+  { id: 'galaxy-void', name: 'Void', src: 'assets/trophy/galaxy-void.webp?v=r3run2' },
+  { id: 'battle-crimson', name: 'Crimson', src: 'assets/trophy/battle-crimson.webp?v=r3run2' },
   { id: 'none', name: 'Stars' },
 ];
 const LS = 'whatscoinbase.trophy.v1';
@@ -84,13 +84,13 @@ function merge(a, b) {
 }
 
 export function initCalendar(el, ctx) {
-  const st = { run: (ctx.book === 'rio2' ? 'rio2' : 'rio1'), month: null, sel: null, card: 'day', bg: 'auto', custom: null, customName: '', sig: '', arch: null, archErr: null, loadingArch: false, tainted: false };
+  const st = { run: (ctx.book === 'rio2' || ctx.book === 'rio3' ? ctx.book : 'rio1'), month: null, sel: null, card: 'day', bg: 'auto', custom: null, customName: '', sig: '', arch: null, archErr: null, loadingArch: false, tainted: false };
   try { const s = JSON.parse(localStorage.getItem(LS) || '{}'); if (s.bg) st.bg = s.bg; if (s.custom) { st.custom = s.custom; st.customName = s.customName || 'custom'; } } catch (e) { /* ignore */ }
   const save = () => { try { localStorage.setItem(LS, JSON.stringify({ bg: st.bg, custom: st.custom && st.custom.length < 2.5e6 ? st.custom : null, customName: st.customName })); } catch (e) { /* quota */ } };
   const imgCache = {};
 
   el.innerHTML = `<div class="hdr"><span>CALENDAR · DAILY P&amp;L</span><span class="dim" style="font-weight:400">paper trading · days by exit time (ET)</span><span class="sp"></span>
-      <span class="seg" id="cal-run"><button data-run="rio1">RIO 1</button><button data-run="rio2">RIO 2</button><button data-run="both">BOTH BOOKS</button></span></div>
+      <span class="seg" id="cal-run"><button data-run="rio1">RIO 1</button><button data-run="rio2">RIO 2</button><button data-run="rio3">RIO 3</button><button data-run="both">ALL BOOKS</button></span></div>
     <div class="cal-wrap">
       <div class="cal-left">
         <div class="cal-nav"><button id="cal-prev" aria-label="Previous month">‹</button><div id="cal-title" class="cal-title"></div><button id="cal-next" aria-label="Next month">›</button><button id="cal-today" class="ghost">LATEST</button></div>
@@ -113,14 +113,20 @@ export function initCalendar(el, ctx) {
     }
     const base1 = (raw.status && raw.status.starting_capital_usd) ?? (raw.meta && raw.meta.starting_capital_usd) ?? 10000;
     const base2 = r2src.starting_capital_usd ?? 10000;
-    return { rio1: r1, base1, rio2: r2, base2 };
+    const r3src = raw.rio3 || {};   // rio3-restart: Rio 3 run 2 + archived run 1 (own starting capital per run)
+    const r3 = (r3src.trades || []).map(t => ({ ...t, book: 'rio3' }));
+    const pr3 = r3src.previous_run || {};
+    const r3a = (pr3.trades || []).map(t => ({ ...t, book: 'rio3', run: pr3.run || 1 }));
+    return { rio1: r1, base1, rio2: r2, base2, rio3: r3, base3: r3src.starting_capital_usd ?? 10000, rio3a: r3a, base3a: pr3.starting_capital_usd ?? 2000 };
   }
   function days() {
     const s = sources();
     const d1 = bucket(s.rio1, s.base1);
     if (st.run === 'rio1') return d1;
     const d2 = bucket(s.rio2, s.base2);
-    return st.run === 'rio2' ? d2 : merge(d1, d2);
+    if (st.run === 'rio2') return d2;
+    const d3 = merge(bucket(s.rio3a, s.base3a), bucket(s.rio3, s.base3));
+    return st.run === 'rio3' ? d3 : merge(merge(d1, d2), d3);
   }
 
   // ---------------- calendar ----------------
@@ -145,7 +151,9 @@ export function initCalendar(el, ctx) {
       sumItem('Month P&L', money(md.length ? mp : null), cls(mp), md.length ? `${pct(mBase ? mp / mBase * 100 : null, 2)} of equity` : 'no closed trades'),
       sumItem('Return on deployed', pct(mInv ? mp / mInv * 100 : null, 2), cls(mp), mInv ? usd(mInv) + ' deployed' : ''),
       sumItem('Green · red days', `<span class="up">${gw}</span> <span class="dim">·</span> <span class="dn">${rl}</span>`, '', `${md.length} trading day${md.length === 1 ? '' : 's'}`),
-      sumItem('Win rate', tw + tl ? (tw / (tw + tl) * 100).toFixed(1) + '%' : '—', '', `<span class="up">${tw}W</span> / <span class="dn">${tl}L</span>`),
+      st.run === 'rio3'   // Rio 3 standing rule: expectancy, never win rate
+        ? sumItem('Expectancy', tw + tl ? usdSigned(mp / (tw + tl)) : '—', '', `per trade · ${tw + tl} trades`)
+        : sumItem('Win rate', tw + tl ? (tw / (tw + tl) * 100).toFixed(1) + '%' : '—', '', `<span class="up">${tw}W</span> / <span class="dn">${tl}L</span>`),
       sumItem('Best day', best ? money(best.pnl) : '—', best ? cls(best.pnl) : '', best ? shortDay(best.key) : ''),
     ].join('') + (ctx.demo ? '<div class="cs wide"><span class="tagd">DEMO</span> <span class="dim">earlier days are synthetic sample data</span></div>' : '');
     // grid
@@ -297,7 +305,7 @@ export function initCalendar(el, ctx) {
         symbol: (d.trades[0] && d.trades[0].symbol) || key, address: 'DAY-' + key };
     }
     const t = d.trades.find(x => cardKey(x) === st.card) || d.trades[0];
-    return { kind: 'trade', title: String(t.symbol || '?').toUpperCase(), sub: `TRADE #${t.id}${t.book === 'rio2' ? ' · RIO 2' : t.book === 'rio1' ? ' · RIO 1' : ''} · ${t.exit_type || 'EXIT'} · ${dur(t.hold_seconds)}`, pnl: t.pnl_usd,
+    return { kind: 'trade', title: String(t.symbol || '?').toUpperCase(), sub: `TRADE #${t.id}${t.book === 'rio3' ? ' · RIO 3' + (t.run === 1 ? ' RUN 1' : '') : t.book === 'rio2' ? ' · RIO 2' : t.book === 'rio1' ? ' · RIO 1' : ''} · ${t.exit_type || 'EXIT'} · ${dur(t.hold_seconds)}`, pnl: t.pnl_usd,
       rows: [['PNL', pct(t.pnl_pct, 2), cls(t.pnl_pct)], ['Invested', usd(t.usd_in)], ['Position', usd(t.usd_out)]],
       foot: `${shortDay(key)} · ${tm(t.entry_time)} → ${tm(t.exit_time)} ET`, slug: String(t.symbol || 'trade').toLowerCase().replace(/[^a-z0-9]+/g, '') || 'trade', win: t.pnl_usd > 0, demo: !!t._demo,
       symbol: t.symbol, address: t.address || '' };
@@ -424,7 +432,7 @@ export function initCalendar(el, ctx) {
 
   let shown = false;
   return {
-    update(d, opts) { if (opts && opts.bookChanged) st.run = ctx.book === 'rio2' ? 'rio2' : 'rio1'; if (shown) render(); },
+    update(d, opts) { if (opts && opts.bookChanged) st.run = ctx.book === 'rio2' || ctx.book === 'rio3' ? ctx.book : 'rio1'; if (shown) render(); },
     reset() { st.month = null; st.sel = null; st.sig = ''; },
     visible(v) { if (v) { shown = true; render(); } },
   };

@@ -1,13 +1,13 @@
-import { loadAll, nextDelay, fileUrl, loadArchive, apiInfo, STALE_MS, SOURCES } from './data.js?v=b27rio2';
-import { makeDemo } from './demo.js?v=b27rio2';
-import { usd, usdSigned, pct, cls, ts, ago, tm, esc, isNum } from './fmt.js?v=b27rio2';
-import { initMap } from './map.js?v=b27rio2';
-import { initBoard } from './board.js?v=b27rio2';
-import { initCharts } from './charts.js?v=b27rio2';
-import { initTrades, initFeed, initRules, initRio2 } from './views.js?v=b27rio2';
-import { openTrade, closePanel } from './detail.js?v=b27rio2';
-import { initCalendar } from './calendar.js?v=b27rio2';
-import { initWhatIf } from './whatif.js?v=b27rio2';
+import { loadAll, nextDelay, fileUrl, loadArchive, apiInfo, STALE_MS, SOURCES } from './data.js?v=r3run2';
+import { makeDemo } from './demo.js?v=r3run2';
+import { usd, usdSigned, pct, cls, ts, ago, tm, esc, isNum } from './fmt.js?v=r3run2';
+import { initMap } from './map.js?v=r3run2';
+import { initBoard } from './board.js?v=r3run2';
+import { initCharts } from './charts.js?v=r3run2';
+import { initTrades, initFeed, initRules, initRio2 } from './views.js?v=r3run2';
+import { openTrade, closePanel } from './detail.js?v=r3run2';
+import { initCalendar } from './calendar.js?v=r3run2';
+import { initWhatIf } from './whatif.js?v=r3run2';
 
 const qs = new URLSearchParams(location.search);
 const DEMO = qs.get('demo') === '1';
@@ -35,6 +35,10 @@ export const ctx = {
   },
   bookTrades: (book) => {
     const raw = ctx.raw || {};
+    if (book === 'rio3run1') {   // rio3-restart: Rio 3 run 1 (archived, read-only history)
+      const pr = (raw.rio3 && raw.rio3.previous_run) || {};
+      return (pr.trades || []).map(t => ({ ...t, book: 'rio3', run: pr.run || 1 }));
+    }
     if (book === 'rio2' || book === 'rio3') {
       const r = raw[book] || {};
       return [...(r.positions || []), ...(r.trades || [])].map(t => ({ ...t, book }));
@@ -125,6 +129,9 @@ function viewForBook(raw, book) {
     scanner_rounds_last_10min: raw.status && raw.status.scanner_rounds_last_10min,
     scanner_last_round_seconds: raw.status && raw.status.scanner_last_round_seconds,
     last_update: r.last_update,
+    expectancy_usd: r.expectancy_usd,
+    expectancy_ex_top4_usd: r.expectancy_ex_top4_usd,
+    previous_run: r.previous_run ? { run: r.previous_run.run, summary: r.previous_run.summary } : null,
   };
   return {
     ...raw,
@@ -192,15 +199,23 @@ function renderHeader() {
   const r1eq = r1s.equity_usd, r1start = r1s.starting_capital_usd ?? 10000;
   const r2eq = r2s.equity_usd ?? 10000, r2start = r2s.starting_capital_usd ?? 10000;
   const active = ctx.book === 'rio2' || ctx.book === 'rio3' ? ctx.book : 'rio1';
+  const r3s = raw.rio3 || {};
+  const r3eq = r3s.equity_usd, r3start = r3s.starting_capital_usd ?? 10000;
+  const expTxt = v => isNum(v) ? usdSigned(v) : '—';
+  const pr3 = (r3s.previous_run && r3s.previous_run.summary) || null;
   $('kpis').innerHTML = [
     kpi('Equity · Rio 1', usd(r1eq), 'start ' + usd(r1start, 0) + (active === 'rio1' ? ' · active' : ' · click to view'), cls((r1eq ?? r1start) - r1start), true,
       `data-book="rio1" class="kpi big${active === 'rio1' ? ' on' : ''}"`),
     kpi('Rio 2 · no 25s wait', usd(r2eq), `${r2s.closed_trades ?? 0} closed · ${r2s.open_trades ?? 0} open` + (isNum(r2s.win_rate_pct) ? ` · ${r2s.win_rate_pct.toFixed(1)}%` : '') + (active === 'rio2' ? ' · active' : ' · click to view'), cls((r2eq ?? r2start) - r2start), true,
       `data-book="rio2" class="kpi big${active === 'rio2' ? ' on' : ''}"`),
+    kpi('Rio 3 · early runners', usd(r3eq), `run ${r3s.run_number ?? '—'} · ${r3s.closed_trades ?? 0} closed · ${r3s.open_trades ?? 0} open · exp ${expTxt(r3s.expectancy_usd)}` + (active === 'rio3' ? ' · active' : ' · click to view'), cls((r3eq ?? r3start) - r3start), true,
+      `data-book="rio3" class="kpi big${active === 'rio3' ? ' on' : ''}"`),
     kpi('Total P&L', usdSigned(s.total_pnl_usd), pct(s.total_return_pct, 2), cls(s.total_pnl_usd), true),
     kpi('Cash', usd(s.cash_usd), 'open value ' + usd(s.open_positions_value_usd)),
     kpi('Realized · unreal.', usdSigned(s.realized_pnl_usd), 'unrealized ' + usdSigned(s.unrealized_pnl_usd), cls(s.realized_pnl_usd)),
-    kpi('Win rate', isNum(s.win_rate_pct) ? s.win_rate_pct.toFixed(1) + '%' : '—', `<span class="up">${s.wins ?? 0}W</span> / <span class="dn">${s.losses ?? 0}L</span>`),
+    active === 'rio3'   // Rio 3 standing rule: expectancy, never win rate
+      ? kpi('Expectancy / trade', expTxt(s.expectancy_usd), 'ex-top-4 ' + expTxt(s.expectancy_ex_top4_usd) + (pr3 ? ` · run 1: ${usdSigned(pr3.realized_pnl_usd)} (${pr3.closed_trades} tr, exp ${usdSigned(pr3.expectancy_usd)})` : ''), cls(s.expectancy_usd))
+      : kpi('Win rate', isNum(s.win_rate_pct) ? s.win_rate_pct.toFixed(1) + '%' : '—', `<span class="up">${s.wins ?? 0}W</span> / <span class="dn">${s.losses ?? 0}L</span>`),
     kpi('Closed · open', `${s.closed_trades ?? 0} · <span class="yel">${s.open_trades ?? 0}</span>`, 'avg W ' + pct(s.avg_win_pct) + ' · L ' + pct(s.avg_loss_pct)),
     kpi('Best trade', tlink(bt), tsub(bt)),
     kpi('Worst trade', tlink(wt), tsub(wt)),
