@@ -1,0 +1,159 @@
+{
+ "paper_trading": true,
+ "run_number": 2,
+ "run_start": "2026-11-22T23:23:52-05:00",
+ "starting_capital_usd": 10000.0,
+ "equity_usd": 10592.3676,
+ "cash_usd": 10592.3676,
+ "known_error_usd": 8.03,
+ "real_equity_usd": 10584.3376,
+ "open_positions_value_usd": 0,
+ "total_pnl_usd": 592.3676,
+ "total_return_pct": 5.9237,
+ "realized_pnl_usd": 592.3755,
+ "unrealized_pnl_usd": 0,
+ "closed_trades": 87,
+ "open_trades": 0,
+ "wins": 48,
+ "losses": 39,
+ "win_rate_pct": 55.17,
+ "avg_win_pct": 24.689492075360125,
+ "avg_loss_pct": -23.794464216919184,
+ "best_trade": {
+  "id": 47,
+  "symbol": "Nupu",
+  "pnl_usd": 134.56509461938384,
+  "pnl_pct": 78.20369304317072
+ },
+ "worst_trade": {
+  "id": 28,
+  "symbol": "XTX",
+  "pnl_usd": -269.2,
+  "pnl_pct": -100.0
+ },
+ "exit_type_breakdown": {
+  "TP": {
+   "count": 15,
+   "wins": 15,
+   "pnl_usd": 996.7667,
+   "avg_pnl_pct": 29.57948253399635,
+   "avg_gap_vs_trigger_pct": 3.2823801506638737
+  },
+  "STOP": {
+   "count": 25,
+   "wins": 0,
+   "pnl_usd": -798.3318,
+   "avg_pnl_pct": -14.704316042194751,
+   "avg_gap_vs_trigger_pct": -7.13635490202857
+  },
+  "BREAKEVEN": {
+   "count": 18,
+   "wins": 9,
+   "pnl_usd": 44.5673,
+   "avg_pnl_pct": 1.0027223137328374,
+   "avg_gap_vs_trigger_pct": -10.390643413882676
+  },
+  "TRAIL": {
+   "count": 24,
+   "wins": 24,
+   "pnl_usd": 1079.2233,
+   "avg_pnl_pct": 27.624090689798766,
+   "avg_gap_vs_trigger_pct": null
+  },
+  "RUG": {
+   "count": 5,
+   "wins": 0,
+   "pnl_usd": -729.85,
+   "avg_pnl_pct": -100.0,
+   "avg_gap_vs_trigger_pct": null
+  }
+ },
+ "avg_stop_gap_pct": -8.498615209316336,
+ "halted": false,
+ "halt_reason": null,
+ "halt_equity_usd": 5000.0,
+ "exit_trial": {
+  "id": "exit_e_v1",
+  "start": "2026-11-22T23:23:52-05:00",
+  "note": "couple-of-days trial (USER 23:17 ET Nov 22): TP +20% full sell, breakeven entry+2% after +10%, F6 +10% within 8 min, -10% stop, no trail. Compare against run 1 (archive). | 2026-12-01 rio22b USER: stop -10% -> -7%. | 2026-12-01 rio23 USER: option (e) - 50% at +20%, runner trail 15% / +100% hard TP / stop entry+2%; exit_trial_v1 ended. | 2026-12-01 rio23b USER: first-half trigger +20% -> +18%."
+ },
+ "watcher_last_update": "2026-12-19T07:17:43-05:00",
+ "price_fetch_ok": true,
+ "watcher_note": null,
+ "scanner_last_round": "2026-12-19T07:17:41-05:00",
+ "scanner_last_round_seconds": 6.5,
+ "scanner_rounds_last_10min": 54,
+ "scanner_rate_limit_429s_last_round": "{}",
+ "ledger_last_run": "2026-12-19T07:17:41-05:00",
+ "near_misses_total": 2200,
+ "near_misses_tracking": 9,
+ "near_misses_done": 2191,
+ "smart_wallets_known_good": 1955,
+ "smart_wallets_coins_tracked": 3630,
+ "f7_last_round": {
+  "t": "2026-12-19T07:17:43-05:00",
+  "text": "summary: 1 checked (pass 1, fail 0, unknown 0), 0 fresh GoPlus fetches, 1 cached, 0 rate-capped"
+ },
+ "last_update": "2026-12-19T07:17:41-05:00",
+ "book_label": "Rio 1",
+ "book_id": "rio1",
+ "display_run_name": "Rio 1",
+ "rio2_summary": {
+  "book_label": "Rio 2",
+  "display_name": "Rio 2 (No 25s Wait)",
+  "difference": "F1 5m +50% to +250% (Rio 2 own range, no 1h cap), F3 liquidity >= $20k. Aggressive test book: min(10% equity, 1.5% pool liquidity, 95% cash), half size for pools <1h/unknown age, 25% sold at +20% with a trailing runner on the other 75%. Skips the 25-second F8 recheck; instead a 5s on-chain recheck-wait (skip if the price fell more than 3%, entry at the fresh on-chain price).",
+  "f8_wait_s": 0,
+  "equity_usd": 10679.5826,
+  "cash_usd": 10679.5826,
+  "total_pnl_usd": 679.5826,
+  "total_return_pct": 6.7958,
+  "closed_trades": 109,
+  "open_trades": 0,
+  "wins": 47,
+  "losses": 62,
+  "win_rate_pct": 43.12,
+  "best_trade": {
+   "id": 84,
+   "symbol": "ACR",
+   "pnl_usd": 396.4918987175515,
+   "pnl_pct": 72.72278548037481
+  },
+  "worst_trade": {
+   "id": 3,
+   "symbol": "RIVER",
+   "pnl_usd": -530.0129307949632,
+   "pnl_pct": -99.99300647013737
+  },
+  "watcher_last_update": "2026-12-19T07:17:41-05:00"
+ },
+ "rio3_summary": {
+  "book_label": "Rio 3",
+  "display_name": "Rio 3 (Early Runner Lottery)",
+  "equity_usd": 10410.9151,
+  "cash_usd": 10410.9151,
+  "total_pnl_usd": 410.9151,
+  "total_return_pct": 4.1092,
+  "closed_trades": 12,
+  "open_trades": 0,
+  "wins": 5,
+  "losses": 7,
+  "win_rate_pct": 41.67,
+  "best_trade": {
+   "id": 28,
+   "symbol": "ABR",
+   "pnl_usd": 612.5455104819523,
+   "pnl_pct": 605.7609874228167
+  },
+  "worst_trade": {
+   "id": 24,
+   "symbol": "GREMLIN",
+   "pnl_usd": -96.61337153001162,
+   "pnl_pct": -54.03432412193043
+  },
+  "watcher_last_update": "2026-12-19T07:17:41-05:00",
+  "run_number": 2,
+  "starting_capital_usd": 10000.0,
+  "expectancy_usd": 34.2429,
+  "expectancy_ex_top4_usd": -36.0168
+ }
+}
