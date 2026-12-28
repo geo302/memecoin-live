@@ -1,0 +1,21 @@
+---
+symbol: "CRYPTO RESERVE AMERICAN"
+contract: "0x00723079Ba882eE64Da2d4DE0bE0722cB7426953"
+trades: 1
+wins: 0
+losses: 1
+near_misses: 2
+tags: ["coin"]
+---
+# CRYPTO RESERVE AMERICAN (CRYPTORESERVEAMERICA-00726953)
+
+Contract `0x00723079Ba882eE64Da2d4DE0bE0722cB7426953` · https://dexscreener.com/base/0x00723079ba882ee64da2d4de0be0722cb7426953
+
+[[Coins]]
+
+## Trades
+- [[R2-T35 CRYPTORESERVEAMERICA]] loss -2.6%
+
+## Near misses
+- [[NM-0164 CRYPTORESERVEAMERICA]] WIN
+- [[NM-0167 CRYPTORESERVEAMERICA]] WIN
