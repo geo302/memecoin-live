@@ -1,841 +1,735 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>SWEET BAR · Island Cocktail Book</title>
-<meta name="theme-color" content="#06222E" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sweet Bar · The Island Cocktail Book</title><meta name="theme-color" content="#0a8f96"><meta name="build" content="sweetbar-build-e657a4ae28ad">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍹%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://www.thecocktaildb.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Playfair+Display:ital,wght@0,700;0,800;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --ocean-deep: #041923;
-    --ocean-mid: #082B3B;
-    --turquoise: #2CE5DA;
-    --turquoise-soft: rgba(44, 229, 218, 0.16);
-    --sand: #FAD17B;
-    --sand-soft: rgba(250, 209, 123, 0.18);
-    --coral: #FF6B7B;
-    --glass: rgba(7, 30, 42, 0.72);
-    --glass-strong: rgba(5, 22, 32, 0.86);
-    --border: rgba(250, 209, 123, 0.28);
-    --border-aqua: rgba(44, 229, 218, 0.34);
-    --text: #FFFBF2;
-    --text-muted: #CBE2EA;
-    --text-dim: #8BB2C2;
-    --radius-lg: 24px;
-    --radius-md: 15px;
-    --radius-pill: 999px;
-  }
+:root{--ink:#12343b;--ink2:#4d6668;--paper:#fbf3e2;--paper2:#f3e4c6;--gold:#c8963e;--gold2:#f3d48a;--teal:#0a7f86;--deep:#06414c;--coral:#f2604c;--mango:#f59e0b;--acc:#ffb347;--serif:'Playfair Display',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .15 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+--linen:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.07) 0 1px,transparent 1px 3px);
+--foil:linear-gradient(135deg,#b9832c 0%,#f7dc94 28%,#d9a548 50%,#fbe7ad 72%,#b67f2a 100%)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:#0b8f9c;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.noscroll{overflow:hidden}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
 
-  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+/* world */
+#world{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(#5fd6e0,#0a8fa0 60%,#06707f)}
+#world .w{position:absolute;inset:-4%;background-size:cover;background-position:center;will-change:transform,opacity}
+#world .w2{opacity:0;filter:saturate(1.25)}
+#world::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,50,64,.38),rgba(3,60,70,0) 30%,rgba(3,70,80,.18) 70%,rgba(3,60,70,.4))}
+canvas.fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#fxHome{z-index:0}
 
-  body {
-    background: var(--ocean-deep);
-    color: var(--text);
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-    min-height: 100vh;
-    overflow-x: hidden;
-  }
+/* top bar */
+.top{position:fixed;top:calc(10px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:40;width:min(1240px,calc(100% - 20px));display:flex;align-items:center;gap:8px;padding:8px 10px 8px 16px;border-radius:999px;color:#fff;background:rgba(4,58,70,.46);border:1px solid rgba(255,255,255,.35);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);box-shadow:0 10px 30px rgba(0,40,50,.25)}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:700;font-size:20px;margin-right:auto;white-space:nowrap;color:#fff;text-decoration:none}
+.brand i{font-weight:500;color:var(--gold2)}
+.crest{width:32px;height:32px;border-radius:50%;background:var(--foil);display:grid;place-items:center;color:#5a3a0c;flex:none}
+.tb{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);font-size:13px;font-weight:600;white-space:nowrap;transition:.25s}
+.tb:hover{background:rgba(255,255,255,.28)}
+.tb.on{background:#fff;color:var(--deep)}
+.tb.gold{background:var(--foil);color:#3d2706;border-color:transparent;box-shadow:0 4px 14px rgba(200,140,40,.4)}
+.eq{display:inline-flex;gap:2px;align-items:flex-end;height:12px}
+.eq b{width:2.5px;height:4px;background:currentColor;border-radius:2px}
+.on .eq b{animation:eq .9s ease-in-out infinite alternate}.on .eq b:nth-child(2){animation-delay:.3s}.on .eq b:nth-child(3){animation-delay:.6s}
+@keyframes eq{to{height:12px}}
 
-  /* --- LIVE FULL-BLEED ISLAND BEACH BACKGROUND --- */
-  .island-bg {
-    position: fixed; inset: 0; z-index: -2;
-    background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
-    background-size: cover;
-    background-position: center 40%;
-    transform: scale(1.03);
-    filter: saturate(1.18) brightness(0.55);
-  }
-  .island-overlay {
-    position: fixed; inset: 0; z-index: -1;
-    background:
-      radial-gradient(circle at 15% 12%, rgba(44, 229, 218, 0.22), transparent 44%),
-      radial-gradient(circle at 86% 18%, rgba(255, 158, 68, 0.22), transparent 42%),
-      linear-gradient(180deg, rgba(4, 25, 35, 0.56) 0%, rgba(4, 24, 34, 0.78) 55%, rgba(3, 16, 24, 0.94) 100%);
-  }
+/* hero */
+main{position:relative;z-index:1}
+.hero{min-height:min(78vh,720px);max-width:1240px;margin:0 auto;padding:110px 28px 40px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;color:#fff}
+.hero-copy{position:relative}
+.hero-copy::before{content:"";position:absolute;inset:-60px -80px;background:radial-gradient(closest-side,rgba(2,55,70,.55),transparent);z-index:-1}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(64px,9.4vw,132px);line-height:.92;letter-spacing:-.02em;text-shadow:0 6px 40px rgba(0,50,60,.45);margin:14px 0 18px}
+.hero h1 em{display:block;font-weight:500;color:#ffe7a8}
+.hero p{font-size:18px;max-width:30em;font-weight:500;text-shadow:0 1px 12px rgba(0,40,50,.8)}
+.hero .eyebrow{display:inline-block;padding:7px 14px;border-radius:99px;background:rgba(3,55,66,.5);border:1px solid rgba(255,231,168,.6);color:#ffeab5}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .2s,box-shadow .2s;text-decoration:none}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.sun{background:linear-gradient(135deg,#ffb43a,#ff6a4d);color:#fff;box-shadow:0 10px 28px rgba(255,100,60,.45);text-shadow:0 1px 2px rgba(120,30,0,.35)}
+.btn.glassb{background:rgba(255,255,255,.92);color:var(--deep);box-shadow:0 10px 28px rgba(0,50,60,.25)}
+.fan{position:relative;height:430px}
+.fan button{position:absolute;left:50%;top:50%;width:220px;height:320px;margin:-160px 0 0 -110px;border-radius:110px 110px 14px 14px;padding:7px;background:var(--paper);box-shadow:0 24px 50px rgba(0,40,50,.45);transition:transform .5s cubic-bezier(.2,.9,.3,1.2);transform:translateX(var(--x)) rotate(var(--r))}
+.fan button:hover{transform:translateX(var(--x)) translateY(-18px) rotate(0);z-index:5!important}
+.fan .ph{height:100%;border-radius:104px 104px 9px 9px;overflow:hidden;position:relative}
+.fan img{width:100%;height:100%;object-fit:cover}
+.fan button:not(:nth-child(2)) span{visibility:hidden}.fan button:hover span{visibility:visible}
+.fan span{position:absolute;inset:auto 0 0;padding:40px 12px 14px;background:linear-gradient(transparent,rgba(20,15,5,.85));font-family:var(--serif);font-size:19px;line-height:1.15;color:#fff;text-align:center}
+.fan span small{display:block;font:500 10px var(--mono);letter-spacing:.16em;color:var(--gold2);margin-bottom:5px}
 
-  .serif { font-family: 'Playfair Display', Georgia, serif; }
-  .mono { font-family: 'JetBrains Mono', monospace; }
+/* book */
+.bookwrap{max-width:1280px;margin:0 auto;padding:34px 20px 30px;scroll-margin-top:70px}
+.ribbons{display:flex;gap:8px;padding:0 26px;align-items:flex-end;position:relative;z-index:2;margin-bottom:-12px}
+.ribbon{position:relative;flex:1 1 auto;min-width:0;padding:12px 12px 24px;border-radius:10px 10px 0 0;background:var(--linen),linear-gradient(#0f6f78,#0a535c);color:#fff;text-align:left;transform:translateY(10px);transition:transform .35s cubic-bezier(.2,.9,.3,1.3);box-shadow:inset 0 0 0 1px rgba(243,212,138,.45),0 -4px 14px rgba(0,40,50,.2)}
+.ribbon small{display:block;font:500 10px var(--mono);letter-spacing:.14em;color:var(--gold2);text-transform:uppercase}
+.ribbon b{display:block;font:700 16px/1.2 var(--serif);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon:hover{transform:translateY(4px)}
+.ribbon.on{transform:translateY(-6px);padding-bottom:30px;margin-bottom:-6px;background:var(--foil);color:#3a2505}
+.ribbon.on small{color:#6b4710}
+.book{position:relative;z-index:3;padding:14px;border-radius:18px;background:var(--linen),linear-gradient(135deg,#0c6670,#064650 60%,#0a5a63);box-shadow:0 40px 80px rgba(0,35,45,.5),inset 0 0 0 2px rgba(243,212,138,.55),inset 0 0 0 6px #085560,inset 0 0 0 7px rgba(243,212,138,.35)}
+.pages{position:relative;border-radius:8px;background:var(--grain),linear-gradient(90deg,var(--paper) 0,var(--paper) 46%,#ead8b6 50%,var(--paper) 54%);box-shadow:3px 3px 0 #eadbbd,6px 6px 0 #dcc9a5,0 0 0 1px rgba(120,80,20,.25);padding:30px 40px 26px}
+.pages::before{content:"";position:absolute;inset:10px;border:1px solid rgba(184,131,44,.4);border-radius:4px;pointer-events:none}
+.idx-head{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:16px}
+.idx-head h2{font:700 34px/1.1 var(--serif);color:var(--deep);margin-right:auto}
+.idx-head h2 em{font-weight:500;color:#b0731c}
+.search{position:relative;flex:0 1 340px}
+.search svg{position:absolute;left:15px;top:13px;color:var(--teal)}
+.search input{width:100%;height:44px;border-radius:99px;border:1.5px solid rgba(184,131,44,.55);background:#fffdf7;padding:0 16px 0 42px;font-size:16px}
+.chip{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:99px;border:1px solid rgba(10,100,105,.28);background:rgba(255,255,255,.7);font-size:13.5px;font-weight:600;color:var(--deep);white-space:nowrap;transition:.2s;flex:none}
+.chip:hover{border-color:var(--teal);transform:translateY(-1px)}
+.chip.on{background:var(--teal);border-color:var(--teal);color:#fff;box-shadow:0 4px 12px rgba(10,127,134,.35)}
+.chip .dot{width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:inset 0 -2px 2px rgba(0,0,0,.2)}
+.chip.on .dot{outline:2px solid #fff}
+.frow{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:8px 0}
+.flabel{font:600 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#8a5d17;width:92px;flex:none}
+.fgrid{display:flex;flex-wrap:wrap;column-gap:26px}
+.fgrid .flabel{width:auto}
+.more{display:none}
+.pantry{margin:12px 0;padding:16px 18px;border-radius:12px;background:rgba(10,127,134,.08);border:1px dashed rgba(10,127,134,.5)}
+.pantry-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font-size:14px}
+.pantry-h button,.link{color:var(--teal);font-weight:700;text-decoration:underline;font-size:13.5px}
+.pantry .list{display:flex;flex-wrap:wrap;gap:6px;max-height:180px;overflow:auto;padding:2px}
+.pantry .chip{height:32px;font-size:12.5px;padding:0 11px}
+.status{display:flex;align-items:center;gap:12px;margin:18px 0 6px;color:#8a5d17}
+.status::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(184,131,44,.6),transparent)}
 
-  /* --- VIP ISLAND GATE --- */
-  #gate {
-    position: fixed; inset: 0; z-index: 999;
-    display: flex; align-items: center; justify-content: center;
-    padding: 24px;
-    background:
-      linear-gradient(180deg, rgba(4, 25, 35, 0.55), rgba(3, 15, 22, 0.85)),
-      url("https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
-  }
-  #gate.hidden { display: none; }
-  .gate-card {
-    width: 100%; max-width: 410px;
-    background: rgba(6, 28, 39, 0.84);
-    border: 1.5px solid var(--border);
-    border-radius: 30px;
-    padding: 38px 28px 32px;
-    text-align: center;
-    box-shadow: 0 32px 90px rgba(0,0,0,0.68), 0 0 50px rgba(44, 229, 218, 0.16);
-    backdrop-filter: blur(22px);
-  }
-  .gate-badge {
-    display: inline-block; padding: 6px 14px; border-radius: var(--radius-pill);
-    background: var(--turquoise-soft); border: 1px solid var(--border-aqua);
-    color: var(--turquoise); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700;
-    margin-bottom: 14px;
-  }
-  .gate-title { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; color: #FFFBF2; }
-  .gate-sub { font-size: 14px; color: var(--text-muted); line-height: 1.55; margin-bottom: 24px; }
-  .gate-input-wrap { position: relative; margin-bottom: 14px; }
-  .gate-input {
-    width: 100%; padding: 15px 52px 15px 18px;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--border);
-    background: rgba(3, 16, 24, 0.85);
-    color: var(--text); font-size: 16px; letter-spacing: 0.14em;
-    outline: none; text-align: center;
-  }
-  .gate-input:focus { border-color: var(--turquoise); }
-  .gate-toggle {
-    position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
-    background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 13px; padding: 6px;
-  }
-  .gate-btn {
-    width: 100%; padding: 15px; border-radius: var(--radius-md); border: none;
-    background: linear-gradient(135deg, #2CE5DA 0%, #FAD17B 100%);
-    color: #05202B; font-weight: 800; font-size: 15px; letter-spacing: 0.04em;
-    cursor: pointer; transition: transform .15s;
-  }
-  .gate-btn:active { transform: scale(0.98); }
-  .gate-err { color: #FF8B98; font-size: 13px; margin-top: 12px; min-height: 18px; }
+.chap{margin-top:26px}
+.chap-h{display:flex;align-items:baseline;gap:14px;margin-bottom:14px;padding-bottom:10px;border-bottom:3px double rgba(184,131,44,.6)}
+.chap-h .num{font:italic 600 40px/1 var(--serif);color:var(--c2)}
+.chap-h h3{font:700 28px/1.1 var(--serif);color:var(--deep)}
+.chap-h p{margin-left:auto;font:italic 500 16px var(--serif);color:var(--ink2)}
+.entries{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;row-gap:6px;position:relative}
+.entries::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:1px;background:rgba(160,110,40,.3)}
+.entry{position:relative;display:grid;grid-template-columns:118px 1fr;gap:20px;align-items:center;padding:14px;border-radius:14px;cursor:pointer;transform:perspective(800px) rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .25s ease-out,background .25s,box-shadow .25s;animation:rise .5s both;animation-delay:calc(var(--d,0)*40ms)}
+@keyframes rise{from{opacity:0;translate:0 14px}}
+.entry:hover{background:rgba(255,255,255,.75);box-shadow:0 14px 30px rgba(110,75,20,.16),0 0 0 1px rgba(184,131,44,.35)}
+.entry:focus-visible{outline:2px solid var(--teal)}
+.arch{position:relative;height:146px;border-radius:60px 60px 10px 10px;overflow:hidden;background:var(--c);box-shadow:0 0 0 3px var(--paper),0 0 0 4.5px var(--gold),0 10px 20px rgba(80,50,10,.25)}
+.arch img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.entry:hover .arch img{transform:scale(1.08)}
+.e-top{display:flex;align-items:center;gap:10px;font:600 11px var(--mono);letter-spacing:.12em;color:#9a6a1e;text-transform:uppercase;padding-right:40px}
+.new{background:var(--coral);color:#fff;padding:2px 8px;border-radius:99px;font-size:10px}
+.entry h4{font:700 23px/1.15 var(--serif);color:var(--deep);margin:6px 0 5px;padding-right:30px}
+.entry p{font-size:14px;color:var(--ink2);line-height:1.4}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;background:rgba(10,127,134,.1);color:#075e66}
+.tag.adv{background:rgba(242,96,76,.14);color:#b23a28}
+.tag.sw{background:rgba(245,158,11,.18);color:#8a5200}
+.tag.match{background:var(--deep);color:#fff}
+.heart{position:absolute;top:10px;right:8px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#a07a40;transition:.2s}
+.heart:hover{background:rgba(242,96,76,.12)}
+.heart.on{color:var(--coral)}.heart.on svg{fill:currentColor}
+.pop{animation:pop .4s}@keyframes pop{50%{transform:scale(1.35)}}
+.empty{text-align:center;padding:50px 10px}.empty h3{font:700 26px var(--serif);margin-bottom:8px}.empty p{margin-bottom:18px;color:var(--ink2)}
+.folio{display:flex;justify-content:space-between;margin-top:24px;padding-top:12px;border-top:1px solid rgba(184,131,44,.4);color:#8a5d17}
+footer{text-align:center;color:#fff;padding:10px 20px 40px;font-size:14px;text-shadow:0 1px 8px rgba(0,40,50,.9)}
+footer .lock{display:inline-flex;gap:6px;align-items:center;margin-top:10px;padding:6px 14px;border-radius:99px;background:rgba(3,50,60,.5);font-size:12px;opacity:.85}
+footer .lock svg{width:13px;height:13px}
 
-  /* --- MAIN BOOK SHELL --- */
-  #app { max-width: 1220px; margin: 0 auto; padding: 18px 16px 84px; }
-  #app.locked { display: none; }
+/* gate */
+#gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:#0a8fa0 center/cover;transition:opacity .8s,transform 1s}
+#gate::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(0,50,60,.25),rgba(0,40,55,.55))}
+#gate.out{opacity:0;transform:scale(1.08);pointer-events:none}
+.cover{position:relative;width:min(400px,100%);padding:46px 34px 36px 46px;text-align:center;color:#f6dc9c;border-radius:8px 22px 22px 8px;background:var(--linen),radial-gradient(circle at 30% 20%,#12808a,#064650 70%);box-shadow:8px 8px 0 -2px #f3e4c6,12px 12px 0 -2px #dcc9a5,0 40px 80px rgba(0,30,40,.6),inset 14px 0 18px -8px rgba(0,0,0,.55);animation:rise .8s both}
+.cover::before{content:"";position:absolute;inset:14px 14px 14px 24px;border:1.5px solid rgba(243,212,138,.6);outline:1px solid rgba(243,212,138,.3);outline-offset:-7px;border-radius:4px 12px 12px 4px;pointer-events:none}
+.cover .crest{width:64px;height:64px;margin:0 auto 18px}.cover .crest svg{width:30px;height:30px}
+.cover h1{font:800 58px/1 var(--serif);margin:12px 0 10px;background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cover p{color:#e6f6f4;font-size:15px;margin-bottom:24px}
+.cover input{width:100%;height:52px;text-align:center;border-radius:99px;border:1.5px solid rgba(243,212,138,.7);background:rgba(255,255,255,.95);color:var(--deep);font:600 17px var(--mono);letter-spacing:.25em;text-transform:uppercase;margin-bottom:12px}
+.cover input::placeholder{letter-spacing:.12em;color:#7d9294}
+.cover .btn{width:100%;background:var(--foil);color:#3a2505}
+#gateErr{min-height:22px;margin-top:10px;color:#ffc2b8;font-size:14px;font-weight:600}
+.shake{animation:shake .4s}@keyframes shake{25%{translate:-10px}50%{translate:10px}75%{translate:-5px}}
 
-  .topbar {
-    display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    padding: 8px 0 18px; flex-wrap: wrap;
-  }
-  .brand-eyebrow {
-    font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase;
-    color: var(--turquoise); font-weight: 700;
-  }
-  .brand-title { font-size: 36px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }
-  .top-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-  .action-btn {
-    display: inline-flex; align-items: center; gap: 7px;
-    padding: 10px 15px; border-radius: var(--radius-pill);
-    border: 1px solid var(--border);
-    background: var(--glass-strong); color: var(--text);
-    font-size: 13px; font-weight: 600; cursor: pointer;
-    backdrop-filter: blur(14px);
-    transition: all .18s ease;
-  }
-  .action-btn:hover { border-color: var(--turquoise); transform: translateY(-1px); }
-  .action-btn.tropical {
-    background: linear-gradient(135deg, #2CE5DA 0%, #FAD17B 100%);
-    color: #05202B; border-color: transparent; font-weight: 700;
-  }
-  .action-btn.active { border-color: var(--turquoise); background: var(--turquoise-soft); color: var(--turquoise); }
+/* spread */
+#spread{position:fixed;inset:0;z-index:60;overflow:hidden;background:#123;opacity:0;transition:opacity .45s}
+#spread.open{opacity:1}
+.scene{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1s;animation:drift 30s ease-in-out infinite alternate}
+.scene.on{opacity:1}
+@keyframes drift{from{transform:scale(1.04)}to{transform:scale(1.14) translate(-1.5%,1%)}}
+.tint{position:absolute;inset:0;transition:background 1s;pointer-events:none}
+#fxSpread{position:absolute}
+.sbar{position:absolute;z-index:5;top:calc(12px + env(safe-area-inset-top));left:0;right:0;display:flex;align-items:center;gap:8px;padding:0 18px;color:#fff}
+.sbar .tb{background:rgba(10,30,35,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.sbar .tb.on{background:#fff;color:var(--deep)}
+.sbar .where{margin:0 auto;padding:9px 16px;border-radius:99px;background:rgba(10,30,35,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sbar .heart{position:static;width:38px;height:38px;color:#fff;background:rgba(10,30,35,.5);border:1px solid rgba(255,255,255,.3)}
+.sbar .heart.on{color:#ff7a68}
+.stage{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;perspective:1800px}
+.layout{min-height:100%;max-width:1400px;margin:0 auto;padding:70px 28px 24px;display:grid;grid-template-columns:minmax(280px,1.15fr) minmax(0,880px);gap:30px;align-items:center}
+.pour{position:relative;text-align:center;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:min(78vh,700px);padding-bottom:10px}
+.pour .cap{margin-bottom:auto;text-shadow:0 2px 18px rgba(0,0,0,.7)}
+.pour .cap h3{font:italic 600 40px/1.05 var(--serif);margin-top:8px}
+.glassbox{position:relative;width:100%;max-width:320px;cursor:pointer;filter:drop-shadow(0 18px 30px rgba(0,0,0,.4))}
+.glassbox::before{content:"";position:absolute;inset:5% -10%;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 55%,transparent),transparent);z-index:-1}
+.glassbox svg{width:100%;height:auto;display:block;overflow:visible}
+.pourinfo{margin-top:6px;padding:10px 18px;border-radius:18px;background:rgba(10,25,30,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:13px;font-weight:600}
+.pourinfo b{font:700 20px var(--serif);display:block;color:#ffe7a8}
+.liq{transition:transform 1.3s cubic-bezier(.25,.8,.3,1)}
+.wave{animation:wave 3.2s linear infinite}@keyframes wave{to{transform:translateX(-80px)}}
+.bub{animation:bub var(--t,3s) linear infinite;animation-delay:var(--dl,0s);opacity:0}
+@keyframes bub{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translateY(var(--up,-80px));opacity:0}}
+.ice{animation:bob 3.5s ease-in-out infinite alternate}@keyframes bob{to{translate:2px 5px}}
+.garn{transform-box:fill-box;transform-origin:50% 100%;animation:garn .8s .7s cubic-bezier(.3,1.6,.5,1) both}@keyframes garn{from{transform:translateY(-40px) scale(.4);opacity:0}}
+.stream{animation:stream 1.3s ease-out both;transform-box:fill-box;transform-origin:top}@keyframes stream{0%{transform:scaleY(0);opacity:1}20%{transform:scaleY(1)}75%{opacity:.9}100%{opacity:0}}
+.spreadbook{position:relative;padding:10px;border-radius:16px;background:var(--linen),linear-gradient(135deg,#0c6670,#064650);box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 0 0 2px rgba(243,212,138,.6);transform-origin:left center;backface-visibility:hidden}
+.sb-in{display:grid;grid-template-columns:1fr 1fr;border-radius:8px;overflow:hidden;background:var(--grain),linear-gradient(90deg,var(--paper) 44%,#e6d2ad 50%,var(--paper) 56%);box-shadow:3px 3px 0 #eadbbd,5px 5px 0 #d8c4a0}
+.pg{padding:26px 30px 18px;display:flex;flex-direction:column;min-width:0}
+.pg .body{flex:1}
+.pg .folio{margin-top:14px;padding-top:8px;font-size:10px}
+.turn-n{animation:turnN .7s cubic-bezier(.3,.7,.2,1) both}
+.turn-p{animation:turnP .7s cubic-bezier(.3,.7,.2,1) both;transform-origin:right center}
+.turn-o{animation:turnO .8s cubic-bezier(.2,.9,.25,1.05) both;transform-origin:center}
+.turn-big{animation:turnBig 1.5s cubic-bezier(.3,.7,.2,1) both;transform-origin:center}
+@keyframes turnN{from{transform:rotateY(-70deg) translateX(60px);opacity:0;filter:brightness(.7)}}
+@keyframes turnP{from{transform:rotateY(70deg) translateX(-60px);opacity:0;filter:brightness(.7)}}
+@keyframes turnO{from{transform:translateY(60px) rotateX(18deg) scale(.92);opacity:0}}
+@keyframes turnBig{0%{transform:rotateY(-540deg) scale(.4);opacity:0}60%{opacity:1}100%{transform:none}}
+.dphoto{position:relative;height:190px;border-radius:120px 120px 10px 10px;overflow:hidden;margin:4px 30px 18px;box-shadow:0 0 0 4px var(--paper),0 0 0 5.5px var(--gold),0 12px 24px rgba(80,50,10,.25);background:var(--acc)}
+.dphoto img{width:100%;height:100%;object-fit:cover}
+.pg h2{font:800 34px/1.08 var(--serif);color:var(--deep);margin:6px 0}
+.pg .sub{font:italic 500 17px/1.35 var(--serif);color:var(--ink2)}
+.kick{color:#9a6a1e;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.badge{display:inline-block;margin-bottom:8px;padding:5px 12px;border-radius:99px;background:linear-gradient(135deg,#ffb43a,#ff6a4d);color:#fff;font-weight:700;font-size:12.5px}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin:16px 0}
+.bars div{font-size:11.5px;font-weight:700;color:var(--ink2);display:flex;justify-content:space-between;flex-wrap:wrap}
+.bars i{flex-basis:100%;height:6px;border-radius:9px;background:rgba(120,90,40,.15);overflow:hidden;margin-top:3px}
+.bars i::after{content:"";display:block;height:100%;width:var(--v);background:linear-gradient(90deg,#13b5b1,#f5a524,#f2604c);background-size:200px 100%;border-radius:9px;animation:grow 1s both;transform-origin:left}
+@keyframes grow{from{transform:scaleX(0)}}
+.seg{display:inline-flex;background:rgba(10,80,90,.1);border-radius:99px;padding:3px}
+.seg button{height:32px;min-width:38px;padding:0 11px;border-radius:99px;font-size:13px;font-weight:700;color:var(--deep)}
+.seg button.on{background:var(--deep);color:#fff}
+.scaler{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+h5{font:600 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#8a5d17;margin:0 0 10px;display:flex;justify-content:space-between;gap:8px}
+.ing{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:7px 2px;font-size:14.5px;font-weight:500}
+.ing .sw{width:16px;height:16px;border-radius:50%;background:var(--c);flex:none;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.18);display:grid;place-items:center;color:#fff;font-size:11px;font-weight:800}
+.ing .ld{flex:1;min-width:14px;border-bottom:1.5px dotted rgba(150,110,50,.6);align-self:flex-end;margin-bottom:5px}
+.ing .q{font:600 13px var(--mono);color:var(--deep);white-space:nowrap}
+.ing.done .nm{text-decoration:line-through;opacity:.5}.ing.done .sw{background:var(--teal)}
+.prog{height:8px;border-radius:9px;background:rgba(120,90,40,.15);overflow:hidden;margin-bottom:12px}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,#13b5b1,#f5a524);transition:width .5s;border-radius:9px}
+.step{display:grid;grid-template-columns:30px 1fr;gap:12px;width:100%;text-align:left;padding:10px;border-radius:12px;font-size:14.5px;line-height:1.45;margin-bottom:4px;transition:.25s;border:1px solid transparent}
+.step .n{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 15px var(--serif);border:1.5px solid var(--gold);color:#8a5d17}
+.step.cur{background:#fff;border-color:rgba(200,150,62,.6);box-shadow:0 6px 16px rgba(110,75,20,.12)}
+.step.cur .n{background:var(--foil);color:#3a2505;border-color:transparent}
+.step.done{opacity:.55}.step.done .n{background:var(--teal);border-color:var(--teal);color:#fff}
+.nextstep{width:100%;height:44px;margin:6px 0 14px;background:var(--deep);color:#fff;font-size:14px}
+.tip{padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,#fff0c9,#fbe0b0);border:1px solid rgba(200,150,62,.55);font-size:14px;line-height:1.45}
+.tip h5{margin-bottom:4px}
+.navrow{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
+.navrow .tb{background:var(--deep);color:#fff;border:0;height:42px;padding:0 18px}
+.desk-nav{position:absolute;z-index:5;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:10px;color:#fff}
+.desk-nav .tb{background:rgba(10,30,35,.6);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);height:42px;padding:0 20px}
 
-  /* --- BOOK COVER HERO --- */
-  .book-banner {
-    position: relative; overflow: hidden;
-    border-radius: 28px;
-    border: 1.5px solid var(--border);
-    padding: 26px 26px 22px;
-    margin-bottom: 18px;
-    background:
-      linear-gradient(125deg, rgba(6, 30, 42, 0.86) 0%, rgba(10, 42, 54, 0.72) 55%, rgba(255, 138, 76, 0.24) 100%),
-      url("https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
-    box-shadow: 0 22px 60px rgba(0, 0, 0, 0.45);
-    display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
-  }
-  .book-spine-tag {
-    display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.2em;
-    text-transform: uppercase; color: var(--sand); margin-bottom: 8px;
-  }
-  .book-banner h2 { font-size: 28px; font-weight: 700; margin-bottom: 6px; line-height: 1.15; }
-  .book-banner p { color: var(--text-muted); font-size: 14px; max-width: 590px; line-height: 1.5; }
-  .hero-stats { display: flex; gap: 20px; }
-  .stat-num { font-size: 26px; font-weight: 800; color: var(--sand); line-height: 1; }
-  .stat-lbl { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.12em; margin-top: 4px; }
+/* concierge */
+#vibe{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:16px;background:rgba(3,50,60,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.vbox{position:relative;width:min(640px,100%);max-height:92vh;overflow:auto;padding:30px;border-radius:20px;background:var(--grain),var(--paper);box-shadow:0 0 0 8px #085560,0 0 0 10px var(--gold),0 40px 80px rgba(0,0,0,.5);animation:turnO .5s both}
+.vbox h3{font:800 32px/1.1 var(--serif);color:var(--deep);margin:8px 30px 6px 0}
+.vbox>p{color:var(--ink2);margin-bottom:18px}
+.vx{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(10,80,90,.1)}
+.vsteps{display:flex;gap:6px;margin:10px 44px 18px 0}.vsteps i{height:5px;flex:1;border-radius:5px;background:rgba(120,90,40,.18)}.vsteps i.on{background:var(--teal)}
+.vopts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vopt{position:relative;min-height:130px;border-radius:14px;overflow:hidden;background:var(--teal) center/cover;color:#fff;text-align:left;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .25s}
+.vopt::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,rgba(0,20,25,.85))}
+.vopt:hover{transform:scale(1.03)}
+.vopt>*{position:relative}.vopt b{font:700 21px/1.15 var(--serif)}.vopt span{font-size:13px;opacity:.95}
+.toast{position:fixed;z-index:120;left:50%;bottom:80px;transform:translate(-50%,20px);opacity:0;padding:11px 20px;border-radius:99px;background:var(--deep);color:#fff;font-weight:600;font-size:14px;transition:.35s;pointer-events:none;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.mob{display:none}
+.mphoto{display:none}
 
-  /* --- BOOK CHAPTER TABS --- */
-  .chapter-tabs {
-    display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 14px;
-    scrollbar-width: none;
-  }
-  .chapter-tabs::-webkit-scrollbar { display: none; }
-  .chap-tab {
-    flex-shrink: 0;
-    padding: 11px 18px; border-radius: 16px 16px 6px 6px;
-    border: 1px solid var(--border);
-    background: var(--glass);
-    color: var(--text-muted); font-size: 13px; font-weight: 600;
-    cursor: pointer; backdrop-filter: blur(12px);
-    transition: all .18s ease;
-  }
-  .chap-tab.active {
-    background: linear-gradient(135deg, rgba(44,229,218,0.24), rgba(250,209,123,0.24));
-    border-color: var(--sand); color: #FFFBF2;
-    box-shadow: 0 6px 20px rgba(44,229,218,0.16);
-  }
+.navrow{display:none!important}.layout{padding-bottom:78px}
+@media (max-width:1100px) and (min-width:901px){.ribbon b{font-size:13px}.layout{grid-template-columns:220px 1fr;gap:14px}.pg{padding:20px}}
+@media (max-width:900px){
+.mob{display:inline-flex}.desk{display:none!important}
+.top{gap:5px;padding:6px 6px 6px 8px}.brand{font-size:17px;gap:7px}.crest{width:30px;height:30px}
+.tb{height:36px;padding:0 10px;font-size:12px;gap:5px}.tb svg.i{width:16px;height:16px}
+.hero{display:block;min-height:0;padding:92px 20px 26px;text-align:center}
+.hero-copy::before{inset:-30px -40px;background:radial-gradient(closest-side,rgba(2,55,70,.6),transparent)}
+.hero h1{font-size:62px;margin:10px 0}.hero h1 em{display:inline}
+.hero p{font-size:15.5px;margin:0 auto}.hero .eyebrow{font-size:10px}
+.hero-cta{justify-content:center;margin-top:16px;gap:10px}.btn{height:46px;padding:0 20px;font-size:14px}
+.fan{display:none}
+.bookwrap{padding:16px 8px 20px}
+.ribbons{overflow-x:auto;padding:10px 8px 0;gap:6px;scrollbar-width:none}.ribbons::-webkit-scrollbar,.frow::-webkit-scrollbar{display:none}
+.ribbon{flex:none;padding:9px 14px 20px}.ribbon b{font-size:14px}.ribbon.on{padding-bottom:26px}
+.book{padding:7px;border-radius:14px}
+.pages{padding:18px 14px;background:var(--grain),var(--paper);box-shadow:2px 2px 0 #eadbbd}
+.pages::before{inset:5px}
+.idx-head{gap:8px;margin-bottom:8px}.idx-head h2{font-size:25px;flex-basis:100%}
+.search{flex:1 1 100%}
+.frow{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:6px -6px;padding:3px 6px}
+.flabel{display:none}
+.fgrid{display:none}.fgrid.open{display:block}
+.chap{margin-top:16px}.chap-h{gap:10px;margin-bottom:6px}.chap-h .num{font-size:30px}.chap-h h3{font-size:22px}.chap-h p{display:none}
+.entries{grid-template-columns:1fr;gap:0}.entries::before{display:none}
+.entry{grid-template-columns:92px 1fr;gap:14px;padding:12px 4px;border-bottom:1px solid rgba(184,131,44,.25);border-radius:0}
+.entry:hover{background:none;box-shadow:none}
+.arch{height:118px}.entry h4{font-size:19px;margin:4px 0;padding-right:28px}.entry p{font-size:13px}
+.heart{top:4px;right:-6px}.e-top{font-size:10px;gap:6px;padding-right:30px}.tag{font-size:11px;padding:2px 8px}.meta{margin-top:7px;gap:4px}
+.sbar{padding:0 10px;gap:6px}.sbar .where{font-size:9.5px;letter-spacing:.08em;padding:8px 10px}
+.layout{display:block;padding:150px 8px 30px}
+.pour{min-height:0;flex-direction:row;justify-content:space-between;align-items:flex-end;padding:0 8px;margin-bottom:-14px;position:relative;z-index:2;pointer-events:none}
+.pour .cap{display:none}
+.glassbox{width:150px;order:2;pointer-events:auto;margin-bottom:-6px}
+.pourinfo{margin-bottom:28px;text-align:left;padding:9px 14px;max-width:55%}
+.pourinfo b{font-size:17px}
+.spreadbook{padding:6px;border-radius:14px}
+.sb-in{grid-template-columns:1fr;background:var(--grain),var(--paper)}
+.pg{padding:20px 16px 14px}.pg+.pg{border-top:3px double rgba(184,131,44,.5)}
+.pg:first-child .folio{display:none}
+.dphoto{height:190px;margin:4px 18px 16px}
+.pg h2{font-size:29px}
+.navrow .tb{flex:1;justify-content:center;height:46px}
+.vbox{padding:22px 16px}.vbox h3{font-size:26px}.vopt{min-height:112px;padding:11px}.vopt b{font-size:18px}
+.cover{padding:40px 26px 30px 36px}.cover h1{font-size:50px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
-  /* --- INDEX / FILTER CONTROLS --- */
-  .controls {
-    background: var(--glass-strong);
-    border: 1px solid var(--border);
-    border-radius: 24px;
-    padding: 18px;
-    margin-bottom: 20px;
-    backdrop-filter: blur(18px);
-  }
-  .search-input {
-    width: 100%; padding: 13px 16px; border-radius: var(--radius-md);
-    border: 1px solid var(--border); background: rgba(3, 16, 24, 0.85);
-    color: var(--text); font-size: 15px; outline: none; margin-bottom: 14px;
-  }
-  .search-input:focus { border-color: var(--turquoise); }
-  .filter-group { margin-bottom: 12px; }
-  .filter-group:last-child { margin-bottom: 0; }
-  .filter-label {
-    font-size: 11px; text-transform: uppercase; letter-spacing: 0.16em;
-    color: var(--sand); font-weight: 700; margin-bottom: 8px;
-    display: flex; align-items: center; justify-content: space-between;
-  }
-  .pill-row { display: flex; gap: 7px; flex-wrap: wrap; }
-  .pill {
-    padding: 8px 14px; border-radius: var(--radius-pill);
-    border: 1px solid rgba(255,255,255,0.12);
-    background: rgba(255,255,255,0.05);
-    color: var(--text-muted); font-size: 13px; font-weight: 500;
-    cursor: pointer; transition: all .16s ease; white-space: nowrap;
-  }
-  .pill:hover { border-color: var(--turquoise); color: var(--text); }
-  .pill.active {
-    background: var(--turquoise-soft);
-    border-color: var(--turquoise);
-    color: var(--turquoise); font-weight: 700;
-  }
+.fan button:hover span{visibility:visible}
+#fFlavor{padding-left:99px}#fFlavor .flabel{margin-left:-99px}
+.fgrid{column-gap:18px}.fgrid .chip{padding:0 12px}
+.ribbon b{font-size:15px}
+.scene{filter:saturate(1.15)}
+.pour .cap{position:relative;z-index:1}
+.pour .cap::before{content:"";position:absolute;inset:-50px -60px;background:radial-gradient(closest-side,rgba(0,0,0,.4),transparent);z-index:-1}
+@media (max-width:900px){
+.top .crest{display:none}.top{padding-left:16px}.brand{font-size:18px}
+.tb{padding:0 10px;font-size:11.5px}
+#fFlavor{padding-left:6px}
+.ribbon{padding:9px 14px 22px}.ribbon.on{padding-bottom:28px}
+.idx-head h2{display:none}.idx-head{flex-wrap:wrap}
+.idx-head .chip{flex:1 1 auto;justify-content:center;padding:0 10px;font-size:12.5px;gap:5px}
+#randBtn{flex:0 0 44px!important}#randBtn .rl{display:none}
+.hero{padding:96px 18px 22px}
+.layout{padding:150px 10px 90px}
+.pour{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end;margin-bottom:14px;padding:0 6px}
+.mphoto{display:block;height:200px;border-radius:90px 90px 12px 12px;overflow:hidden;border:4px solid var(--paper);box-shadow:0 0 0 1.5px var(--gold),0 14px 30px rgba(0,0,0,.45);background:var(--acc)}
+.mphoto img{width:100%;height:100%;object-fit:cover}
+.glassbox{width:100%;max-height:210px;margin:0;order:0;display:flex;justify-content:center}
+.glassbox svg{height:210px;width:auto;max-width:100%}
+.pourinfo{grid-column:1/-1;max-width:none;margin:0;text-align:center;padding:7px 12px;border-radius:99px;font-size:12.5px}
+.pourinfo b{display:inline;font-size:16px;margin-right:6px}.pourinfo br,.pourinfo span{display:none}
+.dphoto{display:none}
+.desk-nav{bottom:calc(12px + env(safe-area-inset-bottom));width:calc(100% - 24px);max-width:420px}
+.desk-nav .tb{flex:1;justify-content:center;height:46px;font-size:14px;background:rgba(6,65,76,.92);border-color:rgba(243,212,138,.7);box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.sbar .tb{padding:0 9px;font-size:11px}
+}
+@media (max-width:370px){.top .brand{font-size:15px}.eq{display:none}}
 
-  .results-bar {
-    display: flex; align-items: center; justify-content: space-between;
-    margin-bottom: 14px; padding: 0 6px; font-size: 13px; color: var(--text-muted);
-  }
-  .clear-link { background: none; border: none; color: var(--sand); cursor: pointer; font-size: 13px; font-weight: 700; }
+main{overflow-x:clip}
+.hero{overflow:clip;overflow-clip-margin:0px}
+@media (min-width:901px){.hero{overflow:visible}.pour .glassbox{max-width:290px}}
+@media (max-width:900px){
+.hero-copy::before{inset:-30px -18px}
+.stage{bottom:calc(62px + env(safe-area-inset-bottom))}
+.layout{padding:130px 10px 20px}
+.desk-nav{bottom:0;left:0;right:0;transform:none;width:auto;max-width:none;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(5,55,64,.94);border-top:1px solid rgba(243,212,138,.6)}
+.desk-nav .tb{background:rgba(255,255,255,.1);box-shadow:none}
+.glassbox::before{background:radial-gradient(closest-side,rgba(0,0,0,.35),transparent)}
+}@media (max-width:900px){.hero{overflow:visible}.hero-copy::before{inset:-40px -18px}.sbar .where{white-space:normal;text-align:center;line-height:1.25;padding:6px 10px;border-radius:14px}}</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="i-glass" viewBox="0 0 24 24"><path d="M5 4h14l-7 8zM12 12v8M8 20h8M15 4l3-3"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 17v4M17 19h4"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+<symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+<symbol id="i-bottle" viewBox="0 0 24 24"><path d="M10 2h4v5l3 4v10a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V11l3-4zM7 14h10"/></symbol>
+<symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h.01M15 15h.01M15 9h.01M9 15h.01"/></symbol>
+</defs></svg>
 
-  /* --- MENU BOOK CARDS --- */
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
-    gap: 18px;
-  }
-  .card {
-    background: var(--glass-strong);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    cursor: pointer;
-    backdrop-filter: blur(16px);
-    transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
-    display: flex; flex-direction: column;
-  }
-  .card:hover {
-    transform: translateY(-5px);
-    border-color: var(--turquoise);
-    box-shadow: 0 22px 46px rgba(0, 0, 0, 0.55), 0 0 28px rgba(44, 229, 218, 0.14);
-  }
-  .card-img-wrap {
-    position: relative; aspect-ratio: 4 / 3; overflow: hidden;
-    background: #082330;
-  }
-  .card-img { width: 100%; height: 100%; object-fit: cover; transition: transform .42s ease; }
-  .card:hover .card-img { transform: scale(1.06); }
-  .card-img-overlay {
-    position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(4,22,32,0.16) 0%, rgba(4,22,32,0.0) 45%, rgba(5,22,32,0.88) 100%);
-  }
-  .card-badges { position: absolute; top: 12px; left: 12px; right: 52px; display: flex; gap: 6px; flex-wrap: wrap; }
-  .badge {
-    padding: 4px 10px; border-radius: var(--radius-pill);
-    font-size: 11px; font-weight: 700; backdrop-filter: blur(10px);
-  }
-  .badge-simple { background: rgba(44, 229, 218, 0.24); color: #90FFF7; border: 1px solid rgba(44,229,218,0.45); }
-  .badge-advanced { background: rgba(250, 209, 123, 0.24); color: #FFE3A3; border: 1px solid rgba(250,209,123,0.48); }
-  .badge-new { background: linear-gradient(135deg, #FF6B7B, #FF9E44); color: #FFF; }
-  .folio-num {
-    position: absolute; bottom: 10px; left: 14px;
-    font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
-    color: var(--sand); font-weight: 700;
-  }
-  .fav-btn {
-    position: absolute; top: 10px; right: 10px;
-    width: 36px; height: 36px; border-radius: 50%;
-    border: 1px solid rgba(255,255,255,0.22);
-    background: rgba(5, 22, 32, 0.7); color: #FFF;
-    font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center;
-    backdrop-filter: blur(8px);
-  }
-  .fav-btn.saved { color: #FF6B7B; border-color: rgba(255,107,123,0.65); }
-  .card-body { padding: 15px 18px 18px; display: flex; flex-direction: column; flex: 1; }
-  .card-meta {
-    display: flex; align-items: center; justify-content: space-between;
-    font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em;
-    color: var(--turquoise); font-weight: 700; margin-bottom: 6px;
-  }
-  .card-title { font-size: 21px; font-weight: 700; margin-bottom: 6px; line-height: 1.2; }
-  .card-sub { font-size: 13px; color: var(--text-muted); line-height: 1.45; margin-bottom: 14px; flex: 1; }
-  .card-footer {
-    display: flex; align-items: center; justify-content: space-between;
-    padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.09);
-    font-size: 12px; color: var(--text-dim);
-  }
-  .sweet-tag { color: var(--sand); font-weight: 600; }
+<div id="gate" hidden><form class="cover" id="gateForm">
+<div class="crest"><svg class="i"><use href="#i-glass"/></svg></div>
+<div class="eyebrow">Private Island Lounge</div>
+<h1>Sweet Bar</h1>
+<p>The island cocktail book. Enter your lounge code to come in.</p>
+<input id="gateInput" type="text" placeholder="LOUNGE CODE" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" aria-label="Lounge code">
+<button class="btn" type="submit">Open the Book</button>
+<div id="gateErr" role="alert"></div>
+</form></div>
 
-  /* --- FULL-SCREEN IMMERSIVE SCENIC BOOK SPREAD MODAL --- */
-  .modal-backdrop {
-    position: fixed; inset: 0; z-index: 1000;
-    display: none; align-items: center; justify-content: center;
-    padding: 0; overflow-y: auto;
-    background-color: #041923;
-    background-size: cover;
-    background-position: center;
-  }
-  .modal-backdrop.open { display: flex; }
-  .modal-scene-veil {
-    position: fixed; inset: 0; z-index: 0;
-    background:
-      radial-gradient(circle at 50% 15%, rgba(255,255,255,0.06), transparent 55%),
-      linear-gradient(180deg, rgba(4, 22, 32, 0.50) 0%, rgba(4, 18, 28, 0.86) 100%);
-    backdrop-filter: blur(4px);
-  }
-  @media (min-width: 760px) {
-    .modal-backdrop { padding: 26px; }
-  }
-  .book-spread {
-    position: relative; z-index: 1;
-    width: 100%; max-width: 820px; max-height: 94vh; overflow-y: auto;
-    background: rgba(6, 24, 34, 0.84);
-    border: 1.5px solid var(--border);
-    border-radius: 28px;
-    box-shadow: 0 36px 110px rgba(0,0,0,0.8);
-    backdrop-filter: blur(22px);
-  }
-  .spread-top {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 14px 20px;
-    border-bottom: 1px solid rgba(255,255,255,0.1);
-    background: rgba(4, 18, 26, 0.6);
-    position: sticky; top: 0; z-index: 5; backdrop-filter: blur(16px);
-  }
-  .spread-folio { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--sand); font-weight: 700; }
-  .spread-nav { display: flex; gap: 8px; align-items: center; }
-  .nav-btn {
-    padding: 7px 13px; border-radius: var(--radius-pill);
-    border: 1px solid rgba(255,255,255,0.18);
-    background: rgba(255,255,255,0.06); color: var(--text);
-    font-size: 12px; font-weight: 700; cursor: pointer;
-  }
-  .nav-btn:hover { border-color: var(--turquoise); color: var(--turquoise); }
+<div id="world"><div class="w w1"></div><div class="w w2"></div></div>
+<canvas class="fx" id="fxHome"></canvas>
 
-  .modal-hero { position: relative; height: 270px; overflow: hidden; }
-  .modal-hero img { width: 100%; height: 100%; object-fit: cover; }
-  .modal-hero-grad {
-    position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(4,20,28,0.1) 0%, rgba(6,24,34,0.96) 100%);
-  }
-  .scene-pill {
-    position: absolute; bottom: 14px; left: 22px;
-    padding: 5px 12px; border-radius: var(--radius-pill);
-    background: rgba(4, 20, 28, 0.72); border: 1px solid var(--border-aqua);
-    color: var(--turquoise); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700;
-  }
+<header class="top">
+<a class="brand" href="#top"><span class="crest"><svg class="i"><use href="#i-glass"/></svg></span><span>Sweet <i>Bar</i></span></a>
+<button class="tb" data-sound aria-pressed="false"><span class="eq"><b></b><b></b><b></b></span><span class="sl">Ocean Sound: Off</span></button>
+<button class="tb" id="favBtn" aria-label="Favorites"><svg class="i"><use href="#i-heart"/></svg><span class="desk">Favorites</span><span id="favN">0</span></button>
+<button class="tb gold desk" data-vibe><svg class="i"><use href="#i-spark"/></svg>Pick My Vibe</button>
+</header>
 
-  .modal-content { padding: 10px 24px 30px; }
-  .modal-title { font-size: 32px; font-weight: 700; margin-bottom: 6px; line-height: 1.15; }
-  .modal-sub { color: var(--text-muted); font-size: 14px; margin-bottom: 16px; }
-  .modal-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
-  .info-chip {
-    padding: 6px 12px; border-radius: var(--radius-pill);
-    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
-    font-size: 12px; color: var(--text); font-weight: 600;
-  }
+<main id="top">
+<section class="hero">
+<div class="hero-copy">
+<span class="eyebrow" id="heroEy"></span>
+<h1>Sweet <em>Bar</em></h1>
+<p>Only the sweet stuff. Frozen mango, coconut coladas and chocolate martinis, poured island&#8209;style.</p>
+<div class="hero-cta">
+<button class="btn sun" data-vibe><svg class="i"><use href="#i-spark"/></svg>Pick My Vibe</button>
+<a class="btn glassb" href="#book">Open the Book</a>
+</div></div>
+<div class="fan" id="fan"></div>
+</section>
 
-  .meters {
-    display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;
-    padding: 15px 16px; border-radius: 16px;
-    background: rgba(3, 16, 24, 0.65); border: 1px solid rgba(255,255,255,0.09);
-    margin-bottom: 22px;
-  }
-  .meter-row { font-size: 12px; color: var(--text-muted); }
-  .meter-top { display: flex; justify-content: space-between; margin-bottom: 5px; }
-  .meter-track { height: 7px; border-radius: 99px; background: rgba(255,255,255,0.1); overflow: hidden; }
-  .meter-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--turquoise), var(--sand)); }
+<section class="bookwrap" id="book">
+<nav class="ribbons" id="ribbons" aria-label="Chapters"></nav>
+<div class="book"><div class="pages">
+<div class="idx-head">
+<h2>The <em>Index</em></h2>
+<label class="search"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search mango, rum, colada…" aria-label="Search drinks"></label>
+<button class="chip more mob" id="moreBtn"><svg class="i"><use href="#i-filter"/></svg><span>Filters</span></button>
+<button class="chip" id="barBtn"><svg class="i"><use href="#i-bottle"/></svg>What's in Your Bar?</button>
+<button class="chip" id="randBtn" aria-label="Surprise Me"><svg class="i"><use href="#i-dice"/></svg><span class="rl">Surprise Me</span></button>
+</div>
+<div class="frow" id="fFlavor"></div>
+<div class="fgrid" id="fgrid">
+<div class="frow" id="fSweet"></div><div class="frow" id="fDiff"></div><div class="frow" id="fSpirit"></div>
+</div>
+<div class="pantry" id="pantry" hidden>
+<div class="pantry-h"><span>Tap what you have. We'll rank drinks by how much you can make.</span><button id="clearBar">Clear</button></div>
+<div class="list" id="fPantry"></div>
+</div>
+<div class="status eyebrow"><span id="count"></span><button class="link" id="reset" hidden style="text-transform:none;letter-spacing:0;font-family:var(--sans)">Clear all</button></div>
+<div id="list"></div>
+<div class="folio eyebrow"><span>Sweet Bar · Island Edition</span><span>5 new drinks every Sunday</span></div>
+</div></div>
+</section>
+<footer><div>Made for slow afternoons and sweet pours. Please drink responsibly.</div>
+<button class="lock" id="lockBtn"><svg class="i"><use href="#i-lock"/></svg>Lock</button></footer>
+</main>
 
-  .scaler-bar {
-    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
-    margin-bottom: 12px;
-  }
-  .section-h { font-size: 12px; text-transform: uppercase; letter-spacing: 0.16em; color: var(--sand); font-weight: 700; }
-  .seg {
-    display: inline-flex; background: rgba(3, 16, 24, 0.72);
-    border: 1px solid rgba(255,255,255,0.14); border-radius: 10px; padding: 3px;
-  }
-  .seg button {
-    background: none; border: none; color: var(--text-muted);
-    padding: 6px 11px; border-radius: 7px; font-size: 12px; font-weight: 700; cursor: pointer;
-  }
-  .seg button.active { background: var(--turquoise); color: #05202B; }
-
-  .ing-list { list-style: none; margin-bottom: 22px; }
-  .ing-item {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 12px 15px; border-radius: 13px; margin-bottom: 7px;
-    background: rgba(3, 16, 24, 0.65); border: 1px solid rgba(255,255,255,0.08);
-    cursor: pointer; transition: opacity .15s;
-  }
-  .ing-item.checked { opacity: 0.45; text-decoration: line-through; }
-  .ing-amt { color: var(--sand); font-weight: 700; font-size: 13px; }
-
-  .step-list { list-style: none; margin-bottom: 20px; }
-  .step-item {
-    display: flex; gap: 12px; margin-bottom: 12px; font-size: 14px; line-height: 1.55; color: #F5F2E8;
-  }
-  .step-num {
-    flex-shrink: 0; width: 25px; height: 25px; border-radius: 50%;
-    background: var(--turquoise-soft); border: 1px solid var(--border-aqua);
-    color: var(--turquoise); font-size: 12px; font-weight: 800;
-    display: flex; align-items: center; justify-content: center; margin-top: 2px;
-  }
-  .tip-box {
-    padding: 14px 16px; border-radius: 15px;
-    background: rgba(250, 209, 123, 0.12); border: 1px solid var(--border);
-    font-size: 13px; line-height: 1.55; color: #FFF5DD;
-  }
-  .tip-box strong { color: var(--sand); }
-
-  .bar-panel { display: none; margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,0.1); }
-  .bar-panel.open { display: block; }
-  .empty {
-    text-align: center; padding: 52px 20px; color: var(--text-muted);
-    background: var(--glass); border: 1px dashed var(--border); border-radius: 22px;
-  }
-</style>
-</head>
-<body>
-<div class="island-bg"></div>
-<div class="island-overlay"></div>
-
-<!-- VIP ISLAND GATE -->
-<div id="gate">
-  <div class="gate-card">
-    <div class="gate-badge">Island Cocktail Book</div>
-    <h1 class="gate-title serif">Sweet Bar</h1>
-    <p class="gate-sub">Tropical beaches, mango sunsets, and strictly sweet pours. Enter the lounge code once to unlock on your phone.</p>
-    <div class="gate-input-wrap">
-      <input id="gateInput" class="gate-input" type="password" placeholder="ENTER CODE" autocomplete="off" />
-      <button class="gate-toggle" id="gateEye" type="button">Show</button>
-    </div>
-    <button id="gateSubmit" class="gate-btn" type="button">Open the Cocktail Book</button>
-    <div id="gateErr" class="gate-err"></div>
-  </div>
+<div id="spread" hidden role="dialog" aria-modal="true" aria-label="Recipe">
+<div class="scene" id="sc0"></div><div class="scene" id="sc1"></div>
+<div class="tint" id="tint"></div>
+<canvas class="fx" id="fxSpread"></canvas>
+<div class="sbar">
+<button class="tb" id="closeBtn"><svg class="i"><use href="#i-x"/></svg><span class="desk">Back to Index</span></button>
+<div class="where eyebrow" id="where"></div>
+<button class="tb" data-sound aria-pressed="false"><span class="eq"><b></b><b></b><b></b></span><span class="sl">Ocean Sound: Off</span></button>
+<button class="heart" id="sFav" aria-label="Favorite"><svg class="i"><use href="#i-heart"/></svg></button>
+</div>
+<div class="stage" id="stage"><div class="layout">
+<div class="pour"><div class="mphoto mob" id="mphoto"></div><div class="cap"><div class="eyebrow" id="capEy"></div><h3 id="capT"></h3></div>
+<div class="glassbox" id="glass" title="Tap to pour again"></div>
+<div class="pourinfo" id="pourinfo"></div></div>
+<div class="spreadbook" id="sbook"></div>
+</div></div>
+<div class="desk-nav"><button class="tb" data-turn="-1">← Prev Page</button><button class="tb" data-turn="1">Next Page →</button></div>
 </div>
 
-<!-- MAIN APP -->
-<div id="app" class="locked">
-  <header class="topbar">
-    <div>
-      <div class="brand-eyebrow">Island Resort Edition · Updated Weekly</div>
-      <h1 class="brand-title serif">Sweet Bar</h1>
-    </div>
-    <div class="top-actions">
-      <button class="action-btn" id="barToggleBtn" type="button">What's in Your Bar?</button>
-      <button class="action-btn" id="favToggleBtn" type="button">Favorites (<span id="favCount">0</span>)</button>
-      <button class="action-btn tropical" id="surpriseBtn" type="button">Surprise Me</button>
-    </div>
-  </header>
-
-  <section class="book-banner">
-    <div>
-      <div class="book-spine-tag">Volume I · Strictly Sweet Cocktails</div>
-      <h2 class="serif">Flip by chapter or jump straight to your craving.</h2>
-      <p>Tap <strong>Mango</strong>, <strong>Super Sweet</strong>, or <strong>Simple vs. Advanced</strong> to find a drink in two seconds—then open any pour for its full-screen scenic island recipe spread.</p>
-    </div>
-    <div class="hero-stats">
-      <div><div class="stat-num" id="statTotal">30</div><div class="stat-lbl">Pages</div></div>
-      <div><div class="stat-num" id="statNew">5</div><div class="stat-lbl">New This Week</div></div>
-    </div>
-  </section>
-
-  <!-- BOOK CHAPTER TABS -->
-  <nav class="chapter-tabs" id="chapterTabs"></nav>
-
-  <!-- INSTANT INDEX CONTROLS -->
-  <section class="controls">
-    <input id="searchInput" class="search-input" type="search" placeholder="Search mango, coconut, vodka, chocolate, 3-ingredient..." />
-
-    <div class="filter-group">
-      <div class="filter-label"><span>Flavor</span></div>
-      <div class="pill-row" id="flavorPills"></div>
-    </div>
-
-    <div class="filter-group">
-      <div class="filter-label"><span>Sweetness Style</span></div>
-      <div class="pill-row" id="sweetPills"></div>
-    </div>
-
-    <div class="filter-group">
-      <div class="filter-label"><span>Difficulty & Spirit</span></div>
-      <div class="pill-row" id="diffSpiritPills"></div>
-    </div>
-
-    <div class="bar-panel" id="barPanel">
-      <div class="filter-label">
-        <span>Tap ingredients you have at home</span>
-        <button class="clear-link" id="clearBarBtn" type="button">Clear bar</button>
-      </div>
-      <div class="pill-row" id="pantryPills"></div>
-    </div>
-  </section>
-
-  <div class="results-bar">
-    <span id="resultsCount">Showing 30 cocktails</span>
-    <button class="clear-link" id="resetFiltersBtn" type="button" style="display:none;">Reset filters</button>
-  </div>
-
-  <main id="grid" class="grid"></main>
-</div>
-
-<!-- FULL-SCREEN SCENIC BOOK SPREAD MODAL -->
-<div id="modalBackdrop" class="modal-backdrop">
-  <div class="modal-scene-veil"></div>
-  <div class="book-spread" role="dialog" aria-modal="true">
-    <div class="spread-top">
-      <span id="mFolio" class="spread-folio mono">PAGE 01 · ISLAND & TROPICAL</span>
-      <div class="spread-nav">
-        <button id="mPrev" class="nav-btn" type="button">← Prev</button>
-        <button id="mNext" class="nav-btn" type="button">Next →</button>
-        <button id="mClose" class="nav-btn" type="button">Close ✕</button>
-      </div>
-    </div>
-    <div class="modal-hero">
-      <img id="mImg" src="" alt="" />
-      <div class="modal-hero-grad"></div>
-      <span id="mSceneBadge" class="scene-pill">Turquoise Island Cove</span>
-    </div>
-    <div class="modal-content">
-      <div class="card-meta" style="margin-bottom:4px;">
-        <span id="mFlavor"></span>
-        <span id="mSpirit"></span>
-      </div>
-      <h2 id="mTitle" class="modal-title serif"></h2>
-      <p id="mSub" class="modal-sub"></p>
-      <div class="modal-pills" id="mChips"></div>
-
-      <div class="meters" id="mMeters"></div>
-
-      <div class="scaler-bar">
-        <span class="section-h">Ingredients</span>
-        <div style="display:flex; gap:8px; flex-wrap:wrap;">
-          <div class="seg" id="scaleSeg">
-            <button data-scale="1" class="active">1</button>
-            <button data-scale="2">2</button>
-            <button data-scale="4">4</button>
-            <button data-scale="6">Pitcher</button>
-          </div>
-          <div class="seg" id="unitSeg">
-            <button data-unit="oz" class="active">oz</button>
-            <button data-unit="ml">ml</button>
-          </div>
-        </div>
-      </div>
-      <ul id="mIngredients" class="ing-list"></ul>
-
-      <div class="section-h" style="margin-bottom:12px;">Method</div>
-      <ol id="mSteps" class="step-list"></ol>
-
-      <div class="tip-box"><strong>Bartender Pro-Tip:</strong> <span id="mTip"></span></div>
-    </div>
-  </div>
-</div>
-
+<div id="vibe" hidden role="dialog" aria-modal="true" aria-label="Pick My Vibe"><div class="vbox" id="vbox"></div></div>
+<div class="toast" id="toast" role="status"></div>
 <script>
-const COCKTAILS = [{"id": "frozen-mango-margarita", "name": "Frozen Mango Margarita", "subtitle": "Lush ripe mango, silver tequila & sweet citrus nectar", "flavor": "Mango", "flavors": ["Mango", "Citrus Sweet"], "sweetness": "Super Sweet", "difficulty": "Simple", "spirit": "Tequila", "isNew": true, "prepTime": "3 min", "glass": "Chilled Margarita Glass", "image": "https://www.thecocktaildb.com/images/media/drink/wfqmgm1630406820.jpg", "profile": {"sweetness": 92, "fruitiness": 96, "creaminess": 25, "strength": 50}, "ingredients": [{"name": "Silver Tequila", "oz": 1.5}, {"name": "Mango Nectar or Puree", "oz": 3.0}, {"name": "Triple Sec (Orange Liqueur)", "oz": 0.75}, {"name": "Sweet Limeade or Simple Syrup", "oz": 1.0}], "pantry": ["Tequila", "Mango", "Triple Sec", "Lime"], "steps": ["Rim a chilled glass with sugar (or Tajin-sugar blend for a sweet kick).", "Add tequila, mango puree, triple sec, limeade, and 1 cup of ice to a blender.", "Blend on high for 20 seconds until velvety smooth.", "Pour into the glass and top with a fresh mango spear."], "tip": "Use frozen mango chunks instead of extra ice so the drink stays thick and never tastes watered down.", "folio": "01", "chapter": "Mango & Sunset", "sceneKey": "mango_sunset", "sceneTitle": "Golden Beach Sunset", "accent": "#FF9E44"}, {"id": "mango-sunset-rum-punch", "name": "Mango Sunset Rum Punch", "subtitle": "Layered golden mango & ruby grenadine island pour", "flavor": "Mango", "flavors": ["Mango", "Pineapple"], "sweetness": "Super Sweet", "difficulty": "Simple", "spirit": "Rum", "isNew": true, "prepTime": "2 min", "glass": "Tall Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/quqyqp1480879103.jpg", "profile": {"sweetness": 95, "fruitiness": 95, "creaminess": 15, "strength": 45}, "ingredients": [{"name": "Coconut Rum (Malibu)", "oz": 1.5}, {"name": "Mango Juice", "oz": 3.0}, {"name": "Pineapple Juice", "oz": 2.0}, {"name": "Grenadine Syrup", "oz": 0.75}], "pantry": ["Coconut Rum", "Mango", "Pineapple Juice", "Grenadine"], "steps": ["Fill a tall glass to the top with fresh ice.", "Pour in coconut rum, mango juice, and pineapple juice; give a quick stir.", "Slowly pour grenadine down the inside edge so it sinks into a glowing sunset.", "Garnish with a pineapple wedge and maraschino cherry."], "tip": "Pour the grenadine over the back of a spoon for a clean, bar-quality layered sunrise.", "folio": "02", "chapter": "Mango & Sunset", "sceneKey": "mango_sunset", "sceneTitle": "Golden Beach Sunset", "accent": "#FF9E44"}, {"id": "mango-coconut-colada", "name": "Velvet Mango Colada", "subtitle": "Silky coconut cream swirled with sweet golden mango", "flavor": "Mango", "flavors": ["Mango", "Coconut"], "sweetness": "Creamy Dessert", "difficulty": "Advanced", "spirit": "Rum", "isNew": false, "prepTime": "5 min", "glass": "Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/upgsue1668419912.jpg", "profile": {"sweetness": 94, "fruitiness": 90, "creaminess": 92, "strength": 45}, "ingredients": [{"name": "White Rum", "oz": 1.5}, {"name": "Cream of Coconut (Coco Lopez)", "oz": 2.0}, {"name": "Ripe Mango Puree", "oz": 2.5}, {"name": "Pineapple Juice", "oz": 1.5}, {"name": "Vanilla Syrup", "oz": 0.5}], "pantry": ["White Rum", "Cream of Coconut", "Mango", "Pineapple Juice"], "steps": ["Blend white rum, cream of coconut, pineapple juice, vanilla syrup, and ice until creamy.", "Swirl 1 oz of mango puree inside a chilled hurricane glass.", "Pour the coconut colada over the mango ribbon, then float the remaining mango on top.", "Garnish with toasted coconut flakes and a fresh mango slice."], "tip": "Real Cream of Coconut (sweetened, like Coco Lopez) is the secret—never use plain unsweetened coconut milk.", "folio": "03", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "mango-peach-bellini", "name": "Sparkling Mango Peach Bellini", "subtitle": "Sweet chilled Prosecco over velvet mango & white peach", "flavor": "Mango", "flavors": ["Mango", "Peach"], "sweetness": "Sweet & Fruity", "difficulty": "Simple", "spirit": "Liqueur", "isNew": false, "prepTime": "2 min", "glass": "Champagne Flute", "image": "https://www.thecocktaildb.com/images/media/drink/eaag491504367543.jpg", "profile": {"sweetness": 86, "fruitiness": 94, "creaminess": 10, "strength": 35}, "ingredients": [{"name": "Peach Schnapps", "oz": 1.0}, {"name": "Mango Nectar", "oz": 1.5}, {"name": "Sweet Prosecco or Moscato", "oz": 3.5}], "pantry": ["Peach Schnapps", "Mango", "Prosecco"], "steps": ["Chill your champagne flute for 5 minutes beforehand.", "Pour peach schnapps and mango nectar into the bottom of the flute.", "Slowly top with chilled Moscato or sweet Prosecco.", "Give one gentle lift with a bar spoon and serve immediately."], "tip": "Swap Prosecco for Moscato d'Asti if you want it extra sweet with gentle bubbles.", "folio": "04", "chapter": "Mango & Sunset", "sceneKey": "mango_sunset", "sceneTitle": "Golden Beach Sunset", "accent": "#FF9E44"}, {"id": "pina-colada", "name": "Classic Resort Piña Colada", "subtitle": "Rich cream of coconut, sweet golden pineapple & island rum", "flavor": "Coconut", "flavors": ["Coconut", "Pineapple"], "sweetness": "Creamy Dessert", "difficulty": "Simple", "spirit": "Rum", "isNew": false, "prepTime": "3 min", "glass": "Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/upgsue1668419912.jpg", "profile": {"sweetness": 94, "fruitiness": 88, "creaminess": 95, "strength": 45}, "ingredients": [{"name": "White Rum", "oz": 2.0}, {"name": "Cream of Coconut", "oz": 2.0}, {"name": "Pineapple Juice", "oz": 3.0}], "pantry": ["White Rum", "Cream of Coconut", "Pineapple Juice"], "steps": ["Add white rum, cream of coconut, pineapple juice, and 1.5 cups of ice to a blender.", "Blend until thick, frosty, and completely smooth.", "Pour into a chilled hurricane glass.", "Top with a pineapple wedge and cherry."], "tip": "Add a half-ounce float of dark rum on top for a five-star resort finish.", "folio": "05", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "blue-hawaiian", "name": "Blue Hawaiian", "subtitle": "Electric sapphire curacao, coconut cream & sweet pineapple", "flavor": "Pineapple", "flavors": ["Pineapple", "Coconut"], "sweetness": "Super Sweet", "difficulty": "Simple", "spirit": "Rum", "isNew": false, "prepTime": "2 min", "glass": "Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/5wm4zo1582579154.jpg", "profile": {"sweetness": 93, "fruitiness": 90, "creaminess": 70, "strength": 48}, "ingredients": [{"name": "White Rum", "oz": 1.5}, {"name": "Blue Curaçao", "oz": 1.0}, {"name": "Pineapple Juice", "oz": 3.0}, {"name": "Cream of Coconut", "oz": 1.0}], "pantry": ["White Rum", "Blue Curacao", "Pineapple Juice", "Cream of Coconut"], "steps": ["Combine rum, blue curaçao, pineapple juice, and cream of coconut in a shaker with ice.", "Shake hard for 12 seconds until frothy and ice-cold.", "Strain over crushed ice in a hurricane glass.", "Garnish with a pineapple slice and cocktail umbrella."], "tip": "Serve over pebble or crushed ice—it makes the neon turquoise glow look unreal.", "folio": "06", "chapter": "Island & Tropical", "sceneKey": "tropical_island", "sceneTitle": "Turquoise Island Cove", "accent": "#2CE5DA"}, {"id": "bahama-mama", "name": "Bahama Mama", "subtitle": "Coconut rum, sweet dark rum, banana & tropical fruit punch", "flavor": "Pineapple", "flavors": ["Pineapple", "Coconut"], "sweetness": "Super Sweet", "difficulty": "Advanced", "spirit": "Rum", "isNew": false, "prepTime": "4 min", "glass": "Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/tyb4a41515793339.jpg", "profile": {"sweetness": 91, "fruitiness": 92, "creaminess": 20, "strength": 62}, "ingredients": [{"name": "Coconut Rum", "oz": 1.0}, {"name": "Dark Rum", "oz": 0.75}, {"name": "Banana Liqueur", "oz": 0.5}, {"name": "Pineapple Juice", "oz": 2.5}, {"name": "Orange Juice", "oz": 1.5}, {"name": "Grenadine", "oz": 0.5}], "pantry": ["Coconut Rum", "Dark Rum", "Pineapple Juice", "Orange Juice", "Grenadine"], "steps": ["Shake coconut rum, banana liqueur, pineapple juice, and orange juice with ice.", "Pour into an ice-filled hurricane glass.", "Drizzle grenadine to the bottom and gently float dark rum on top.", "Garnish with an orange wheel and cherry."], "tip": "The banana liqueur is the hidden secret that gives an authentic Caribbean Bahama Mama its candy-smooth finish.", "folio": "07", "chapter": "Island & Tropical", "sceneKey": "tropical_island", "sceneTitle": "Turquoise Island Cove", "accent": "#2CE5DA"}, {"id": "miami-vice", "name": "Miami Vice Swirl", "subtitle": "Half frozen strawberry daiquiri, half creamy piña colada", "flavor": "Strawberry", "flavors": ["Strawberry", "Coconut", "Pineapple"], "sweetness": "Super Sweet", "difficulty": "Advanced", "spirit": "Rum", "isNew": true, "prepTime": "6 min", "glass": "Tall Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/qvuyqw1441208955.jpg", "profile": {"sweetness": 96, "fruitiness": 94, "creaminess": 80, "strength": 48}, "ingredients": [{"name": "White Rum (split evenly)", "oz": 2.0}, {"name": "Frozen Strawberries + Syrup", "oz": 3.0}, {"name": "Cream of Coconut", "oz": 1.5}, {"name": "Pineapple Juice", "oz": 2.0}], "pantry": ["White Rum", "Strawberries", "Cream of Coconut", "Pineapple Juice"], "steps": ["Blend 1 oz rum, frozen strawberries, simple syrup, and ice until thick; set aside in a pitcher.", "Rinse blender; blend 1 oz rum, cream of coconut, pineapple juice, and ice until thick.", "Layer strawberry daiquiri in the bottom half of a chilled glass, then gently spoon the piña colada on top.", "Garnish with a fresh strawberry and pineapple wedge."], "tip": "Keep both halves thick like soft-serve so the red and white layers stay cleanly separated.", "folio": "08", "chapter": "Poolside & Berry", "sceneKey": "berry_pool", "sceneTitle": "Sunlit Resort Cabana", "accent": "#FF6B8B"}, {"id": "malibu-sunset", "name": "Malibu Sunset", "subtitle": "Effortless 3-ingredient coconut rum, pineapple & cherry glow", "flavor": "Coconut", "flavors": ["Coconut", "Pineapple"], "sweetness": "Super Sweet", "difficulty": "Simple", "spirit": "Rum", "isNew": false, "prepTime": "1 min", "glass": "Highball Glass", "image": "https://www.thecocktaildb.com/images/media/drink/quqyqp1480879103.jpg", "profile": {"sweetness": 94, "fruitiness": 90, "creaminess": 15, "strength": 35}, "ingredients": [{"name": "Malibu Coconut Rum", "oz": 2.0}, {"name": "Pineapple Juice", "oz": 4.0}, {"name": "Grenadine", "oz": 0.75}], "pantry": ["Coconut Rum", "Pineapple Juice", "Grenadine"], "steps": ["Fill a tall glass with fresh ice cubes.", "Pour Malibu coconut rum and pineapple juice over the ice.", "Slowly pour grenadine straight down the center so it settles into a ruby base.", "Drop a maraschino cherry on top and serve."], "tip": "Zero shaker needed—this is the fastest crowd-pleaser on the menu.", "folio": "09", "chapter": "Island & Tropical", "sceneKey": "tropical_island", "sceneTitle": "Turquoise Island Cove", "accent": "#2CE5DA"}, {"id": "painkiller", "name": "Golden Painkiller", "subtitle": "Velvet coconut, pineapple & orange kissed with grated nutmeg", "flavor": "Coconut", "flavors": ["Coconut", "Pineapple", "Citrus Sweet"], "sweetness": "Creamy Dessert", "difficulty": "Simple", "spirit": "Rum", "isNew": false, "prepTime": "3 min", "glass": "Rocks or Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/twyrrp1439907470.jpg", "profile": {"sweetness": 88, "fruitiness": 88, "creaminess": 75, "strength": 58}, "ingredients": [{"name": "Dark or Spiced Rum", "oz": 2.0}, {"name": "Pineapple Juice", "oz": 4.0}, {"name": "Sweet Orange Juice", "oz": 1.0}, {"name": "Cream of Coconut", "oz": 1.0}], "pantry": ["Dark Rum", "Pineapple Juice", "Orange Juice", "Cream of Coconut"], "steps": ["Shake rum, pineapple juice, orange juice, and cream of coconut vigorously with ice.", "Pour unstrained into a chilled glass over fresh crushed ice.", "Grate a light dusting of fresh nutmeg over the foam.", "Garnish with a pineapple wedge."], "tip": "The fresh nutmeg aroma on the nose makes this taste like a $22 luxury beach-club cocktail.", "folio": "10", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "strawberry-daiquiri", "name": "Frozen Strawberry Daiquiri", "subtitle": "Ripe glazed strawberries, white rum & sweet citrus splash", "flavor": "Strawberry", "flavors": ["Strawberry", "Berry"], "sweetness": "Super Sweet", "difficulty": "Simple", "spirit": "Rum", "isNew": false, "prepTime": "3 min", "glass": "Coupe or Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/deu59m1504736135.jpg", "profile": {"sweetness": 93, "fruitiness": 96, "creaminess": 20, "strength": 45}, "ingredients": [{"name": "White Rum", "oz": 1.5}, {"name": "Sweetened Strawberries", "oz": 3.5}, {"name": "Simple Syrup", "oz": 1.0}, {"name": "Fresh Lime Juice", "oz": 0.5}], "pantry": ["White Rum", "Strawberries", "Simple Syrup", "Lime"], "steps": ["Combine white rum, frozen strawberries, simple syrup, lime juice, and ice in a blender.", "Blend until silky smooth with zero ice chunks.", "Pour into a chilled glass and crown with a fresh strawberry."], "tip": "A tiny pinch of salt in the blender makes the strawberry sweetness pop twice as bright.", "folio": "11", "chapter": "Poolside & Berry", "sceneKey": "berry_pool", "sceneTitle": "Sunlit Resort Cabana", "accent": "#FF6B8B"}, {"id": "sex-on-the-beach", "name": "Sex on the Beach", "subtitle": "Juicy peach schnapps, vodka, sweet orange & cranberry nectar", "flavor": "Peach", "flavors": ["Peach", "Citrus Sweet"], "sweetness": "Sweet & Fruity", "difficulty": "Simple", "spirit": "Vodka", "isNew": false, "prepTime": "2 min", "glass": "Highball Glass", "image": "https://www.thecocktaildb.com/images/media/drink/fi67641668420787.jpg", "profile": {"sweetness": 88, "fruitiness": 92, "creaminess": 10, "strength": 45}, "ingredients": [{"name": "Vodka", "oz": 1.5}, {"name": "Peach Schnapps", "oz": 1.0}, {"name": "Orange Juice", "oz": 2.5}, {"name": "Cranberry Juice Cocktail", "oz": 2.0}], "pantry": ["Vodka", "Peach Schnapps", "Orange Juice", "Cranberry Juice"], "steps": ["Fill a highball glass with ice.", "Pour in vodka, peach schnapps, and orange juice; stir gently.", "Float cranberry juice on top for a ruby-to-gold gradient.", "Garnish with an orange slice and cherry."], "tip": "Use cranberry juice cocktail (sweetened), never 100% unsweetened tart cranberry.", "folio": "12", "chapter": "Mango & Sunset", "sceneKey": "mango_sunset", "sceneTitle": "Golden Beach Sunset", "accent": "#FF9E44"}, {"id": "raspberry-mojito", "name": "Sweet Raspberry Mojito", "subtitle": "Muddled sweet raspberries, cane sugar, mint & sparkling soda", "flavor": "Berry", "flavors": ["Berry", "Strawberry"], "sweetness": "Sweet & Fruity", "difficulty": "Advanced", "spirit": "Rum", "isNew": false, "prepTime": "4 min", "glass": "Tall Collins Glass", "image": "https://www.thecocktaildb.com/images/media/drink/hyztmx1598719265.jpg", "profile": {"sweetness": 86, "fruitiness": 92, "creaminess": 10, "strength": 42}, "ingredients": [{"name": "White Rum", "oz": 1.5}, {"name": "Raspberry Syrup + Fresh Raspberries", "oz": 1.25}, {"name": "Sweet Limeade", "oz": 1.0}, {"name": "Lemon-Lime Soda (Sprite)", "oz": 3.0}], "pantry": ["White Rum", "Raspberries", "Simple Syrup", "Sprite"], "steps": ["Gently press 6 fresh raspberries and 6 mint leaves with raspberry syrup in the bottom of a glass.", "Fill glass with crushed ice and pour in white rum and limeade.", "Top with chilled Sprite and stir gently from the bottom up.", "Garnish with a mint sprig and skewered raspberries."], "tip": "Topping with Sprite instead of plain club soda keeps every sip bright and sweet.", "folio": "13", "chapter": "Poolside & Berry", "sceneKey": "berry_pool", "sceneTitle": "Sunlit Resort Cabana", "accent": "#FF6B8B"}, {"id": "watermelon-sugar-fizz", "name": "Watermelon Sugar Fizz", "subtitle": "Chilled watermelon nectar, vodka & sparkling lemon-lime", "flavor": "Citrus Sweet", "flavors": ["Citrus Sweet", "Berry"], "sweetness": "Super Sweet", "difficulty": "Simple", "spirit": "Vodka", "isNew": true, "prepTime": "2 min", "glass": "Stemless Wine or Highball Glass", "image": "https://www.thecocktaildb.com/images/media/drink/dztcv51598717861.jpg", "profile": {"sweetness": 92, "fruitiness": 95, "creaminess": 5, "strength": 40}, "ingredients": [{"name": "Vodka (or Watermelon Vodka)", "oz": 1.5}, {"name": "Watermelon Schnapps or Nectar", "oz": 2.5}, {"name": "Simple Syrup", "oz": 0.5}, {"name": "Sprite or Sparkling Lemonade", "oz": 2.5}], "pantry": ["Vodka", "Watermelon", "Simple Syrup", "Sprite"], "steps": ["Fill a chilled glass with crystal-clear ice.", "Add vodka, watermelon nectar, and simple syrup; stir well.", "Top with cold Sprite and garnish with a mini watermelon triangle."], "tip": "Freeze watermelon cubes ahead of time and use them as edible ice cubes.", "folio": "14", "chapter": "Mango & Sunset", "sceneKey": "mango_sunset", "sceneTitle": "Golden Beach Sunset", "accent": "#FF9E44"}, {"id": "passionfruit-martini", "name": "Pornstar Passionfruit Martini", "subtitle": "Vanilla vodka, sweet passionfruit nectar & chilled bubbly sidecar", "flavor": "Passionfruit", "flavors": ["Passionfruit", "Vanilla & Coffee"], "sweetness": "Super Sweet", "difficulty": "Advanced", "spirit": "Vodka", "isNew": false, "prepTime": "4 min", "glass": "Chilled Coupe Glass", "image": "https://www.thecocktaildb.com/images/media/drink/xjhjdf1630406071.jpg", "profile": {"sweetness": 91, "fruitiness": 96, "creaminess": 25, "strength": 55}, "ingredients": [{"name": "Vanilla Vodka", "oz": 1.5}, {"name": "Passoã (Passionfruit Liqueur)", "oz": 0.75}, {"name": "Sweet Passionfruit Puree", "oz": 2.0}, {"name": "Vanilla Syrup", "oz": 0.75}], "pantry": ["Vanilla Vodka", "Passionfruit", "Vanilla Syrup", "Prosecco"], "steps": ["Add vanilla vodka, passionfruit liqueur, puree, and vanilla syrup to a shaker with ice.", "Shake hard for 15 seconds to build a silky foam cap.", "Double-strain into a chilled coupe glass.", "Float half a passionfruit on top and serve with a chilled 2 oz shot of sweet Prosecco on the side."], "tip": "Sip the Prosecco sidecar between sips—or pour it right into the coupe for a sparkling passionfruit fizz.", "folio": "15", "chapter": "Poolside & Berry", "sceneKey": "berry_pool", "sceneTitle": "Sunlit Resort Cabana", "accent": "#FF6B8B"}, {"id": "lychee-rose-martini", "name": "Velvet Lychee Martini", "subtitle": "Floral sweet lychee nectar & ultra-smooth chilled vodka", "flavor": "Passionfruit", "flavors": ["Passionfruit", "Citrus Sweet"], "sweetness": "Sweet & Fruity", "difficulty": "Simple", "spirit": "Vodka", "isNew": false, "prepTime": "2 min", "glass": "Martini Glass", "image": "https://www.thecocktaildb.com/images/media/drink/kpsajh1504368362.jpg", "profile": {"sweetness": 89, "fruitiness": 90, "creaminess": 15, "strength": 52}, "ingredients": [{"name": "Vodka", "oz": 1.75}, {"name": "Lychee Liqueur (SOHO)", "oz": 1.0}, {"name": "Sweet Canned Lychee Syrup", "oz": 1.5}], "pantry": ["Vodka", "Lychee"], "steps": ["Fill a cocktail shaker with plenty of ice.", "Add vodka, lychee liqueur, and chilled lychee syrup from the can.", "Shake until the tin is frosty cold, then strain into a chilled martini glass.", "Skewer two whole lychees as an edible garnish."], "tip": "The sweet syrup straight out of canned lychees is what top luxury restaurants actually use.", "folio": "16", "chapter": "Poolside & Berry", "sceneKey": "berry_pool", "sceneTitle": "Sunlit Resort Cabana", "accent": "#FF6B8B"}, {"id": "peach-bellini", "name": "White Peach Bellini", "subtitle": "Chilled Italian white peach puree lifted with sweet Moscato", "flavor": "Peach", "flavors": ["Peach"], "sweetness": "Sweet & Fruity", "difficulty": "Simple", "spirit": "Liqueur", "isNew": false, "prepTime": "2 min", "glass": "Champagne Flute", "image": "https://www.thecocktaildb.com/images/media/drink/eaag491504367543.jpg", "profile": {"sweetness": 88, "fruitiness": 93, "creaminess": 15, "strength": 32}, "ingredients": [{"name": "White Peach Puree", "oz": 2.0}, {"name": "Peach Schnapps", "oz": 0.5}, {"name": "Sweet Moscato or Prosecco", "oz": 4.0}], "pantry": ["Peach Schnapps", "Prosecco"], "steps": ["Spoon chilled white peach puree and peach schnapps into a cold flute.", "Top slowly with chilled Moscato or Prosecco so it doesn't foam over.", "Stir once gently and garnish with a thin peach slice."], "tip": "Keep both the puree and bottle ice-cold—never put ice cubes in a Bellini.", "folio": "17", "chapter": "Mango & Sunset", "sceneKey": "mango_sunset", "sceneTitle": "Golden Beach Sunset", "accent": "#FF9E44"}, {"id": "strawberry-shortcake-martini", "name": "Strawberry Shortcake Martini", "subtitle": "Cake vodka, strawberry cream liqueur & whipped vanilla rim", "flavor": "Strawberry", "flavors": ["Strawberry", "Caramel & Cream"], "sweetness": "Creamy Dessert", "difficulty": "Advanced", "spirit": "Vodka", "isNew": true, "prepTime": "4 min", "glass": "Martini Glass", "image": "https://www.thecocktaildb.com/images/media/drink/deu59m1504736135.jpg", "profile": {"sweetness": 98, "fruitiness": 84, "creaminess": 95, "strength": 48}, "ingredients": [{"name": "Vanilla or Cake Vodka", "oz": 1.5}, {"name": "Baileys Strawberries & Cream", "oz": 1.5}, {"name": "Heavy Cream or Half-and-Half", "oz": 1.0}, {"name": "Strawberry Syrup", "oz": 0.5}], "pantry": ["Vanilla Vodka", "Cream", "Strawberries"], "steps": ["Dip the martini rim in strawberry syrup, then crushed graham cracker crumbs.", "Shake cake vodka, strawberry cream liqueur, heavy cream, and ice vigorously for 15 seconds.", "Strain into the rimmed glass and drizzle extra strawberry syrup inside.", "Top with a fresh strawberry slice."], "tip": "Chill the glass in the freezer for 10 minutes first so the cream stays ultra-silky.", "folio": "18", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "blue-lagoon-cooler", "name": "Electric Blue Lagoon", "subtitle": "Bright sweet lemonade, vodka & sapphire orange liqueur", "flavor": "Citrus Sweet", "flavors": ["Citrus Sweet"], "sweetness": "Super Sweet", "difficulty": "Simple", "spirit": "Vodka", "isNew": false, "prepTime": "1 min", "glass": "Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/5wm4zo1582579154.jpg", "profile": {"sweetness": 92, "fruitiness": 85, "creaminess": 5, "strength": 42}, "ingredients": [{"name": "Vodka", "oz": 1.5}, {"name": "Blue Curaçao", "oz": 1.0}, {"name": "Sweet Lemonade", "oz": 4.0}], "pantry": ["Vodka", "Blue Curacao", "Lemonade"], "steps": ["Fill a tall glass with ice.", "Pour in vodka and blue curaçao.", "Top with sweet chilled lemonade and stir gently.", "Garnish with a lemon wheel and cherry."], "tip": "Swap half the lemonade for Sprite if you want a sparkling electric blue soda vibe.", "folio": "19", "chapter": "Mango & Sunset", "sceneKey": "mango_sunset", "sceneTitle": "Golden Beach Sunset", "accent": "#FF9E44"}, {"id": "banana-colada-dream", "name": "Frozen Banana Colada", "subtitle": "Ripe banana, coconut cream & golden pineapple velvet blend", "flavor": "Coconut", "flavors": ["Coconut", "Pineapple"], "sweetness": "Creamy Dessert", "difficulty": "Simple", "spirit": "Rum", "isNew": false, "prepTime": "3 min", "glass": "Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/k1xatq1504389300.jpg", "profile": {"sweetness": 95, "fruitiness": 90, "creaminess": 94, "strength": 45}, "ingredients": [{"name": "Coconut Rum", "oz": 1.5}, {"name": "Banana Liqueur (or 1 Ripe Banana)", "oz": 1.0}, {"name": "Cream of Coconut", "oz": 1.5}, {"name": "Pineapple Juice", "oz": 2.5}], "pantry": ["Coconut Rum", "Cream of Coconut", "Pineapple Juice"], "steps": ["Add all ingredients and 1 cup of ice to a blender.", "Blend until thick like a tropical milkshake.", "Pour into a chilled glass and top with whipped cream and a cherry."], "tip": "Using a frozen ripe banana gives it natural milkshake thickness.", "folio": "20", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "frozen-mudslide", "name": "Velvet Chocolate Mudslide", "subtitle": "Kahlúa, Baileys Irish Cream, vodka & dark chocolate swirl", "flavor": "Chocolate", "flavors": ["Chocolate", "Vanilla & Coffee"], "sweetness": "Creamy Dessert", "difficulty": "Simple", "spirit": "Vodka", "isNew": false, "prepTime": "3 min", "glass": "Hurricane or Coupe Glass", "image": "https://www.thecocktaildb.com/images/media/drink/tpwwut1468925017.jpg", "profile": {"sweetness": 95, "fruitiness": 5, "creaminess": 98, "strength": 50}, "ingredients": [{"name": "Vodka", "oz": 1.0}, {"name": "Kahlúa Coffee Liqueur", "oz": 1.0}, {"name": "Baileys Irish Cream", "oz": 1.5}, {"name": "Heavy Cream (or 2 Scoops Vanilla Ice Cream)", "oz": 1.5}], "pantry": ["Vodka", "Kahlua", "Baileys", "Cream", "Chocolate Syrup"], "steps": ["Drizzle rich chocolate syrup in swirls inside a chilled glass.", "Shake vodka, Kahlúa, Baileys, and heavy cream hard with ice (or blend with vanilla ice cream).", "Pour into the chocolate-swirled glass and top with whipped cream and chocolate shavings."], "tip": "Blending with 2 scoops of Haagen-Dazs vanilla turns this into the ultimate adult milkshake.", "folio": "21", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "white-russian-velvet", "name": "Sweet Vanilla White Russian", "subtitle": "Smooth Kahlúa, vanilla vodka & chilled sweet heavy cream", "flavor": "Vanilla & Coffee", "flavors": ["Vanilla & Coffee", "Caramel & Cream"], "sweetness": "Creamy Dessert", "difficulty": "Simple", "spirit": "Vodka", "isNew": false, "prepTime": "1 min", "glass": "Rocks Glass", "image": "https://www.thecocktaildb.com/images/media/drink/vsrupw1472405732.jpg", "profile": {"sweetness": 90, "fruitiness": 0, "creaminess": 95, "strength": 52}, "ingredients": [{"name": "Vanilla Vodka", "oz": 1.5}, {"name": "Kahlúa", "oz": 1.5}, {"name": "Sweetened Heavy Cream", "oz": 1.5}], "pantry": ["Vanilla Vodka", "Kahlua", "Cream"], "steps": ["Fill a heavy rocks glass with big ice cubes.", "Pour in vanilla vodka and Kahlúa; stir briefly.", "Slowly float heavy cream over the back of a spoon so it cascades into marble ribbons."], "tip": "Using vanilla vodka instead of plain vodka turns a classic White Russian into pure melted coffee ice cream.", "folio": "22", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "vanilla-espresso-martini", "name": "Sweet Vanilla Espresso Martini", "subtitle": "Velvet espresso crema, vanilla vodka, Kahlúa & caramel drizzle", "flavor": "Vanilla & Coffee", "flavors": ["Vanilla & Coffee", "Caramel & Cream"], "sweetness": "Creamy Dessert", "difficulty": "Advanced", "spirit": "Vodka", "isNew": false, "prepTime": "4 min", "glass": "Chilled Coupe Glass", "image": "https://www.thecocktaildb.com/images/media/drink/n0sx531504372951.jpg", "profile": {"sweetness": 86, "fruitiness": 0, "creaminess": 70, "strength": 58}, "ingredients": [{"name": "Vanilla Vodka", "oz": 1.5}, {"name": "Kahlúa", "oz": 1.0}, {"name": "Baileys Irish Cream", "oz": 0.5}, {"name": "Chilled Espresso or Cold Brew Concentrate", "oz": 1.0}, {"name": "Vanilla Simple Syrup", "oz": 0.5}], "pantry": ["Vanilla Vodka", "Kahlua", "Baileys", "Vanilla Syrup"], "steps": ["Add all ingredients to a cocktail shaker packed with fresh ice.", "Shake aggressively for 15 seconds until frothy and ice-cold.", "Double-strain into a chilled coupe to keep a thick, glossy foam cap.", "Float three espresso beans on top."], "tip": "Adding just half an ounce of Baileys removes any coffee bitterness and makes the foam silky smooth.", "folio": "23", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "chocolate-martini", "name": "Decadent Chocolate Martini", "subtitle": "Godiva chocolate liqueur, vanilla vodka & rich cocoa velvet", "flavor": "Chocolate", "flavors": ["Chocolate", "Caramel & Cream"], "sweetness": "Creamy Dessert", "difficulty": "Simple", "spirit": "Vodka", "isNew": false, "prepTime": "2 min", "glass": "Martini Glass", "image": "https://www.thecocktaildb.com/images/media/drink/j6q35t1504889399.jpg", "profile": {"sweetness": 97, "fruitiness": 0, "creaminess": 92, "strength": 52}, "ingredients": [{"name": "Vanilla Vodka", "oz": 1.5}, {"name": "Chocolate Liqueur (Godiva / Mozart)", "oz": 1.5}, {"name": "Baileys Irish Cream", "oz": 1.0}], "pantry": ["Vanilla Vodka", "Chocolate Liqueur", "Baileys", "Chocolate Syrup"], "steps": ["Swirl chocolate syrup inside a chilled martini glass.", "Shake vanilla vodka, chocolate liqueur, and Baileys with ice for 12 seconds.", "Strain into the glass and dust lightly with cocoa powder."], "tip": "Mozart Milk Chocolate Liqueur tastes like liquid Belgian chocolate ganache.", "folio": "24", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "key-lime-pie-martini", "name": "Key Lime Pie Martini", "subtitle": "Vanilla vodka, sweet lime cream & buttery graham cracker crust", "flavor": "Citrus Sweet", "flavors": ["Citrus Sweet", "Caramel & Cream"], "sweetness": "Creamy Dessert", "difficulty": "Advanced", "spirit": "Vodka", "isNew": false, "prepTime": "4 min", "glass": "Martini Glass", "image": "https://www.thecocktaildb.com/images/media/drink/aqm9el1504369613.jpg", "profile": {"sweetness": 93, "fruitiness": 72, "creaminess": 92, "strength": 48}, "ingredients": [{"name": "Vanilla Vodka", "oz": 1.5}, {"name": "Licor 43 (Sweet Vanilla Citrus)", "oz": 0.75}, {"name": "Pineapple Juice", "oz": 1.5}, {"name": "Sweetened Condensed Milk or Cream", "oz": 1.0}, {"name": "Fresh Lime Juice", "oz": 0.5}], "pantry": ["Vanilla Vodka", "Pineapple Juice", "Cream", "Lime"], "steps": ["Dip the glass rim in honey or syrup, then press into finely crushed graham crackers.", "Shake all ingredients vigorously with ice for 15 seconds until thick and frothy.", "Strain gently into the crusted glass and garnish with a lime wheel."], "tip": "A spoonful of sweetened condensed milk makes it taste 100% like real Florida Key Lime Pie.", "folio": "25", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "caramel-apple-martini", "name": "Salted Caramel Apple Martini", "subtitle": "Caramel vodka, sour apple schnapps & buttery caramel drizzle", "flavor": "Caramel & Cream", "flavors": ["Caramel & Cream", "Citrus Sweet"], "sweetness": "Super Sweet", "difficulty": "Simple", "spirit": "Vodka", "isNew": true, "prepTime": "2 min", "glass": "Martini Glass", "image": "https://www.thecocktaildb.com/images/media/drink/5a3vg61504372070.jpg", "profile": {"sweetness": 95, "fruitiness": 78, "creaminess": 35, "strength": 50}, "ingredients": [{"name": "Caramel Vodka (Smirnoff Kissed Caramel)", "oz": 1.5}, {"name": "Apple Pucker / Sour Apple Schnapps", "oz": 1.5}, {"name": "Apple Cider or Apple Juice", "oz": 1.5}], "pantry": ["Vodka", "Caramel Syrup"], "steps": ["Swirl thick caramel sauce around the inside of a chilled martini glass.", "Shake caramel vodka, apple schnapps, and apple cider with ice for 12 seconds.", "Strain into the glass and float a crisp thin green apple slice."], "tip": "Tastes just like biting into a gourmet caramel-dipped fair apple.", "folio": "26", "chapter": "Island & Tropical", "sceneKey": "tropical_island", "sceneTitle": "Turquoise Island Cove", "accent": "#2CE5DA"}, {"id": "coconut-cream-martini", "name": "Toasted Coconut Cream Martini", "subtitle": "Whipped coconut rum, vanilla liqueur & snow-white velvet cream", "flavor": "Coconut", "flavors": ["Coconut", "Caramel & Cream"], "sweetness": "Creamy Dessert", "difficulty": "Simple", "spirit": "Rum", "isNew": false, "prepTime": "3 min", "glass": "Chilled Martini Glass", "image": "https://www.thecocktaildb.com/images/media/drink/mlyk1i1606772340.jpg", "profile": {"sweetness": 96, "fruitiness": 50, "creaminess": 98, "strength": 48}, "ingredients": [{"name": "Coconut Rum", "oz": 1.5}, {"name": "Vanilla Vodka", "oz": 1.0}, {"name": "Cream of Coconut", "oz": 1.25}, {"name": "Heavy Cream", "oz": 1.0}], "pantry": ["Coconut Rum", "Vanilla Vodka", "Cream of Coconut", "Cream"], "steps": ["Rim a chilled glass with honey and dip into sweetened toasted coconut flakes.", "Shake coconut rum, vanilla vodka, cream of coconut, and heavy cream with ice for 15 seconds.", "Strain into the rimmed glass and serve immediately."], "tip": "Lightly toasting shredded coconut in a dry skillet for 90 seconds smells incredible.", "folio": "27", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "sweet-amaretto-sour", "name": "Sweet Velvet Amaretto Sour", "subtitle": "Rich roasted almond liqueur, sweet lemon-orange & cherry nectar", "flavor": "Caramel & Cream", "flavors": ["Caramel & Cream", "Citrus Sweet"], "sweetness": "Sweet & Fruity", "difficulty": "Simple", "spirit": "Liqueur", "isNew": false, "prepTime": "2 min", "glass": "Rocks Glass", "image": "https://www.thecocktaildb.com/images/media/drink/xnzc541493070211.jpg", "profile": {"sweetness": 89, "fruitiness": 65, "creaminess": 30, "strength": 40}, "ingredients": [{"name": "Disaronno Amaretto", "oz": 2.0}, {"name": "Sweet Lemonade or Sweet & Sour", "oz": 2.0}, {"name": "Orange Juice", "oz": 0.75}, {"name": "Maraschino Cherry Syrup", "oz": 0.5}], "pantry": ["Amaretto", "Lemonade", "Orange Juice"], "steps": ["Shake amaretto, lemonade, orange juice, and cherry syrup with ice until chilled.", "Strain over fresh ice in a rocks glass.", "Garnish with an orange slice and two Luxardo or maraschino cherries."], "tip": "Adding half an ounce of cherry syrup from the jar gives it a rich marzipan-cherry finish.", "folio": "28", "chapter": "Island & Tropical", "sceneKey": "tropical_island", "sceneTitle": "Turquoise Island Cove", "accent": "#2CE5DA"}, {"id": "tiramisu-velvet-martini", "name": "Tiramisu Dessert Martini", "subtitle": "Amaretto, Kahlúa, Baileys & dusted cocoa mascarpone cream", "flavor": "Chocolate", "flavors": ["Chocolate", "Vanilla & Coffee", "Caramel & Cream"], "sweetness": "Creamy Dessert", "difficulty": "Advanced", "spirit": "Liqueur", "isNew": false, "prepTime": "4 min", "glass": "Chilled Coupe Glass", "image": "https://www.thecocktaildb.com/images/media/drink/mlyk1i1606772340.jpg", "profile": {"sweetness": 96, "fruitiness": 0, "creaminess": 98, "strength": 48}, "ingredients": [{"name": "Baileys Irish Cream", "oz": 1.5}, {"name": "Kahlúa", "oz": 1.0}, {"name": "Amaretto", "oz": 0.75}, {"name": "Vanilla Vodka", "oz": 0.75}, {"name": "Heavy Cream", "oz": 1.0}], "pantry": ["Baileys", "Kahlua", "Amaretto", "Vanilla Vodka", "Cream"], "steps": ["Shake Baileys, Kahlúa, amaretto, vanilla vodka, and heavy cream hard with ice.", "Strain into a chilled coupe glass.", "Top with lightly whipped cream and a fine dusting of dark cocoa powder."], "tip": "Serve with a crisp ladyfinger biscuit on the rim for a show-stopping dessert presentation.", "folio": "29", "chapter": "Creamy & Dessert", "sceneKey": "dessert_lounge", "sceneTitle": "Twilight Oceanfront Lounge", "accent": "#F6C270"}, {"id": "virgin-mango-pina-sunset", "name": "Zero-Proof Mango Sunset Colada", "subtitle": "All the tropical mango-coconut luxury, zero alcohol", "flavor": "Mango", "flavors": ["Mango", "Coconut", "Pineapple"], "sweetness": "Super Sweet", "difficulty": "Simple", "spirit": "Mocktail", "isNew": false, "prepTime": "3 min", "glass": "Hurricane Glass", "image": "https://www.thecocktaildb.com/images/media/drink/upgsue1668419912.jpg", "profile": {"sweetness": 95, "fruitiness": 96, "creaminess": 85, "strength": 0}, "ingredients": [{"name": "Mango Nectar", "oz": 3.0}, {"name": "Pineapple Juice", "oz": 2.5}, {"name": "Cream of Coconut", "oz": 1.5}, {"name": "Grenadine", "oz": 0.5}], "pantry": ["Mango", "Pineapple Juice", "Cream of Coconut", "Grenadine"], "steps": ["Blend mango nectar, pineapple juice, cream of coconut, and ice until frosty smooth.", "Swirl grenadine into the bottom of a chilled hurricane glass.", "Pour the blended colada over the top and garnish with fresh mango and a cherry."], "tip": "A splash of chilled ginger ale on top adds a crisp sparkle.", "folio": "30", "chapter": "Mango & Sunset", "sceneKey": "mango_sunset", "sceneTitle": "Golden Beach Sunset", "accent": "#FF9E44"}];
-const SCENES = {"beach_hero": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80", "tropical_island": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1600&q=80", "mango_sunset": "https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=1600&q=80", "berry_pool": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1600&q=80", "dessert_lounge": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1600&q=80"};
-const ACCESS_CODE = "SWEETBAR";
-const LS_UNLOCK = "sweetbar_unlocked_v2";
-const LS_FAVS = "sweetbar_favs_v2";
+const COCKTAILS=[{"id":"pina-colada","name":"Classic Resort Piña Colada","subtitle":"Rich cream of coconut, sweet golden pineapple & island rum","flavor":"Coconut","flavors":["Coconut","Pineapple"],"sweetness":"Creamy Dessert","difficulty":"Simple","spirit":"Rum","isNew":false,"prepTime":"3 min","glass":"Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/upgsue1668419912.jpg","profile":{"sweetness":94,"fruitiness":88,"creaminess":95,"strength":45},"ingredients":[{"name":"White Rum","oz":2},{"name":"Cream of Coconut","oz":2},{"name":"Pineapple Juice","oz":3}],"pantry":["White Rum","Cream of Coconut","Pineapple Juice"],"steps":["Add white rum, cream of coconut, pineapple juice, and 1.5 cups of ice to a blender.","Blend until thick, frosty, and completely smooth.","Pour into a chilled hurricane glass.","Top with a pineapple wedge and cherry."],"tip":"Add a half-ounce float of dark rum on top for a five-star resort finish.","chapter":"Island & Tropical","sceneKey":"island1","folio":"01"},{"id":"blue-hawaiian","name":"Blue Hawaiian","subtitle":"Electric sapphire curacao, coconut cream & sweet pineapple","flavor":"Pineapple","flavors":["Pineapple","Coconut"],"sweetness":"Super Sweet","difficulty":"Simple","spirit":"Rum","isNew":false,"prepTime":"2 min","glass":"Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/5wm4zo1582579154.jpg","profile":{"sweetness":93,"fruitiness":90,"creaminess":70,"strength":48},"ingredients":[{"name":"White Rum","oz":1.5},{"name":"Blue Curaçao","oz":1},{"name":"Pineapple Juice","oz":3},{"name":"Cream of Coconut","oz":1}],"pantry":["White Rum","Blue Curacao","Pineapple Juice","Cream of Coconut"],"steps":["Combine rum, blue curaçao, pineapple juice, and cream of coconut in a shaker with ice.","Shake hard for 12 seconds until frothy and ice-cold.","Strain over crushed ice in a hurricane glass.","Garnish with a pineapple slice and cocktail umbrella."],"tip":"Serve over pebble or crushed ice—it makes the neon turquoise glow look unreal.","chapter":"Island & Tropical","sceneKey":"island3","folio":"02"},{"id":"bahama-mama","name":"Bahama Mama","subtitle":"Coconut rum, sweet dark rum, banana & tropical fruit punch","flavor":"Pineapple","flavors":["Pineapple","Coconut"],"sweetness":"Super Sweet","difficulty":"Advanced","spirit":"Rum","isNew":false,"prepTime":"4 min","glass":"Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/jn6o251643844541.jpg","profile":{"sweetness":91,"fruitiness":92,"creaminess":20,"strength":62},"ingredients":[{"name":"Coconut Rum","oz":1},{"name":"Dark Rum","oz":0.75},{"name":"Banana Liqueur","oz":0.5},{"name":"Pineapple Juice","oz":2.5},{"name":"Orange Juice","oz":1.5},{"name":"Grenadine","oz":0.5}],"pantry":["Coconut Rum","Dark Rum","Pineapple Juice","Orange Juice","Grenadine"],"steps":["Shake coconut rum, banana liqueur, pineapple juice, and orange juice with ice.","Pour into an ice-filled hurricane glass.","Drizzle grenadine to the bottom and gently float dark rum on top.","Garnish with an orange wheel and cherry."],"tip":"The banana liqueur is the hidden secret that gives an authentic Caribbean Bahama Mama its candy-smooth finish.","chapter":"Island & Tropical","sceneKey":"island2","folio":"03"},{"id":"malibu-sunset","name":"Malibu Sunset","subtitle":"Effortless 3-ingredient coconut rum, pineapple & cherry glow","flavor":"Coconut","flavors":["Coconut","Pineapple"],"sweetness":"Super Sweet","difficulty":"Simple","spirit":"Rum","isNew":false,"prepTime":"1 min","glass":"Highball Glass","image":"https://www.thecocktaildb.com/images/media/drink/wyrsxu1441554538.jpg","profile":{"sweetness":94,"fruitiness":90,"creaminess":15,"strength":35},"ingredients":[{"name":"Malibu Coconut Rum","oz":2},{"name":"Pineapple Juice","oz":4},{"name":"Grenadine","oz":0.75}],"pantry":["Coconut Rum","Pineapple Juice","Grenadine"],"steps":["Fill a tall glass with fresh ice cubes.","Pour Malibu coconut rum and pineapple juice over the ice.","Slowly pour grenadine straight down the center so it settles into a ruby base.","Drop a maraschino cherry on top and serve."],"tip":"Zero shaker needed—this is the fastest crowd-pleaser on the menu.","chapter":"Island & Tropical","sceneKey":"island4","folio":"04"},{"id":"painkiller","name":"Golden Painkiller","subtitle":"Velvet coconut, pineapple & orange kissed with grated nutmeg","flavor":"Coconut","flavors":["Coconut","Pineapple","Citrus Sweet"],"sweetness":"Creamy Dessert","difficulty":"Simple","spirit":"Rum","isNew":false,"prepTime":"3 min","glass":"Rocks or Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/twyrrp1439907470.jpg","profile":{"sweetness":88,"fruitiness":88,"creaminess":75,"strength":58},"ingredients":[{"name":"Dark or Spiced Rum","oz":2},{"name":"Pineapple Juice","oz":4},{"name":"Sweet Orange Juice","oz":1},{"name":"Cream of Coconut","oz":1}],"pantry":["Dark Rum","Pineapple Juice","Orange Juice","Cream of Coconut"],"steps":["Shake rum, pineapple juice, orange juice, and cream of coconut vigorously with ice.","Pour unstrained into a chilled glass over fresh crushed ice.","Grate a light dusting of fresh nutmeg over the foam.","Garnish with a pineapple wedge."],"tip":"The fresh nutmeg aroma on the nose makes this taste like a $22 luxury beach-club cocktail.","chapter":"Island & Tropical","sceneKey":"island5","folio":"05"},{"id":"blue-lagoon-cooler","name":"Electric Blue Lagoon","subtitle":"Bright sweet lemonade, vodka & sapphire orange liqueur","flavor":"Citrus Sweet","flavors":["Citrus Sweet"],"sweetness":"Super Sweet","difficulty":"Simple","spirit":"Vodka","isNew":false,"prepTime":"1 min","glass":"Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/5wm4zo1582579154.jpg","profile":{"sweetness":92,"fruitiness":85,"creaminess":5,"strength":42},"ingredients":[{"name":"Vodka","oz":1.5},{"name":"Blue Curaçao","oz":1},{"name":"Sweet Lemonade","oz":4}],"pantry":["Vodka","Blue Curacao","Lemonade"],"steps":["Fill a tall glass with ice.","Pour in vodka and blue curaçao.","Top with sweet chilled lemonade and stir gently.","Garnish with a lemon wheel and cherry."],"tip":"Swap half the lemonade for Sprite if you want a sparkling electric blue soda vibe.","chapter":"Island & Tropical","sceneKey":"island3","folio":"06"},{"id":"banana-colada-dream","name":"Frozen Banana Colada","subtitle":"Ripe banana, coconut cream & golden pineapple velvet blend","flavor":"Coconut","flavors":["Coconut","Pineapple"],"sweetness":"Creamy Dessert","difficulty":"Simple","spirit":"Rum","isNew":false,"prepTime":"3 min","glass":"Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/k1xatq1504389300.jpg","profile":{"sweetness":95,"fruitiness":90,"creaminess":94,"strength":45},"ingredients":[{"name":"Coconut Rum","oz":1.5},{"name":"Banana Liqueur (or 1 Ripe Banana)","oz":1},{"name":"Cream of Coconut","oz":1.5},{"name":"Pineapple Juice","oz":2.5}],"pantry":["Coconut Rum","Cream of Coconut","Pineapple Juice"],"steps":["Add all ingredients and 1 cup of ice to a blender.","Blend until thick like a tropical milkshake.","Pour into a chilled glass and top with whipped cream and a cherry."],"tip":"Using a frozen ripe banana gives it natural milkshake thickness.","chapter":"Island & Tropical","sceneKey":"island1","folio":"07"},{"id":"frozen-mango-margarita","name":"Frozen Mango Margarita","subtitle":"Lush ripe mango, silver tequila & sweet citrus nectar","flavor":"Mango","flavors":["Mango","Citrus Sweet"],"sweetness":"Super Sweet","difficulty":"Simple","spirit":"Tequila","isNew":true,"prepTime":"3 min","glass":"Chilled Margarita Glass","image":"https://images.pexels.com/photos/20205971/pexels-photo-20205971.jpeg?auto=compress&cs=tinysrgb&w=800","profile":{"sweetness":92,"fruitiness":96,"creaminess":25,"strength":50},"ingredients":[{"name":"Silver Tequila","oz":1.5},{"name":"Mango Nectar or Puree","oz":3},{"name":"Triple Sec (Orange Liqueur)","oz":0.75},{"name":"Sweet Limeade or Simple Syrup","oz":1}],"pantry":["Tequila","Mango","Triple Sec","Lime"],"steps":["Rim a chilled glass with sugar (or Tajin-sugar blend for a sweet kick).","Add tequila, mango puree, triple sec, limeade, and 1 cup of ice to a blender.","Blend on high for 20 seconds until velvety smooth.","Pour into the glass and top with a fresh mango spear."],"tip":"Use frozen mango chunks instead of extra ice so the drink stays thick and never tastes watered down.","chapter":"Mango & Sunset","sceneKey":"sunset3","folio":"08"},{"id":"mango-sunset-rum-punch","name":"Mango Sunset Rum Punch","subtitle":"Layered golden mango & ruby grenadine island pour","flavor":"Mango","flavors":["Mango","Pineapple"],"sweetness":"Super Sweet","difficulty":"Simple","spirit":"Rum","isNew":true,"prepTime":"2 min","glass":"Tall Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/quqyqp1480879103.jpg","profile":{"sweetness":95,"fruitiness":95,"creaminess":15,"strength":45},"ingredients":[{"name":"Coconut Rum (Malibu)","oz":1.5},{"name":"Mango Juice","oz":3},{"name":"Pineapple Juice","oz":2},{"name":"Grenadine Syrup","oz":0.75}],"pantry":["Coconut Rum","Mango","Pineapple Juice","Grenadine"],"steps":["Fill a tall glass to the top with fresh ice.","Pour in coconut rum, mango juice, and pineapple juice; give a quick stir.","Slowly pour grenadine down the inside edge so it sinks into a glowing sunset.","Garnish with a pineapple wedge and maraschino cherry."],"tip":"Pour the grenadine over the back of a spoon for a clean, bar-quality layered sunrise.","chapter":"Mango & Sunset","sceneKey":"sunset1","folio":"09"},{"id":"mango-coconut-colada","name":"Velvet Mango Colada","subtitle":"Silky coconut cream swirled with sweet golden mango","flavor":"Mango","flavors":["Mango","Coconut"],"sweetness":"Creamy Dessert","difficulty":"Advanced","spirit":"Rum","isNew":false,"prepTime":"5 min","glass":"Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/1bw6sd1487603816.jpg","profile":{"sweetness":94,"fruitiness":90,"creaminess":92,"strength":45},"ingredients":[{"name":"White Rum","oz":1.5},{"name":"Cream of Coconut (Coco Lopez)","oz":2},{"name":"Ripe Mango Puree","oz":2.5},{"name":"Pineapple Juice","oz":1.5},{"name":"Vanilla Syrup","oz":0.5}],"pantry":["White Rum","Cream of Coconut","Mango","Pineapple Juice"],"steps":["Blend white rum, cream of coconut, pineapple juice, vanilla syrup, and ice until creamy.","Swirl 1 oz of mango puree inside a chilled hurricane glass.","Pour the coconut colada over the mango ribbon, then float the remaining mango on top.","Garnish with toasted coconut flakes and a fresh mango slice."],"tip":"Real Cream of Coconut (sweetened, like Coco Lopez) is the secret—never use plain unsweetened coconut milk.","chapter":"Mango & Sunset","sceneKey":"sunset4","folio":"10"},{"id":"mango-peach-bellini","name":"Sparkling Mango Peach Bellini","subtitle":"Sweet chilled Prosecco over velvet mango & white peach","flavor":"Mango","flavors":["Mango","Peach"],"sweetness":"Sweet & Fruity","difficulty":"Simple","spirit":"Liqueur","isNew":false,"prepTime":"2 min","glass":"Champagne Flute","image":"https://www.thecocktaildb.com/images/media/drink/eaag491504367543.jpg","profile":{"sweetness":86,"fruitiness":94,"creaminess":10,"strength":35},"ingredients":[{"name":"Peach Schnapps","oz":1},{"name":"Mango Nectar","oz":1.5},{"name":"Sweet Prosecco or Moscato","oz":3.5}],"pantry":["Peach Schnapps","Mango","Prosecco"],"steps":["Chill your champagne flute for 5 minutes beforehand.","Pour peach schnapps and mango nectar into the bottom of the flute.","Slowly top with chilled Moscato or sweet Prosecco.","Give one gentle lift with a bar spoon and serve immediately."],"tip":"Swap Prosecco for Moscato d'Asti if you want it extra sweet with gentle bubbles.","chapter":"Mango & Sunset","sceneKey":"sunset5","folio":"11"},{"id":"sex-on-the-beach","name":"Sex on the Beach","subtitle":"Juicy peach schnapps, vodka, sweet orange & cranberry nectar","flavor":"Peach","flavors":["Peach","Citrus Sweet"],"sweetness":"Sweet & Fruity","difficulty":"Simple","spirit":"Vodka","isNew":false,"prepTime":"2 min","glass":"Highball Glass","image":"https://www.thecocktaildb.com/images/media/drink/fi67641668420787.jpg","profile":{"sweetness":88,"fruitiness":92,"creaminess":10,"strength":45},"ingredients":[{"name":"Vodka","oz":1.5},{"name":"Peach Schnapps","oz":1},{"name":"Orange Juice","oz":2.5},{"name":"Cranberry Juice Cocktail","oz":2}],"pantry":["Vodka","Peach Schnapps","Orange Juice","Cranberry Juice"],"steps":["Fill a highball glass with ice.","Pour in vodka, peach schnapps, and orange juice; stir gently.","Float cranberry juice on top for a ruby-to-gold gradient.","Garnish with an orange slice and cherry."],"tip":"Use cranberry juice cocktail (sweetened), never 100% unsweetened tart cranberry.","chapter":"Mango & Sunset","sceneKey":"sunset2","folio":"12"},{"id":"peach-bellini","name":"White Peach Bellini","subtitle":"Chilled Italian white peach puree lifted with sweet Moscato","flavor":"Peach","flavors":["Peach"],"sweetness":"Sweet & Fruity","difficulty":"Simple","spirit":"Liqueur","isNew":false,"prepTime":"2 min","glass":"Champagne Flute","image":"https://www.thecocktaildb.com/images/media/drink/uqxqsy1468876703.jpg","profile":{"sweetness":88,"fruitiness":93,"creaminess":15,"strength":32},"ingredients":[{"name":"White Peach Puree","oz":2},{"name":"Peach Schnapps","oz":0.5},{"name":"Sweet Moscato or Prosecco","oz":4}],"pantry":["Peach Schnapps","Prosecco"],"steps":["Spoon chilled white peach puree and peach schnapps into a cold flute.","Top slowly with chilled Moscato or Prosecco so it doesn't foam over.","Stir once gently and garnish with a thin peach slice."],"tip":"Keep both the puree and bottle ice-cold—never put ice cubes in a Bellini.","chapter":"Mango & Sunset","sceneKey":"sunset5","folio":"13"},{"id":"virgin-mango-pina-sunset","name":"Zero-Proof Mango Sunset Colada","subtitle":"All the tropical mango-coconut luxury, zero alcohol","flavor":"Mango","flavors":["Mango","Coconut","Pineapple"],"sweetness":"Super Sweet","difficulty":"Simple","spirit":"Mocktail","isNew":false,"prepTime":"3 min","glass":"Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/vdp2do1487603520.jpg","profile":{"sweetness":95,"fruitiness":96,"creaminess":85,"strength":0},"ingredients":[{"name":"Mango Nectar","oz":3},{"name":"Pineapple Juice","oz":2.5},{"name":"Cream of Coconut","oz":1.5},{"name":"Grenadine","oz":0.5}],"pantry":["Mango","Pineapple Juice","Cream of Coconut","Grenadine"],"steps":["Blend mango nectar, pineapple juice, cream of coconut, and ice until frosty smooth.","Swirl grenadine into the bottom of a chilled hurricane glass.","Pour the blended colada over the top and garnish with fresh mango and a cherry."],"tip":"A splash of chilled ginger ale on top adds a crisp sparkle.","chapter":"Mango & Sunset","sceneKey":"sunset2","folio":"14"},{"id":"miami-vice","name":"Miami Vice Swirl","subtitle":"Half frozen strawberry daiquiri, half creamy piña colada","flavor":"Strawberry","flavors":["Strawberry","Coconut","Pineapple"],"sweetness":"Super Sweet","difficulty":"Advanced","spirit":"Rum","isNew":true,"prepTime":"6 min","glass":"Tall Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/qvuyqw1441208955.jpg","profile":{"sweetness":96,"fruitiness":94,"creaminess":80,"strength":48},"ingredients":[{"name":"White Rum (split evenly)","oz":2},{"name":"Frozen Strawberries + Syrup","oz":3},{"name":"Cream of Coconut","oz":1.5},{"name":"Pineapple Juice","oz":2}],"pantry":["White Rum","Strawberries","Cream of Coconut","Pineapple Juice"],"steps":["Blend 1 oz rum, frozen strawberries, simple syrup, and ice until thick; set aside in a pitcher.","Rinse blender; blend 1 oz rum, cream of coconut, pineapple juice, and ice until thick.","Layer strawberry daiquiri in the bottom half of a chilled glass, then gently spoon the piña colada on top.","Garnish with a fresh strawberry and pineapple wedge."],"tip":"Keep both halves thick like soft-serve so the red and white layers stay cleanly separated.","chapter":"Poolside & Berry","sceneKey":"pool1","folio":"15"},{"id":"strawberry-daiquiri","name":"Frozen Strawberry Daiquiri","subtitle":"Ripe glazed strawberries, white rum & sweet citrus splash","flavor":"Strawberry","flavors":["Strawberry","Berry"],"sweetness":"Super Sweet","difficulty":"Simple","spirit":"Rum","isNew":false,"prepTime":"3 min","glass":"Coupe or Hurricane Glass","image":"https://www.thecocktaildb.com/images/media/drink/deu59m1504736135.jpg","profile":{"sweetness":93,"fruitiness":96,"creaminess":20,"strength":45},"ingredients":[{"name":"White Rum","oz":1.5},{"name":"Sweetened Strawberries","oz":3.5},{"name":"Simple Syrup","oz":1},{"name":"Fresh Lime Juice","oz":0.5}],"pantry":["White Rum","Strawberries","Simple Syrup","Lime"],"steps":["Combine white rum, frozen strawberries, simple syrup, lime juice, and ice in a blender.","Blend until silky smooth with zero ice chunks.","Pour into a chilled glass and crown with a fresh strawberry."],"tip":"A tiny pinch of salt in the blender makes the strawberry sweetness pop twice as bright.","chapter":"Poolside & Berry","sceneKey":"pool3","folio":"16"},{"id":"raspberry-mojito","name":"Sweet Raspberry Mojito","subtitle":"Muddled sweet raspberries, cane sugar, mint & sparkling soda","flavor":"Berry","flavors":["Berry","Strawberry"],"sweetness":"Sweet & Fruity","difficulty":"Advanced","spirit":"Rum","isNew":false,"prepTime":"4 min","glass":"Tall Collins Glass","image":"https://www.thecocktaildb.com/images/media/drink/hyztmx1598719265.jpg","profile":{"sweetness":86,"fruitiness":92,"creaminess":10,"strength":42},"ingredients":[{"name":"White Rum","oz":1.5},{"name":"Raspberry Syrup + Fresh Raspberries","oz":1.25},{"name":"Sweet Limeade","oz":1},{"name":"Lemon-Lime Soda (Sprite)","oz":3}],"pantry":["White Rum","Raspberries","Simple Syrup","Sprite"],"steps":["Gently press 6 fresh raspberries and 6 mint leaves with raspberry syrup in the bottom of a glass.","Fill glass with crushed ice and pour in white rum and limeade.","Top with chilled Sprite and stir gently from the bottom up.","Garnish with a mint sprig and skewered raspberries."],"tip":"Topping with Sprite instead of plain club soda keeps every sip bright and sweet.","chapter":"Poolside & Berry","sceneKey":"oasis1","folio":"17"},{"id":"watermelon-sugar-fizz","name":"Watermelon Sugar Fizz","subtitle":"Chilled watermelon nectar, vodka & sparkling lemon-lime","flavor":"Citrus Sweet","flavors":["Citrus Sweet","Berry"],"sweetness":"Super Sweet","difficulty":"Simple","spirit":"Vodka","isNew":true,"prepTime":"2 min","glass":"Stemless Wine or Highball Glass","image":"https://www.thecocktaildb.com/images/media/drink/dztcv51598717861.jpg","profile":{"sweetness":92,"fruitiness":95,"creaminess":5,"strength":40},"ingredients":[{"name":"Vodka (or Watermelon Vodka)","oz":1.5},{"name":"Watermelon Schnapps or Nectar","oz":2.5},{"name":"Simple Syrup","oz":0.5},{"name":"Sprite or Sparkling Lemonade","oz":2.5}],"pantry":["Vodka","Watermelon","Simple Syrup","Sprite"],"steps":["Fill a chilled glass with crystal-clear ice.","Add vodka, watermelon nectar, and simple syrup; stir well.","Top with cold Sprite and garnish with a mini watermelon triangle."],"tip":"Freeze watermelon cubes ahead of time and use them as edible ice cubes.","chapter":"Poolside & Berry","sceneKey":"pool2","folio":"18"},{"id":"passionfruit-martini","name":"Pornstar Passionfruit Martini","subtitle":"Vanilla vodka, sweet passionfruit nectar & chilled bubbly sidecar","flavor":"Passionfruit","flavors":["Passionfruit","Vanilla & Coffee"],"sweetness":"Super Sweet","difficulty":"Advanced","spirit":"Vodka","isNew":false,"prepTime":"4 min","glass":"Chilled Coupe Glass","image":"https://www.thecocktaildb.com/images/media/drink/xjhjdf1630406071.jpg","profile":{"sweetness":91,"fruitiness":96,"creaminess":25,"strength":55},"ingredients":[{"name":"Vanilla Vodka","oz":1.5},{"name":"Passoã (Passionfruit Liqueur)","oz":0.75},{"name":"Sweet Passionfruit Puree","oz":2},{"name":"Vanilla Syrup","oz":0.75}],"pantry":["Vanilla Vodka","Passionfruit","Vanilla Syrup","Prosecco"],"steps":["Add vanilla vodka, passionfruit liqueur, puree, and vanilla syrup to a shaker with ice.","Shake hard for 15 seconds to build a silky foam cap.","Double-strain into a chilled coupe glass.","Float half a passionfruit on top and serve with a chilled 2 oz shot of sweet Prosecco on the side."],"tip":"Sip the Prosecco sidecar between sips—or pour it right into the coupe for a sparkling passionfruit fizz.","chapter":"Poolside & Berry","sceneKey":"oasis2","folio":"19"},{"id":"lychee-rose-martini","name":"Velvet Lychee Martini","subtitle":"Floral sweet lychee nectar & ultra-smooth chilled vodka","flavor":"Passionfruit","flavors":["Passionfruit","Citrus Sweet"],"sweetness":"Sweet & Fruity","difficulty":"Simple","spirit":"Vodka","isNew":false,"prepTime":"2 min","glass":"Martini Glass","image":"https://www.thecocktaildb.com/images/media/drink/kpsajh1504368362.jpg","profile":{"sweetness":89,"fruitiness":90,"creaminess":15,"strength":52},"ingredients":[{"name":"Vodka","oz":1.75},{"name":"Lychee Liqueur (SOHO)","oz":1},{"name":"Sweet Canned Lychee Syrup","oz":1.5}],"pantry":["Vodka","Lychee"],"steps":["Fill a cocktail shaker with plenty of ice.","Add vodka, lychee liqueur, and chilled lychee syrup from the can.","Shake until the tin is frosty cold, then strain into a chilled martini glass.","Skewer two whole lychees as an edible garnish."],"tip":"The sweet syrup straight out of canned lychees is what top luxury restaurants actually use.","chapter":"Poolside & Berry","sceneKey":"pool5","folio":"20"},{"id":"strawberry-shortcake-martini","name":"Strawberry Shortcake Martini","subtitle":"Cake vodka, strawberry cream liqueur & whipped vanilla rim","flavor":"Strawberry","flavors":["Strawberry","Caramel & Cream"],"sweetness":"Creamy Dessert","difficulty":"Advanced","spirit":"Vodka","isNew":true,"prepTime":"4 min","glass":"Martini Glass","image":"https://www.thecocktaildb.com/images/media/drink/9h1vvt1487603404.jpg","profile":{"sweetness":98,"fruitiness":84,"creaminess":95,"strength":48},"ingredients":[{"name":"Vanilla or Cake Vodka","oz":1.5},{"name":"Baileys Strawberries & Cream","oz":1.5},{"name":"Heavy Cream or Half-and-Half","oz":1},{"name":"Strawberry Syrup","oz":0.5}],"pantry":["Vanilla Vodka","Cream","Strawberries"],"steps":["Dip the martini rim in strawberry syrup, then crushed graham cracker crumbs.","Shake cake vodka, strawberry cream liqueur, heavy cream, and ice vigorously for 15 seconds.","Strain into the rimmed glass and drizzle extra strawberry syrup inside.","Top with a fresh strawberry slice."],"tip":"Chill the glass in the freezer for 10 minutes first so the cream stays ultra-silky.","chapter":"Creamy & Dessert","sceneKey":"pool4","folio":"21"},{"id":"frozen-mudslide","name":"Velvet Chocolate Mudslide","subtitle":"Kahlúa, Baileys Irish Cream, vodka & dark chocolate swirl","flavor":"Chocolate","flavors":["Chocolate","Vanilla & Coffee"],"sweetness":"Creamy Dessert","difficulty":"Simple","spirit":"Vodka","isNew":false,"prepTime":"3 min","glass":"Hurricane or Coupe Glass","image":"https://www.thecocktaildb.com/images/media/drink/tpwwut1468925017.jpg","profile":{"sweetness":95,"fruitiness":5,"creaminess":98,"strength":50},"ingredients":[{"name":"Vodka","oz":1},{"name":"Kahlúa Coffee Liqueur","oz":1},{"name":"Baileys Irish Cream","oz":1.5},{"name":"Heavy Cream (or 2 Scoops Vanilla Ice Cream)","oz":1.5}],"pantry":["Vodka","Kahlua","Baileys","Cream","Chocolate Syrup"],"steps":["Drizzle rich chocolate syrup in swirls inside a chilled glass.","Shake vodka, Kahlúa, Baileys, and heavy cream hard with ice (or blend with vanilla ice cream).","Pour into the chocolate-swirled glass and top with whipped cream and chocolate shavings."],"tip":"Blending with 2 scoops of Haagen-Dazs vanilla turns this into the ultimate adult milkshake.","chapter":"Creamy & Dessert","sceneKey":"dusk2","folio":"22"},{"id":"white-russian-velvet","name":"Sweet Vanilla White Russian","subtitle":"Smooth Kahlúa, vanilla vodka & chilled sweet heavy cream","flavor":"Vanilla & Coffee","flavors":["Vanilla & Coffee","Caramel & Cream"],"sweetness":"Creamy Dessert","difficulty":"Simple","spirit":"Vodka","isNew":false,"prepTime":"1 min","glass":"Rocks Glass","image":"https://www.thecocktaildb.com/images/media/drink/vsrupw1472405732.jpg","profile":{"sweetness":90,"fruitiness":0,"creaminess":95,"strength":52},"ingredients":[{"name":"Vanilla Vodka","oz":1.5},{"name":"Kahlúa","oz":1.5},{"name":"Sweetened Heavy Cream","oz":1.5}],"pantry":["Vanilla Vodka","Kahlua","Cream"],"steps":["Fill a heavy rocks glass with big ice cubes.","Pour in vanilla vodka and Kahlúa; stir briefly.","Slowly float heavy cream over the back of a spoon so it cascades into marble ribbons."],"tip":"Using vanilla vodka instead of plain vodka turns a classic White Russian into pure melted coffee ice cream.","chapter":"Creamy & Dessert","sceneKey":"dusk1","folio":"23"},{"id":"vanilla-espresso-martini","name":"Sweet Vanilla Espresso Martini","subtitle":"Velvet espresso crema, vanilla vodka, Kahlúa & caramel drizzle","flavor":"Vanilla & Coffee","flavors":["Vanilla & Coffee","Caramel & Cream"],"sweetness":"Creamy Dessert","difficulty":"Advanced","spirit":"Vodka","isNew":false,"prepTime":"4 min","glass":"Chilled Coupe Glass","image":"https://www.thecocktaildb.com/images/media/drink/n0sx531504372951.jpg","profile":{"sweetness":86,"fruitiness":0,"creaminess":70,"strength":58},"ingredients":[{"name":"Vanilla Vodka","oz":1.5},{"name":"Kahlúa","oz":1},{"name":"Baileys Irish Cream","oz":0.5},{"name":"Chilled Espresso or Cold Brew Concentrate","oz":1},{"name":"Vanilla Simple Syrup","oz":0.5}],"pantry":["Vanilla Vodka","Kahlua","Baileys","Vanilla Syrup"],"steps":["Add all ingredients to a cocktail shaker packed with fresh ice.","Shake aggressively for 15 seconds until frothy and ice-cold.","Double-strain into a chilled coupe to keep a thick, glossy foam cap.","Float three espresso beans on top."],"tip":"Adding just half an ounce of Baileys removes any coffee bitterness and makes the foam silky smooth.","chapter":"Creamy & Dessert","sceneKey":"dusk4","folio":"24"},{"id":"chocolate-martini","name":"Decadent Chocolate Martini","subtitle":"Godiva chocolate liqueur, vanilla vodka & rich cocoa velvet","flavor":"Chocolate","flavors":["Chocolate","Caramel & Cream"],"sweetness":"Creamy Dessert","difficulty":"Simple","spirit":"Vodka","isNew":false,"prepTime":"2 min","glass":"Martini Glass","image":"https://www.thecocktaildb.com/images/media/drink/j6q35t1504889399.jpg","profile":{"sweetness":97,"fruitiness":0,"creaminess":92,"strength":52},"ingredients":[{"name":"Vanilla Vodka","oz":1.5},{"name":"Chocolate Liqueur (Godiva / Mozart)","oz":1.5},{"name":"Baileys Irish Cream","oz":1}],"pantry":["Vanilla Vodka","Chocolate Liqueur","Baileys","Chocolate Syrup"],"steps":["Swirl chocolate syrup inside a chilled martini glass.","Shake vanilla vodka, chocolate liqueur, and Baileys with ice for 12 seconds.","Strain into the glass and dust lightly with cocoa powder."],"tip":"Mozart Milk Chocolate Liqueur tastes like liquid Belgian chocolate ganache.","chapter":"Creamy & Dessert","sceneKey":"dusk3","folio":"25"},{"id":"key-lime-pie-martini","name":"Key Lime Pie Martini","subtitle":"Vanilla vodka, sweet lime cream & buttery graham cracker crust","flavor":"Citrus Sweet","flavors":["Citrus Sweet","Caramel & Cream"],"sweetness":"Creamy Dessert","difficulty":"Advanced","spirit":"Vodka","isNew":false,"prepTime":"4 min","glass":"Martini Glass","image":"https://www.thecocktaildb.com/images/media/drink/mtpxgk1504373297.jpg","profile":{"sweetness":93,"fruitiness":72,"creaminess":92,"strength":48},"ingredients":[{"name":"Vanilla Vodka","oz":1.5},{"name":"Licor 43 (Sweet Vanilla Citrus)","oz":0.75},{"name":"Pineapple Juice","oz":1.5},{"name":"Sweetened Condensed Milk or Cream","oz":1},{"name":"Fresh Lime Juice","oz":0.5}],"pantry":["Vanilla Vodka","Pineapple Juice","Cream","Lime"],"steps":["Dip the glass rim in honey or syrup, then press into finely crushed graham crackers.","Shake all ingredients vigorously with ice for 15 seconds until thick and frothy.","Strain gently into the crusted glass and garnish with a lime wheel."],"tip":"A spoonful of sweetened condensed milk makes it taste 100% like real Florida Key Lime Pie.","chapter":"Creamy & Dessert","sceneKey":"oasis3","folio":"26"},{"id":"caramel-apple-martini","name":"Salted Caramel Apple Martini","subtitle":"Caramel vodka, sour apple schnapps & buttery caramel drizzle","flavor":"Caramel & Cream","flavors":["Caramel & Cream","Citrus Sweet"],"sweetness":"Super Sweet","difficulty":"Simple","spirit":"Vodka","isNew":true,"prepTime":"2 min","glass":"Martini Glass","image":"https://www.thecocktaildb.com/images/media/drink/3s6mlr1509551211.jpg","profile":{"sweetness":95,"fruitiness":78,"creaminess":35,"strength":50},"ingredients":[{"name":"Caramel Vodka (Smirnoff Kissed Caramel)","oz":1.5},{"name":"Apple Pucker / Sour Apple Schnapps","oz":1.5},{"name":"Apple Cider or Apple Juice","oz":1.5}],"pantry":["Vodka","Caramel Syrup"],"steps":["Swirl thick caramel sauce around the inside of a chilled martini glass.","Shake caramel vodka, apple schnapps, and apple cider with ice for 12 seconds.","Strain into the glass and float a crisp thin green apple slice."],"tip":"Tastes just like biting into a gourmet caramel-dipped fair apple.","chapter":"Creamy & Dessert","sceneKey":"oasis4","folio":"27"},{"id":"coconut-cream-martini","name":"Toasted Coconut Cream Martini","subtitle":"Whipped coconut rum, vanilla liqueur & snow-white velvet cream","flavor":"Coconut","flavors":["Coconut","Caramel & Cream"],"sweetness":"Creamy Dessert","difficulty":"Simple","spirit":"Rum","isNew":false,"prepTime":"3 min","glass":"Chilled Martini Glass","image":"https://www.thecocktaildb.com/images/media/drink/mlyk1i1606772340.jpg","profile":{"sweetness":96,"fruitiness":50,"creaminess":98,"strength":48},"ingredients":[{"name":"Coconut Rum","oz":1.5},{"name":"Vanilla Vodka","oz":1},{"name":"Cream of Coconut","oz":1.25},{"name":"Heavy Cream","oz":1}],"pantry":["Coconut Rum","Vanilla Vodka","Cream of Coconut","Cream"],"steps":["Rim a chilled glass with honey and dip into sweetened toasted coconut flakes.","Shake coconut rum, vanilla vodka, cream of coconut, and heavy cream with ice for 15 seconds.","Strain into the rimmed glass and serve immediately."],"tip":"Lightly toasting shredded coconut in a dry skillet for 90 seconds smells incredible.","chapter":"Creamy & Dessert","sceneKey":"dusk5","folio":"28"},{"id":"sweet-amaretto-sour","name":"Sweet Velvet Amaretto Sour","subtitle":"Rich roasted almond liqueur, sweet lemon-orange & cherry nectar","flavor":"Caramel & Cream","flavors":["Caramel & Cream","Citrus Sweet"],"sweetness":"Sweet & Fruity","difficulty":"Simple","spirit":"Liqueur","isNew":false,"prepTime":"2 min","glass":"Rocks Glass","image":"https://www.thecocktaildb.com/images/media/drink/xnzc541493070211.jpg","profile":{"sweetness":89,"fruitiness":65,"creaminess":30,"strength":40},"ingredients":[{"name":"Disaronno Amaretto","oz":2},{"name":"Sweet Lemonade or Sweet & Sour","oz":2},{"name":"Orange Juice","oz":0.75},{"name":"Maraschino Cherry Syrup","oz":0.5}],"pantry":["Amaretto","Lemonade","Orange Juice"],"steps":["Shake amaretto, lemonade, orange juice, and cherry syrup with ice until chilled.","Strain over fresh ice in a rocks glass.","Garnish with an orange slice and two Luxardo or maraschino cherries."],"tip":"Adding half an ounce of cherry syrup from the jar gives it a rich marzipan-cherry finish.","chapter":"Creamy & Dessert","sceneKey":"dusk1","folio":"29"},{"id":"tiramisu-velvet-martini","name":"Tiramisu Dessert Martini","subtitle":"Amaretto, Kahlúa, Baileys & dusted cocoa mascarpone cream","flavor":"Chocolate","flavors":["Chocolate","Vanilla & Coffee","Caramel & Cream"],"sweetness":"Creamy Dessert","difficulty":"Advanced","spirit":"Liqueur","isNew":false,"prepTime":"4 min","glass":"Chilled Coupe Glass","image":"https://www.thecocktaildb.com/images/media/drink/xspupx1441248014.jpg","profile":{"sweetness":96,"fruitiness":0,"creaminess":98,"strength":48},"ingredients":[{"name":"Baileys Irish Cream","oz":1.5},{"name":"Kahlúa","oz":1},{"name":"Amaretto","oz":0.75},{"name":"Vanilla Vodka","oz":0.75},{"name":"Heavy Cream","oz":1}],"pantry":["Baileys","Kahlua","Amaretto","Vanilla Vodka","Cream"],"steps":["Shake Baileys, Kahlúa, amaretto, vanilla vodka, and heavy cream hard with ice.","Strain into a chilled coupe glass.","Top with lightly whipped cream and a fine dusting of dark cocoa powder."],"tip":"Serve with a crisp ladyfinger biscuit on the rim for a show-stopping dessert presentation.","chapter":"Creamy & Dessert","sceneKey":"dusk2","folio":"30"}];
+const SCENES={"hero":{"title":"Overwater Lagoon","url":"https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1800&q=78"},"gate":{"title":"Palm Beach","url":"https://images.unsplash.com/photo-1535262412227-85541e910204?auto=format&fit=crop&w=1800&q=78"},"water":{"title":"Turquoise Shore","url":"https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?auto=format&fit=crop&w=1800&q=78"},"island1":{"title":"Turquoise Island Cove","url":"https://images.unsplash.com/photo-1535262412227-85541e910204?auto=format&fit=crop&w=1800&q=78","theme":"island"},"island2":{"title":"Palm Shade Beach","url":"https://images.unsplash.com/photo-1509233725247-49e657c54213?auto=format&fit=crop&w=1800&q=78","theme":"island"},"island3":{"title":"Overwater Bungalows","url":"https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?auto=format&fit=crop&w=1800&q=78","theme":"island"},"island4":{"title":"Caribbean Palm Shore","url":"https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=1800&q=78","theme":"island"},"island5":{"title":"Lagoon Pier","url":"https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?auto=format&fit=crop&w=1800&q=78","theme":"island"},"sunset1":{"title":"Golden Mango Sunset","url":"https://images.pexels.com/photos/20639392/pexels-photo-20639392.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"sunset","pos":"30% 60%"},"sunset2":{"title":"Sunset Cabana Shore","url":"https://images.unsplash.com/photo-1546484475-7f7bd55792da?auto=format&fit=crop&w=1800&q=78","theme":"sunset","pos":"50% 40%"},"sunset3":{"title":"Painted Sky Lagoon","url":"https://images.pexels.com/photos/9470502/pexels-photo-9470502.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"sunset","pos":"40% 40%"},"sunset4":{"title":"Golden Hour Cove","url":"https://images.pexels.com/photos/41083297/pexels-photo-41083297.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"sunset","pos":"55% 40%"},"sunset5":{"title":"Amber Palm Beach","url":"https://images.pexels.com/photos/15883427/pexels-photo-15883427.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"sunset","pos":"80% 50%"},"pool1":{"title":"Rose-Gold Infinity Pool","url":"https://images.pexels.com/photos/6437583/pexels-photo-6437583.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"pool","pos":"50% 40%"},"pool2":{"title":"Sunlit Resort Cabanas","url":"https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1800&q=78","theme":"pool"},"pool3":{"title":"Blush Sunset Cabana","url":"https://images.pexels.com/photos/1024967/pexels-photo-1024967.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"pool","pos":"40% 50%"},"pool4":{"title":"Tropical Garden Pool","url":"https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1800&q=78","theme":"pool"},"pool5":{"title":"Seaside Pool Deck","url":"https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1800&q=78","theme":"pool"},"oasis1":{"title":"Hidden Waterfall Oasis","url":"https://images.pexels.com/photos/28832592/pexels-photo-28832592.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"oasis","pos":"65% 50%"},"oasis2":{"title":"Emerald Jungle Falls","url":"https://images.pexels.com/photos/34445995/pexels-photo-34445995.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"oasis"},"oasis3":{"title":"Rainforest Cascade","url":"https://images.pexels.com/photos/10804647/pexels-photo-10804647.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"oasis"},"oasis4":{"title":"Fern Grotto Falls","url":"https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1800&q=78","theme":"oasis"},"dusk1":{"title":"Twilight Oceanfront Terrace","url":"https://images.pexels.com/photos/28408459/pexels-photo-28408459.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"dusk","pos":"50% 40%"},"dusk2":{"title":"Starlit Overwater Villas","url":"https://images.pexels.com/photos/34759603/pexels-photo-34759603.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"dusk","pos":"40% 60%"},"dusk3":{"title":"Starlit Resort Pool","url":"https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1800&q=78","theme":"dusk"},"dusk4":{"title":"Overwater Villas at Dusk","url":"https://images.pexels.com/photos/29614936/pexels-photo-29614936.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"dusk","pos":"70% 50%"},"dusk5":{"title":"Dusk Over the Lagoon","url":"https://images.pexels.com/photos/28843922/pexels-photo-28843922.jpeg?auto=compress&cs=tinysrgb&w=1800","theme":"dusk","pos":"50% 50%"}};
+const ACCESS_CODE="SWEETBAR",LS_UNLOCK="sweetbar_unlocked_v2",LS_FAVS="sweetbar_favs_v2";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+const icon=n=>'<svg class="i"><use href="#i-'+n+'"/></svg>';
+const mobile=()=>matchMedia("(max-width:900px)").matches;
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const small=(u,w)=>u.includes("unsplash")?u.replace(/w=\d+/,"w="+w):u.includes("pexels")?u.replace(/w=\d+/,"w="+w):u;
 
-const CHAPTERS = ["All Chapters", "Island & Tropical", "Mango & Sunset", "Poolside & Berry", "Creamy & Dessert", "New This Week"];
-const FLAVORS = ["All Flavors", "Mango", "Strawberry", "Coconut", "Pineapple", "Chocolate", "Peach", "Berry", "Passionfruit", "Vanilla & Coffee", "Caramel & Cream", "Citrus Sweet"];
-const SWEETNESS = ["All Sweetness", "Super Sweet", "Sweet & Fruity", "Creamy Dessert"];
-const DIFFS = ["All Levels", "Simple", "Advanced"];
-const SPIRITS = ["All Spirits", "Rum", "Vodka", "Tequila", "Liqueur", "Mocktail"];
-const PANTRY = ["Vodka", "Vanilla Vodka", "White Rum", "Coconut Rum", "Dark Rum", "Tequila", "Mango", "Pineapple Juice", "Cream of Coconut", "Strawberries", "Peach Schnapps", "Blue Curacao", "Grenadine", "Kahlua", "Baileys", "Cream", "Orange Juice", "Sprite", "Prosecco", "Amaretto"];
+const CH=[
+ {k:"Island & Tropical",n:"I",c:"#0a8f96",d:"Coconut, pineapple & ocean breeze"},
+ {k:"Mango & Sunset",n:"II",c:"#d9780a",d:"Golden fruit for golden hour"},
+ {k:"Poolside & Berry",n:"III",c:"#d9405e",d:"Bright, rosy & made for the cabana"},
+ {k:"Creamy & Dessert",n:"IV",c:"#8a5230",d:"Velvet pours after dark"}];
+const FC={"Mango":"#f9a825","Strawberry":"#e8344e","Coconut":"#e9dcc0","Pineapple":"#f5cf2e","Chocolate":"#6b3e26","Peach":"#ff9f7a","Berry":"#a8326e","Passionfruit":"#e8891c","Vanilla & Coffee":"#a9805a","Caramel & Cream":"#c98a3c","Citrus Sweet":"#9ccc3c"};
+const FLAVORS=[...new Set([...Object.keys(FC),...COCKTAILS.flatMap(c=>c.flavors)])];
+const SWEET=["Super Sweet","Sweet & Fruity","Creamy Dessert"],DIFF=["Simple","Advanced"];
+const SPIRITS=[...new Set(["Rum","Vodka","Tequila","Liqueur","Mocktail",...COCKTAILS.map(c=>c.spirit)])];
+const cnt={};COCKTAILS.forEach(c=>c.pantry.forEach(p=>cnt[p]=(cnt[p]||0)+1));
+const PANTRY=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||a.localeCompare(b));
 
-const state = {
-  search: "",
-  chapter: "All Chapters",
-  flavor: "All Flavors",
-  sweetness: "All Sweetness",
-  difficulty: "All Levels",
-  spirit: "All Spirits",
-  onlyFavs: false,
-  pantry: new Set(),
-  favs: new Set(JSON.parse(localStorage.getItem(LS_FAVS) || "[]")),
-  modalDrink: null,
-  scale: 1,
-  unit: "oz"
-};
+let favs;try{favs=new Set(JSON.parse(store.get(LS_FAVS)||"[]"))}catch(e){favs=new Set()}
+const S={q:"",ch:"",flavor:"",sweet:"",diff:"",spirit:"",fav:false,bar:new Set()};
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+COCKTAILS.forEach(c=>c._t=norm([c.name,c.subtitle,c.spirit,c.sweetness,c.difficulty,c.chapter,...c.flavors,...c.ingredients.map(i=>i.name)].join(" ")));
+const byId=id=>COCKTAILS.find(c=>c.id===id);
+const match=c=>S.bar.size?Math.round(100*c.pantry.filter(p=>S.bar.has(p)).length/c.pantry.length):0;
+function filtered(){
+ const w=norm(S.q).split(/\s+/).filter(Boolean);
+ let r=COCKTAILS.filter(c=>(!S.ch||(S.ch==="new"?c.isNew:c.chapter===S.ch))&&(!S.flavor||c.flavors.includes(S.flavor))&&(!S.sweet||c.sweetness===S.sweet)&&(!S.diff||c.difficulty===S.diff)&&(!S.spirit||c.spirit===S.spirit)&&(!S.fav||favs.has(c.id))&&w.every(x=>c._t.includes(x))&&(!S.bar.size||match(c)>0));
+ if(S.bar.size)r.sort((a,b)=>match(b)-match(a));
+ else r.sort((a,b)=>CH.findIndex(x=>x.k===a.chapter)-CH.findIndex(x=>x.k===b.chapter));
+ return r}
+const active=()=>[S.q,S.ch,S.flavor,S.sweet,S.diff,S.spirit,S.fav,S.bar.size].some(Boolean);
 
-function checkGate() {
-  if (localStorage.getItem(LS_UNLOCK) === "1") {
-    document.getElementById("gate").classList.add("hidden");
-    document.getElementById("app").classList.remove("locked");
-  }
-}
-function tryUnlock() {
-  const val = (document.getElementById("gateInput").value || "").trim().toUpperCase();
-  if (val === ACCESS_CODE) {
-    localStorage.setItem(LS_UNLOCK, "1");
-    document.getElementById("gateErr").textContent = "";
-    checkGate();
-  } else {
-    document.getElementById("gateErr").textContent = "Wrong code. Try SWEETBAR.";
-  }
-}
-document.getElementById("gateSubmit").addEventListener("click", tryUnlock);
-document.getElementById("gateInput").addEventListener("keydown", (e) => { if (e.key === "Enter") tryUnlock(); });
-document.getElementById("gateEye").addEventListener("click", () => {
-  const inp = document.getElementById("gateInput");
-  const btn = document.getElementById("gateEye");
-  if (inp.type === "password") { inp.type = "text"; btn.textContent = "Hide"; }
-  else { inp.type = "password"; btn.textContent = "Show"; }
+/* ---------- home ---------- */
+function chips(el,label,key,opts,dots){
+ const box=$(el),x=box.scrollLeft;
+ box.innerHTML='<span class="flabel">'+label+'</span>'+opts.map(o=>'<button class="chip'+(S[key]===o?' on':'')+'" data-k="'+key+'" data-v="'+esc(o)+'" aria-pressed="'+(S[key]===o)+'">'+(dots?'<span class="dot" style="--c:'+(FC[o]||"#13b5b1")+'"></span>':'')+esc(o)+'</button>').join("");
+ box.scrollLeft=x}
+function entry(c,i){
+ return '<article class="entry" tabindex="0" role="button" data-id="'+esc(c.id)+'" style="--d:'+Math.min(i,8)+';--c:'+(FC[c.flavor]||"#13b5b1")+'"><div class="arch"><img loading="lazy" decoding="async" src="'+esc(c.image)+'" alt="'+esc(c.name)+'"></div><div><div class="e-top"><span>No. '+c.folio+'</span>'+(c.isNew?'<span class="new">New</span>':'')+'<span>'+esc(c.prepTime)+'</span></div><h4>'+esc(c.name)+'</h4><p>'+esc(c.subtitle)+'</p><div class="meta">'+(S.bar.size?'<span class="tag match">'+match(c)+'% match</span>':'')+'<span class="tag sw">'+esc(c.sweetness)+'</span><span class="tag'+(c.difficulty==="Advanced"?' adv':'')+'">'+esc(c.difficulty)+'</span><span class="tag">'+esc(c.spirit)+'</span></div></div><button class="heart'+(favs.has(c.id)?' on':'')+'" data-fav="'+esc(c.id)+'" aria-label="Favorite '+esc(c.name)+'">'+icon("heart")+'</button></article>'}
+let shown=[];
+function render(){
+ const tabs=[["","All","Full Menu",COCKTAILS.length],...CH.map(c=>[c.k,"Ch. "+c.n,c.k,COCKTAILS.filter(d=>d.chapter===c.k).length]),["new","Fresh","New This Week",COCKTAILS.filter(d=>d.isNew).length]];
+ $("#ribbons").innerHTML=tabs.map(t=>'<button class="ribbon'+(S.ch===t[0]?' on':'')+'" data-ch="'+esc(t[0])+'"><small>'+t[1]+' · '+t[3]+'</small><b>'+esc(t[2])+'</b></button>').join("");
+ chips("#fFlavor","Flavor","flavor",FLAVORS,1);chips("#fSweet","Sweetness","sweet",SWEET);chips("#fDiff","Level","diff",DIFF);chips("#fSpirit","Spirit","spirit",SPIRITS);
+ const nf=[S.sweet,S.diff,S.spirit].filter(Boolean).length;$("#moreBtn span").textContent="Filters"+(nf?" ("+nf+")":"");
+ $("#fPantry").innerHTML=PANTRY.map(p=>'<button class="chip'+(S.bar.has(p)?' on':'')+'" data-p="'+esc(p)+'">'+esc(p)+'</button>').join("");
+ $("#favN").textContent=[...favs].filter(byId).length;$("#favBtn").classList.toggle("on",S.fav);
+ shown=filtered();
+ $("#count").textContent=shown.length+" of "+COCKTAILS.length+" drinks"+(S.fav?" · Favorites":"");
+ $("#reset").hidden=!active();
+ const L=$("#list");
+ if(!shown.length){L.innerHTML='<div class="empty"><h3>'+(S.fav&&!favs.size?'No favorites yet':'Nothing matches that mix')+'</h3><p>'+(S.fav&&!favs.size?'Tap the heart on any drink to save it here.':'Try removing a filter or two.')+'</p><button class="btn sun" data-reset>Show every drink</button></div>';return}
+ if(S.bar.size){L.innerHTML='<section class="chap"><div class="chap-h" style="--c2:#0a8f96"><span class="num">✦</span><h3>Best matches from your bar</h3></div><div class="entries">'+shown.map(entry).join("")+'</div></section>';return}
+ L.innerHTML=CH.map(ch=>{const g=shown.filter(c=>c.chapter===ch.k);return g.length?'<section class="chap"><div class="chap-h" style="--c2:'+ch.c+'"><span class="num">'+ch.n+'</span><h3>'+esc(ch.k)+'</h3><p>'+ch.d+'</p></div><div class="entries">'+g.map(entry).join("")+'</div></section>':""}).join("")}
+function reset(){Object.assign(S,{q:"",ch:"",flavor:"",sweet:"",diff:"",spirit:"",fav:false});S.bar.clear();$("#q").value="";render()}
+function toggleFav(id){favs.has(id)?favs.delete(id):favs.add(id);store.set(LS_FAVS,JSON.stringify([...favs]));
+ $("#favN").textContent=[...favs].filter(byId).length;
+ $$('[data-fav]').forEach(b=>{if(b.dataset.fav===id){b.classList.toggle("on",favs.has(id));b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop")}});
+ if(S.fav)render();toast(favs.has(id)?"Saved to favorites":"Removed from favorites")}
+let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),1800)}
+const toBook=()=>$("#book").scrollIntoView({behavior:"smooth"});
+
+$("#heroEy").textContent="The Island Cocktail Book · "+COCKTAILS.length+" sweet pours";
+(function(){const pick=[];for(const k of ["Island & Tropical","Mango & Sunset","Poolside & Berry"]){const g=COCKTAILS.filter(c=>c.chapter===k);const c=(k[0]==="M"&&g.find(x=>/sunset/i.test(x.name)))||g.find(x=>x.isNew)||g[0];if(c)pick.push(c)}
+ const pos=[[-140,-10,1],[0,0,3],[140,10,2]];
+ $("#fan").innerHTML=pick.map((c,i)=>'<button data-id="'+esc(c.id)+'" style="--x:'+pos[i][0]+'px;--r:'+pos[i][1]+'deg;z-index:'+pos[i][2]+'"><div class="ph"><img src="'+esc(c.image)+'" alt=""><span><small>NO. '+c.folio+(c.isNew?' · NEW':'')+'</small>'+esc(c.name)+'</span></div></button>').join("")})();
+
+document.addEventListener("click",e=>{
+ const t=e.target.closest("button,[data-id]");if(!t)return;const d=t.dataset;
+ if(d.sound!==undefined)return toggleSound();
+ if(d.vibe!==undefined){clink();return openVibe()}
+ if(d.fav){clink();return toggleFav(d.fav)}
+ if(d.turn)return turn(+d.turn);
+ if(d.reset!==undefined)return reset();
+ if(d.ch!==undefined){S.ch=d.ch;clink();render();if(mobile()){const b=$(".ribbon.on");b&&$("#ribbons").scrollTo({left:b.offsetLeft-20,behavior:"smooth"})}return}
+ if(d.k){S[d.k]=S[d.k]===d.v?"":d.v;clink();return render()}
+ if(d.p){S.bar.has(d.p)?S.bar.delete(d.p):S.bar.add(d.p);clink();return render()}
+ if(d.id){clink();openDrink(byId(d.id),t.closest("#list")?shown:null)}
 });
+$("#list").addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".entry")){e.preventDefault();e.target.click()}});
+$("#q").addEventListener("input",e=>{S.q=e.target.value;render()});
+$("#reset").onclick=reset;$("#clearBar").onclick=()=>{S.bar.clear();render()};
+$("#moreBtn").onclick=()=>{$("#moreBtn").classList.toggle("on",$("#fgrid").classList.toggle("open"))};
+$("#barBtn").onclick=()=>{const p=$("#pantry");p.hidden=!p.hidden;$("#barBtn").classList.toggle("on",!p.hidden)};
+$("#favBtn").onclick=()=>{S.fav=!S.fav;render();if(S.fav)toBook()};
+$("#randBtn").onclick=()=>{const p=shown.length?shown:COCKTAILS;clink();openDrink(p[Math.floor(Math.random()*p.length)],p)};
+if(matchMedia("(hover:hover) and (pointer:fine)").matches&&!calm){
+ $("#list").addEventListener("pointermove",e=>{const c=e.target.closest(".entry");if(!c)return;const r=c.getBoundingClientRect();
+  c.style.setProperty("--ry",((e.clientX-r.left)/r.width-.5)*7+"deg");c.style.setProperty("--rx",(.5-(e.clientY-r.top)/r.height)*7+"deg")});
+ $("#list").addEventListener("pointerout",e=>{const c=e.target.closest(".entry");if(c&&!c.contains(e.relatedTarget)){c.style.removeProperty("--rx");c.style.removeProperty("--ry")}})}
 
-function renderControls() {
-  const cWrap = document.getElementById("chapterTabs");
-  cWrap.innerHTML = CHAPTERS.map(ch => `<button class="chap-tab ${state.chapter===ch?'active':''}" data-chap="${ch}">${ch}</button>`).join("");
-  cWrap.querySelectorAll("[data-chap]").forEach(b => b.onclick = () => { state.chapter = b.dataset.chap; render(); });
+/* parallax world */
+const w1=$(".w1"),w2=$(".w2"),bw=mobile()?1100:1800;
+w1.style.backgroundImage='url("'+small(SCENES.hero.url,bw)+'")';
+setTimeout(()=>w2.style.backgroundImage='url("'+small(SCENES.water.url,bw)+'")',1200);
+function onScroll(){const y=scrollY,p=Math.min(1,y/(innerHeight*.8));w2.style.opacity=p;if(!calm)w1.style.transform="translateY("+(-p*3)+"%) scale("+(1+p*.06)+")"}
+addEventListener("scroll",onScroll,{passive:true});
 
-  const fWrap = document.getElementById("flavorPills");
-  fWrap.innerHTML = FLAVORS.map(f => `<button class="pill ${state.flavor===f?'active':''}" data-flavor="${f}">${f}</button>`).join("");
-  fWrap.querySelectorAll("[data-flavor]").forEach(b => b.onclick = () => { state.flavor = b.dataset.flavor; render(); });
+/* ---------- themes & fx ---------- */
+const TH={
+ island:{acc:"#2ee6d6",cap:"Island Time",tint:"linear-gradient(180deg,rgba(0,60,80,.35),rgba(0,120,130,.05) 45%,rgba(0,50,60,.5))",col:[190,255,250],ray:[200,255,245],kind:"spark",caus:.5},
+ sunset:{acc:"#ffae3b",cap:"Golden Hour",tint:"linear-gradient(180deg,rgba(120,40,0,.3),rgba(255,140,30,.12) 45%,rgba(80,25,0,.5))",col:[255,205,110],ray:[255,190,90],kind:"mote",caus:.25},
+ pool:{acc:"#ff8fa8",cap:"Poolside Rosé",tint:"linear-gradient(180deg,rgba(110,20,60,.32),rgba(255,120,150,.14) 45%,rgba(80,15,45,.5))",col:[255,190,200],ray:[255,200,210],kind:"spark",caus:.45},
+ oasis:{acc:"#7be0a0",cap:"Secret Oasis",tint:"linear-gradient(180deg,rgba(0,50,30,.35),rgba(40,160,100,.08) 45%,rgba(0,40,25,.55))",col:[210,255,200],ray:[220,255,210],kind:"mote",caus:.25},
+ dusk:{acc:"#ffb866",cap:"After Dark",tint:"linear-gradient(180deg,rgba(30,10,30,.4),rgba(120,50,10,.15) 50%,rgba(30,10,5,.6))",col:[255,170,80],ray:[255,160,80],kind:"ember",caus:0}};
+const HOME={col:[235,255,255],ray:[255,255,240],kind:"spark",caus:.35};
 
-  const sWrap = document.getElementById("sweetPills");
-  sWrap.innerHTML = SWEETNESS.map(s => `<button class="pill ${state.sweetness===s?'active':''}" data-sweet="${s}">${s}</button>`).join("");
-  sWrap.querySelectorAll("[data-sweet]").forEach(b => b.onclick = () => { state.sweetness = b.dataset.sweet; render(); });
+function makeFx(cv){
+ const g=cv.getContext("2d"),cc=document.createElement("canvas"),N=72,cx=cc.getContext("2d");cc.width=cc.height=N;
+ const im=cx.createImageData(N,N);let W,H,th=HOME,ps=[],run=false,last=0,fr=0,spr;
+ function sprite(c){const s=document.createElement("canvas");s.width=s.height=32;const x=s.getContext("2d"),r=x.createRadialGradient(16,16,0,16,16,16);r.addColorStop(0,"rgba(255,255,255,1)");r.addColorStop(.25,"rgba("+c+",.8)");r.addColorStop(1,"rgba("+c+",0)");x.fillStyle=r;x.fillRect(0,0,32,32);return s}
+ function size(){const d=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0)}
+ function seed(){const n=W<700?34:70;ps=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random(),p:Math.random()*6.28,v:.3+Math.random()*.8}))}
+ function caus(t){const d=im.data,c=th.col;for(let y=0;y<N;y++)for(let x=0;x<N;x++){const a=x/9,b=y/9;let v=Math.sin(a+Math.sin(b*1.3+t)*1.4+t)+Math.sin(b*1.1+Math.sin(a*.9-t*.8)*1.5)+Math.sin((a+b)*.8+t*1.2);v=Math.max(0,1-Math.abs(v)*.9);v*=v*v;const i=(y*N+x)*4;d[i]=c[0];d[i+1]=c[1];d[i+2]=c[2];d[i+3]=v*255*th.caus*(.25+.75*y/N)}cx.putImageData(im,0,0)}
+ function frame(ms){if(!run)return;requestAnimationFrame(frame);const t=ms/1000,dt=Math.min(3,(ms-last)/16.7||1);last=ms;
+  g.clearRect(0,0,W,H);g.globalCompositeOperation="lighter";
+  if(th.caus){if(fr++%2===0)caus(t*.7);g.globalAlpha=.55;g.drawImage(cc,0,0,W,H)}
+  if(th.kind!=="ember"){for(let i=0;i<4;i++){g.save();g.translate(W*(.1+i*.28)+Math.sin(t*.25+i)*50,-40);g.rotate(.35);g.scale(1,6);const R=60+i*18,gr=g.createRadialGradient(0,0,0,0,0,R*1.6);gr.addColorStop(0,"rgba("+th.ray+","+(.13+.05*Math.sin(t*.6+i*2))+")");gr.addColorStop(1,"rgba("+th.ray+",0)");g.globalAlpha=1;g.fillStyle=gr;g.fillRect(-R*2,-R*2,R*4,R*4);g.restore()}}
+  else{const f=.22+.06*Math.sin(t*7)+.04*Math.sin(t*13),gr=g.createRadialGradient(W*.2,H,0,W*.2,H,H*.8);gr.addColorStop(0,"rgba(255,140,50,"+f+")");gr.addColorStop(1,"rgba(255,120,40,0)");g.globalAlpha=1;g.fillStyle=gr;g.fillRect(0,0,W,H)}
+  for(const p of ps){let s,a;
+   if(th.kind==="spark"){p.y-=p.v*.25*dt;p.x+=Math.sin(t+p.p)*.2*dt;a=Math.pow(Math.max(0,Math.sin(t*1.6*p.v+p.p*3)),3);s=6+p.r*16}
+   else if(th.kind==="mote"){p.y-=p.v*.35*dt;p.x+=(.3+Math.sin(t*.7+p.p)*.4)*dt;a=.35+.4*Math.sin(t+p.p);s=8+p.r*26}
+   else{p.y-=p.v*1.1*dt;p.x+=Math.sin(t*1.5+p.p)*.7*dt;a=(.4+.5*Math.abs(Math.sin(t*5+p.p)))*Math.min(1,p.y/(H*.5));s=5+p.r*12}
+   if(p.y<-30){p.y=H+20;p.x=Math.random()*W}if(p.x>W+30)p.x=-20;
+   g.globalAlpha=Math.max(0,a);g.drawImage(spr,p.x-s/2,p.y-s/2,s,s)}
+  g.globalAlpha=1;g.globalCompositeOperation="source-over"}
+ addEventListener("resize",()=>{if(Math.abs(innerWidth-W)>2||Math.abs(innerHeight-H)>120){size();seed()}});
+ size();seed();spr=sprite(th.col);
+ return{set(n){th=n;spr=sprite(n.col);fr=0},start(){if(!run&&!calm){run=true;requestAnimationFrame(frame)}},stop(){run=false}}}
+const fxH=makeFx($("#fxHome")),fxS=makeFx($("#fxSpread"));
 
-  const dsWrap = document.getElementById("diffSpiritPills");
-  dsWrap.innerHTML =
-    DIFFS.map(d => `<button class="pill ${state.difficulty===d?'active':''}" data-diff="${d}">${d}</button>`).join("") +
-    SPIRITS.filter(sp => sp !== "All Spirits").map(sp => `<button class="pill ${state.spirit===sp?'active':''}" data-spirit="${sp}">${sp}</button>`).join("");
-  dsWrap.querySelectorAll("[data-diff]").forEach(b => b.onclick = () => { state.difficulty = b.dataset.diff; render(); });
-  dsWrap.querySelectorAll("[data-spirit]").forEach(b => b.onclick = () => { state.spirit = state.spirit === b.dataset.spirit ? "All Spirits" : b.dataset.spirit; render(); });
+/* ---------- glass ---------- */
+const COL=[[/blue cura|curacao|curaçao/,"#12b5e5"],[/grenadine|cherry/,"#d3123a"],[/cranberry/,"#e0405a"],[/strawberr.*(cream)|baileys straw/,"#f6a5b5"],[/strawberr/,"#ef3b55"],[/raspberr|berry/,"#d6246e"],[/watermelon/,"#ff6f7d"],[/mango/,"#ffa51f"],[/passion|passoa|passoã/,"#f7b51d"],[/peach/,"#ffa07a"],[/orange juice/,"#ff9a1f"],[/pineapple/,"#f8d65a"],[/banana/,"#f6e3a1"],[/cream of coconut|coconut cream|coconut milk/,"#fff6e6"],[/condensed|heavy cream|^cream|milk|ice cream/,"#fff1dc"],[/baileys|irish cream/,"#d8b48c"],[/espresso|cold brew|coffee/,"#3b2216"],[/kahl/,"#4a2a18"],[/chocolate/,"#5c3320"],[/caramel|amaretto|disaronno/,"#c47a2c"],[/licor 43/,"#f2c230"],[/apple pucker|sour apple/,"#a6d84a"],[/apple/,"#e0a040"],[/lime/,"#bfe07a"],[/lemon/,"#fbef9a"],[/lychee/,"#f7d6dc"],[/prosecco|moscato|champagne/,"#f7e3a0"],[/dark|spiced/,"#9a5420"],[/coconut rum|malibu/,"#f4f1e6"]];
+const ingCol=n=>{n=n.toLowerCase();if(/coconut rum|malibu/.test(n))return null;for(const[r,c]of COL)if(r.test(n))return c;return null};
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const mix=(a,b,t)=>"#"+hex(a).map((v,i)=>Math.round(v+(hex(b)[i]-v)*t).toString(16).padStart(2,"0")).join("");
+const lum=h=>{const[r,g,b]=hex(h);return r*.3+g*.59+b*.11};
+function layers(c){
+ const L=c.ingredients.map(i=>({c:ingCol(i.name),w:Math.max(.6,+i.oz||1),n:i.name}));
+ const known=L.filter(l=>l.c);let base=FC[c.flavor]||"#f5b041";
+ if(known.length){let tot=0,acc=[0,0,0];known.forEach(l=>{const k=l.w*(/grenadine|cura|strawberr|raspberr|kahl|espresso|chocolate/.test(l.n.toLowerCase())?3:1);tot+=k;hex(l.c).forEach((v,i)=>acc[i]+=v*k)});base="#"+acc.map(v=>Math.round(v/tot).toString(16).padStart(2,"0")).join("")}
+ if(c.flavor==="Mango")base=mix(base,"#ff9d0a",.6);if(c.flavor==="Chocolate")base=mix(base,"#7a4a2c",.6);
+ const blue=known.find(l=>/cura/.test(l.n.toLowerCase()));if(blue)base="#22c3e6";
+ const layered=/sunset|sunrise|layered|swirl|russian|mudslide/i.test(c.name+c.subtitle);
+ L.forEach(l=>{l.dot=l.c||"#cfe9ee";l.f=blue?mix(base,l.c||"#ffffff",.18):l.c?mix(l.c,base,layered?.1:.5):mix(base,"#ffffff",.12)});
+ return{L,base,order:[...L].sort((a,b)=>lum(a.f)-lum(b.f))}}
+function glassType(g){g=g.toLowerCase();const opts=[["hurricane",/hurricane|tiki/],["margarita",/margarita/],["coupe",/coupe/],["martini",/martini/],["flute",/flute/],["rocks",/rocks|old fashioned|lowball/],["highball",/highball|collins|tall|wine/]];
+ let best="highball",bi=1e9;for(const[k,r]of opts){const m=g.search(r);if(m>=0&&m<bi){bi=m;best=k}}return best}
+const GL={
+ hurricane:{b:"M56 36C50 80 84 110 76 145C70 170 52 185 58 212C63 234 85 242 100 242C115 242 137 234 142 212C148 185 130 170 124 145C116 110 150 80 144 36Z",top:36,bot:242,fill:60,rx:44,stem:"M100 240V272M70 276Q100 266 130 276Z",ice:1},
+ highball:{b:"M64 40L72 262Q73 270 82 270H118Q127 270 128 262L136 40Z",top:40,bot:262,fill:70,rx:36,stem:"",ice:1},
+ rocks:{b:"M48 130L56 262Q57 270 66 270H134Q143 270 144 262L152 130Z",top:130,bot:258,fill:160,rx:52,stem:"",ice:1},
+ coupe:{b:"M34 90C36 150 76 160 100 160C124 160 164 150 166 90Z",top:90,bot:160,fill:104,rx:66,stem:"M100 160V270M66 275Q100 264 134 275Z"},
+ martini:{b:"M30 80L100 165L170 80Z",top:80,bot:165,fill:96,rx:70,stem:"M100 165V270M66 275Q100 264 134 275Z"},
+ margarita:{b:"M28 80C30 118 70 118 74 128C74 160 90 166 100 166C110 166 126 160 126 128C130 118 170 118 172 80Z",top:80,bot:166,fill:94,rx:72,stem:"M100 166V270M66 275Q100 264 134 275Z"},
+ flute:{b:"M78 36C74 120 82 180 100 190C118 180 126 120 122 36Z",top:36,bot:190,fill:62,rx:22,stem:"M100 190V270M72 275Q100 265 128 275Z"}};
+function garnish(c,x,y){
+ const f=c.flavor,n=c.name.toLowerCase();
+ const wheel=(a,b)=>'<g transform="translate('+x+' '+y+')"><circle r="22" fill="'+a+'"/><circle r="18" fill="'+b+'"/>'+[0,60,120].map(r=>'<path d="M-17 0H17" stroke="'+a+'" stroke-width="2" transform="rotate('+r+')"/>').join("")+'</g>';
+ const cherry='<g transform="translate('+x+' '+(y-4)+')"><path d="M0 -8Q4 -30 18 -34" stroke="#5a7a2a" stroke-width="3" fill="none"/><circle r="12" fill="#c8102e"/><circle cx="-4" cy="-4" r="3.5" fill="#fff" opacity=".7"/></g>';
+ if(/blue|lagoon/.test(n))return wheel("#f2a51a","#ffd36b");
+ if(f==="Mango")return '<g transform="translate('+x+' '+y+') rotate(25)"><path d="M-14 14Q-20 -24 6 -30Q22 -10 12 14Z" fill="#ffab1f" stroke="#f07c00" stroke-width="2"/><path d="M-6 8L4 -20M2 10L10 -12" stroke="#ffd36b" stroke-width="2"/></g>';
+ if(f==="Strawberry"||f==="Berry"||/watermelon/.test(n))return '<g transform="translate('+x+' '+y+')"><path d="M0 22C-26 4-20-18 0-12C20-18 26 4 0 22Z" fill="'+(f==="Berry"?"#c2185b":"#e8263f")+'"/><path d="M-12-12L0-20L12-12L0-8Z" fill="#3f9b3a"/>'+[[-7,-2],[6,-3],[0,6],[-3,13]].map(p=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="1.5" fill="#ffe08a"/>').join("")+'</g>';
+ if(f==="Pineapple"||f==="Coconut")return '<g transform="translate('+x+' '+y+')"><path d="M0 -14L-8 -40L0 -26L4 -44L6 -24L16 -38L8 -12Z" fill="#3f9b3a"/><path d="M-22 8A24 24 0 0 1 22 8Z" fill="#c98a1a"/><path d="M-18 8A20 20 0 0 1 18 8Z" fill="#ffd84a"/></g>';
+ if(f==="Peach")return '<g transform="translate('+x+' '+y+') rotate(20)"><path d="M-22 6A22 22 0 0 1 22 6Z" fill="#f0604a"/><path d="M-18 6A18 18 0 0 1 18 6Z" fill="#ffb070"/></g>';
+ if(f==="Passionfruit")return '<g transform="translate('+x+' '+y+')"><circle r="20" fill="#6a2a4a"/><circle r="16" fill="#f6b21a"/>'+[[-6,-5],[6,-4],[0,4],[-7,6],[8,6],[1,-10]].map(p=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="2.2" fill="#3a1a10"/>').join("")+'</g>';
+ if(f==="Citrus Sweet")return wheel("#5fa82e","#c8ec8a");
+ if(f==="Vanilla & Coffee"||f==="Chocolate")return '<g transform="translate('+x+' '+(y-6)+') rotate(30)"><rect x="-6" y="-30" width="12" height="48" rx="3" fill="#5c3320"/><path d="M-6-18H6M-6-6H6M-6 6H6" stroke="#8a5638" stroke-width="2"/></g>';
+ return cherry}
+let gid=0;
+function drawGlass(c){
+ const k=glassType(c.glass),G=GL[k],{order,base}=layers(c),id="g"+(++gid);
+ const top=G.fill,h=G.bot-top,tot=order.reduce((s,l)=>s+l.w,0);
+ let acc=0,stops="";order.forEach(l=>{const a=acc/tot;acc+=l.w;const b=acc/tot;stops='<stop offset="'+Math.max(0,1-b+.03).toFixed(3)+'" stop-color="'+l.f+'"/><stop offset="'+Math.min(1,1-a-.03).toFixed(3)+'" stop-color="'+l.f+'"/>'+stops});
+ const surf=order[order.length-1].f;
+ let wave="M-40 "+top;for(let i=0;i<10;i++)wave+="q20 -6 40 0t40 0";wave+="V"+(G.bot+20)+"H-40Z";
+ let bubs="";for(let i=0;i<12;i++){const x=100+(Math.random()-.5)*G.rx*1.1,y=G.bot-8-Math.random()*h*.3;bubs+='<circle class="bub" cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+(1.5+Math.random()*2.5).toFixed(1)+'" fill="#fff" style="--t:'+(2+Math.random()*2.5).toFixed(1)+'s;--dl:-'+(Math.random()*3).toFixed(1)+'s;--up:-'+Math.round(h*.6)+'px"/>'}
+ const ice=G.ice?[[-14,14,-12],[12,30,18],[-6,62,8]].map((p,i)=>'<rect class="ice" x="'+(100+p[0]-13)+'" y="'+(top+p[1]-10)+'" width="26" height="26" rx="6" fill="rgba(255,255,255,.35)" stroke="rgba(255,255,255,.8)" stroke-width="1.5" transform="rotate('+p[2]+' '+(100+p[0])+' '+(top+p[1])+')" style="animation-delay:-'+i+'s"/>').join(""):"";
+ const foam=c.profile.creaminess>60||k==="coupe"||k==="martini"?'<rect x="0" y="'+(top+2)+'" width="200" height="12" fill="'+mix(surf,"#ffffff",.6)+'" opacity=".85"/>':"";
+ const pitcher=D.scale===8;
+ $("#glass").innerHTML='<svg viewBox="0 '+(G.top-48)+' 200 '+(290-G.top+48)+'" role="img" aria-label="'+k+' glass filling"><defs><clipPath id="'+id+'"><path d="'+G.b+'"/></clipPath><linearGradient id="'+id+'l" gradientUnits="userSpaceOnUse" x1="0" y1="'+top+'" x2="0" y2="'+G.bot+'">'+stops+'</linearGradient><linearGradient id="'+id+'s"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".25" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>'+
+ '<ellipse cx="100" cy="278" rx="70" ry="8" fill="rgba(0,0,0,.25)"/>'+
+ (G.stem?'<path d="'+G.stem+'" fill="rgba(255,255,255,.35)" stroke="rgba(255,255,255,.9)" stroke-width="3" stroke-linejoin="round"/>':"")+
+ '<path d="'+G.b+'" fill="rgba(255,255,255,.18)"/>'+
+ '<g clip-path="url(#'+id+')"><rect class="stream" x="96" y="'+(G.top-5)+'" width="8" height="'+(G.bot-G.top)+'" rx="4" fill="'+base+'"/><g class="liq" style="transform:translateY('+(h+15)+'px)"><path class="wave" d="'+wave+'" fill="url(#'+id+'l)"/>'+foam+ice+bubs+'</g><rect x="0" y="0" width="200" height="300" fill="url(#'+id+'s)"/></g>'+
+ '<path d="'+G.b+'" fill="none" stroke="rgba(255,255,255,.92)" stroke-width="3" stroke-linejoin="round"/>'+
+ '<ellipse cx="100" cy="'+G.top+'" rx="'+G.rx+'" ry="5" fill="rgba(255,255,255,.15)" stroke="rgba(255,255,255,.9)" stroke-width="2.5"/>'+
+ (k==="margarita"?'<ellipse cx="100" cy="'+G.top+'" rx="'+G.rx+'" ry="5" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="2 4"/>':"")+
+ '<g class="garn">'+garnish(c,100+G.rx-6,G.top+2)+'</g>'+
+ (D.scale>1?'<g transform="translate(160 250)"><circle r="24" fill="#fff"/><text y="7" text-anchor="middle" font-family="Playfair Display,serif" font-weight="800" font-size="20" fill="#06414c">×'+D.scale+'</text></g>':"")+'</svg>';
+ const liq=$("#glass .liq");liq.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>liq.style.transform="translateY(0)"));
+ const oz=c.ingredients.reduce((s,i)=>s+(+i.oz||0),0);
+ $("#pourinfo").innerHTML='<b>'+qty(oz)+' total</b>'+(pitcher?"Pitcher for 8":esc(c.glass))+'<br><span style="opacity:.8;font-weight:500">Tap the glass to pour again</span>'}
 
-  const pWrap = document.getElementById("pantryPills");
-  pWrap.innerHTML = PANTRY.map(p => `<button class="pill ${state.pantry.has(p)?'active':''}" data-pantry="${p}">${p}</button>`).join("");
-  pWrap.querySelectorAll("[data-pantry]").forEach(b => b.onclick = () => {
-    const k = b.dataset.pantry;
-    if (state.pantry.has(k)) state.pantry.delete(k); else state.pantry.add(k);
-    render();
-  });
-}
+/* ---------- spread ---------- */
+const D={c:null,list:COCKTAILS,scale:1,unit:"oz",chk:new Set(),step:0,sc:0,badge:""};
+function qty(oz){const v=oz*D.scale;if(D.unit==="ml"){const m=Math.round(v*29.57/5)*5||5;return m>=1000?(m/1000).toFixed(2).replace(/0$/,"")+" L":m+" ml"}
+ const w=Math.floor(v+1e-6),f=Math.round((v-w)*4);const fr=["","¼","½","¾"][f%4],ww=w+(f===4?1:0);return (ww||"")+fr+" oz"}
+function openDrink(c,list,mode,badge){
+ if(!c)return;const sp=$("#spread"),was=!sp.hidden;
+ D.list=list&&list.includes(c)?list.slice():COCKTAILS;D.badge=badge||"";
+ sp.hidden=false;document.body.classList.add("noscroll");fxH.stop();fxS.start();
+ requestAnimationFrame(()=>sp.classList.add("open"));
+ if(!was)history.pushState({sb:1},"");
+ show(c,mode||"turn-o")}
+function closeDrink(fromPop){const sp=$("#spread");if(sp.hidden)return;sp.classList.remove("open");document.body.classList.remove("noscroll");fxS.stop();fxH.start();D.c=null;
+ setTimeout(()=>{if(!D.c)sp.hidden=true},300);if(!fromPop&&history.state&&history.state.sb)history.back()}
+addEventListener("popstate",()=>closeDrink(true));
+function turn(d){if(!D.c)return;const i=D.list.indexOf(D.c),n=D.list.length;D.badge="";clink();show(D.list[(i+d+n)%n],d>0?"turn-n":"turn-p")}
+function show(c,mode){
+ D.c=c;D.chk=new Set();D.step=0;
+ const sc=SCENES[c.sceneKey]||SCENES.hero,th=TH[sc.theme]||TH.island,sp=$("#spread");
+ sp.style.setProperty("--acc",th.acc);fxS.set(th);$("#tint").style.background=th.tint;
+ const nx=$("#sc"+(D.sc^1)),old=$("#sc"+D.sc);D.sc^=1;const u=small(sc.url,bw);
+ const im=new Image();im.onload=im.onerror=()=>{if(D.c!==c)return;nx.style.backgroundImage='url("'+u+'")';nx.style.backgroundPosition=sc.pos||"center";nx.parentNode.insertBefore(nx,$("#tint"));nx.classList.add("on");setTimeout(()=>{if(D.c===c)old.classList.remove("on")},1000)};im.src=u;
+ const ch=CH.find(x=>x.k===c.chapter)||CH[0];
+ $("#where").textContent=sc.title;$("#capEy").textContent=th.cap;$("#capT").textContent=sc.title;
+ $("#sFav").classList.toggle("on",favs.has(c.id));
+ $("#mphoto").innerHTML=mobile()?'<img src="'+esc(c.image)+'" alt="'+esc(c.name)+'">':"";
+ const P=c.profile,bar=(l,v)=>'<div><span>'+l+'</span><span>'+v+'</span><i style="--v:'+v+'%"></i></div>';
+ const bk=$("#sbook");
+ bk.innerHTML='<div class="sb-in"><div class="pg"><div class="body">'+(D.badge?'<div class="badge">'+esc(D.badge)+'</div>':'')+
+ '<div class="dphoto"><img src="'+esc(c.image)+'" alt="'+esc(c.name)+'"></div>'+
+ '<div class="kick eyebrow"><span>No. '+c.folio+' · '+esc(c.prepTime)+'</span>'+(c.isNew?'<span class="new">New</span>':'')+'</div><h2>'+esc(c.name)+'</h2><p class="sub">'+esc(c.subtitle)+'</p>'+
+ '<div class="meta"><span class="tag sw">'+esc(c.sweetness)+'</span><span class="tag'+(c.difficulty==="Advanced"?' adv':'')+'">'+esc(c.difficulty)+'</span><span class="tag">'+esc(c.spirit)+'</span><span class="tag">'+esc(c.flavor)+'</span></div>'+
+ '<div class="bars">'+bar("Sweet",P.sweetness)+bar("Fruity",P.fruitiness)+bar("Creamy",P.creaminess)+bar("Strength",P.strength)+'</div>'+
+ (c.tip?'<div class="tip desk"><h5>Bartender\'s Pro Tip</h5>'+esc(c.tip)+'</div>':'')+
+ '</div><div class="folio eyebrow"><span>Ch. '+ch.n+' · '+esc(ch.k)+'</span><span>'+c.folio+'</span></div></div>'+
+ '<div class="pg"><div class="body"><h5><span>Ingredients</span><span>Tap to check</span></h5><div id="ings"></div><div id="steps" style="margin-top:16px"></div>'+
+ (c.tip?'<div class="tip mob" style="display:block">'+'<h5>Bartender\'s Pro Tip</h5>'+esc(c.tip)+'</div>':'')+
+ '<div class="navrow"><button class="tb" data-turn="-1">← Prev Page</button><button class="tb" data-turn="1">Next Page →</button></div></div>'+
+ '<div class="folio eyebrow"><span>Sweet Bar</span><span>'+(D.list.indexOf(c)+1)+' / '+D.list.length+'</span></div></div></div>';
+ if(!mobile())bk.querySelector(".tip.mob")?.remove();
+ bk.className="spreadbook";void bk.offsetWidth;bk.classList.add(mode);
+ $("#stage").scrollTop=0;rIngs();rSteps();drawGlass(c);
+ const i=D.list.indexOf(c);[1,-1].forEach(d=>{const n=D.list[(i+d+D.list.length)%D.list.length];new Image().src=n.image;const s2=SCENES[n.sceneKey];if(s2)new Image().src=small(s2.url,bw)})}
+function rIngs(){const{L}=layers(D.c);
+ $("#ings").innerHTML='<div class="scaler"><div class="seg">'+[[1,"1"],[2,"2"],[4,"4"],[8,"Pitcher"]].map(s=>'<button data-s="'+s[0]+'" class="'+(D.scale===s[0]?'on':'')+'">'+s[1]+'</button>').join("")+'</div><div class="seg">'+["oz","ml"].map(u=>'<button data-u="'+u+'" class="'+(D.unit===u?'on':'')+'">'+u+'</button>').join("")+'</div></div>'+
+ D.c.ingredients.map((g,i)=>'<button class="ing'+(D.chk.has(i)?' done':'')+'" data-i="'+i+'"><span class="sw" style="--c:'+L[i].dot+'">'+(D.chk.has(i)?'✓':'')+'</span><span class="nm">'+esc(g.name)+'</span><span class="ld"></span><span class="q">'+qty(+g.oz||0)+'</span></button>').join("")}
+function rSteps(){const st=D.c.steps,n=st.length,k=D.step;
+ $("#steps").innerHTML='<h5><span>Method</span><span>'+(k>=n?'Cheers!':'Step '+(k+1)+' of '+n)+'</span></h5><div class="prog"><i style="width:'+(100*k/n)+'%"></i></div>'+
+ st.map((s,i)=>'<button class="step'+(i<k?' done':i===k?' cur':'')+'" data-st="'+i+'"><span class="n">'+(i<k?'✓':i+1)+'</span><span>'+esc(s)+'</span></button>').join("")+
+ '<button class="btn nextstep" data-ns>'+(k>=n?'Drink’s ready! Start over':k===n-1?'Finish & serve':'Done, next step →')+'</button>'}
+$("#sbook").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+ if(d.s){D.scale=+d.s;clink();rIngs();drawGlass(D.c)}
+ else if(d.u){D.unit=d.u;clink();rIngs();drawGlass(D.c)}
+ else if(d.i){const i=+d.i;D.chk.has(i)?D.chk.delete(i):D.chk.add(i);clink();rIngs()}
+ else if(d.st){const i=+d.st;D.step=i<D.step?i:i+1;clink();rSteps()}
+ else if(d.ns!==undefined){D.step=D.step>=D.c.steps.length?0:D.step+1;clink();rSteps();if(D.step===D.c.steps.length){toast("Cheers! Enjoy your drink");drawGlass(D.c)}}});
+$("#glass").onclick=()=>{clink();drawGlass(D.c)};
+$("#closeBtn").onclick=()=>closeDrink();
+$("#sFav").onclick=()=>{toggleFav(D.c.id);$("#sFav").classList.toggle("on",favs.has(D.c.id))};
+let tx=0,ty=0,t0=0;const stg=$("#stage");
+stg.addEventListener("touchstart",e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY;t0=Date.now()},{passive:true});
+stg.addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.8&&Date.now()-t0<800)turn(dx<0?1:-1)},{passive:true});
+addEventListener("keydown",e=>{if(!$("#vibe").hidden){if(e.key==="Escape")closeVibe();return}if(!D.c)return;if(e.key==="Escape")closeDrink();if(e.key==="ArrowRight")turn(1);if(e.key==="ArrowLeft")turn(-1)});
 
-function filtered() {
-  const q = state.search.trim().toLowerCase();
-  return COCKTAILS.filter(c => {
-    if (state.chapter === "New This Week" && !c.isNew) return false;
-    if (state.chapter !== "All Chapters" && state.chapter !== "New This Week" && c.chapter !== state.chapter) return false;
-    if (state.flavor !== "All Flavors" && !c.flavors.includes(state.flavor) && c.flavor !== state.flavor) return false;
-    if (state.sweetness !== "All Sweetness" && c.sweetness !== state.sweetness) return false;
-    if (state.difficulty !== "All Levels" && c.difficulty !== state.difficulty) return false;
-    if (state.spirit !== "All Spirits" && c.spirit !== state.spirit) return false;
-    if (state.onlyFavs && !state.favs.has(c.id)) return false;
-    if (state.pantry.size > 0 && !c.pantry.some(p => state.pantry.has(p))) return false;
-    if (q) {
-      const hay = (c.name + " " + c.subtitle + " " + c.chapter + " " + c.flavors.join(" ") + " " + c.sweetness + " " + c.difficulty + " " + c.spirit + " " + c.ingredients.map(i=>i.name).join(" ")).toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
-}
+/* ---------- concierge ---------- */
+const VQ=[
+ {t:"What's your vibe?",s:"Three taps and the bartender picks your drink.",o:[["Mango & Sunset","Mango & golden fruit","Mango, peach, passionfruit","sunset1",["Mango","Peach","Passionfruit"]],["Island & Tropical","Coconut island","Coconut & pineapple","island1",["Coconut","Pineapple"]],["Poolside & Berry","Berries & citrus","Strawberry, berry, lime","pool1",["Strawberry","Berry","Citrus Sweet"]],["Creamy & Dessert","Chocolate & cream","Cocoa, coffee, caramel","dusk2",["Chocolate","Vanilla & Coffee","Caramel & Cream"]]]},
+ {t:"How sweet?",s:"Go on, be honest.",o:[["Super Sweet","Super sweet","Candy in a glass","sunset3"],["Sweet & Fruity","Sweet & fruity","Bright and refreshing","oasis1"],["Creamy Dessert","Creamy dessert","Rich and velvety","dusk1"],["","Surprise me","Bartender's choice","island3"]]},
+ {t:"How much effort?",s:"Last one.",o:[["Simple","Keep it simple","A few minutes, easy pours","island4"],["Advanced","Impress everyone","Worth the extra steps","pool3"],["","Either way","Just make it good","sunset4"]]}];
+let va=[];
+function openVibe(){va=[];$("#vibe").hidden=false;document.body.classList.add("noscroll");rVibe()}
+function closeVibe(){$("#vibe").hidden=true;if(!D.c)document.body.classList.remove("noscroll")}
+function rVibe(){const q=VQ[va.length];
+ $("#vbox").innerHTML='<button class="vx" aria-label="Close">'+icon("x")+'</button><div class="vsteps">'+VQ.map((_,i)=>'<i class="'+(i<=va.length?'on':'')+'"></i>').join("")+'</div><div class="eyebrow" style="color:#8a5d17">Bartender Concierge · '+(va.length+1)+' of 3</div><h3>'+q.t+'</h3><p>'+q.s+'</p><div class="vopts">'+q.o.map((o,i)=>'<button class="vopt" data-o="'+i+'" style="background-image:url(\''+small((SCENES[o[3]]||SCENES.hero).url,500)+'\')"><b>'+o[1]+'</b><span>'+o[2]+'</span></button>').join("")+'</div>'+(va.length?'<button class="link" data-back style="margin-top:14px">← Back</button>':'')}
+$("#vibe").addEventListener("click",e=>{if(e.target.id==="vibe"||e.target.closest(".vx"))return closeVibe();
+ if(e.target.closest("[data-back]")){va.pop();return rVibe()}
+ const b=e.target.closest("[data-o]");if(!b)return;clink();va.push(VQ[va.length].o[+b.dataset.o]);
+ if(va.length<3)return rVibe();
+ const[v,s,d]=va,sc=c=>(v[4].includes(c.flavor)?6:c.flavors.some(f=>v[4].includes(f))?3:0)+(c.chapter===v[0]?2:0)+(s[0]&&c.sweetness===s[0]?5:0)+(d[0]&&c.difficulty===d[0]?4:0)+Math.random()*1.5;
+ const r=COCKTAILS.map(c=>[sc(c),c]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+ closeVibe();openDrink(r[0],r,"turn-big","✦ Your #1 match · flip for more")});
 
-function toggleFav(id, ev) {
-  if (ev) ev.stopPropagation();
-  if (state.favs.has(id)) state.favs.delete(id); else state.favs.add(id);
-  localStorage.setItem(LS_FAVS, JSON.stringify([...state.favs]));
-  render();
-}
+/* ---------- audio ---------- */
+let ac=null,master=null,snd=false;
+function initAudio(){const A=window.AudioContext||window.webkitAudioContext;if(!A)return false;ac=new A();master=ac.createGain();master.gain.value=0;master.connect(ac.destination);
+ const len=ac.sampleRate*6,buf=ac.createBuffer(2,len,ac.sampleRate);
+ for(let ch=0;ch<2;ch++){const d=buf.getChannelData(ch);let l=0;for(let i=0;i<len;i++){l=(l+.04*(Math.random()*2-1))/1.04;d[i]=l*3.2}}
+ [[.09,500],[.13,900]].forEach(([f,cut],i)=>{const s=ac.createBufferSource();s.buffer=buf;s.loop=true;const lp=ac.createBiquadFilter();lp.type="lowpass";lp.frequency.value=cut;const g=ac.createGain();g.gain.value=.5;
+  const o=ac.createOscillator(),og=ac.createGain(),og2=ac.createGain();o.frequency.value=f;og.gain.value=.42;og2.gain.value=cut*.6;o.connect(og).connect(g.gain);o.connect(og2).connect(lp.frequency);s.connect(lp).connect(g).connect(master);s.start(0,i*2.5);o.start()});return true}
+function toggleSound(){if(!ac&&!initAudio())return toast("Sound isn't supported here");snd=!snd;ac.resume();master.gain.setTargetAtTime(snd?.35:0,ac.currentTime,.4);
+ $$("[data-sound]").forEach(b=>{b.classList.toggle("on",snd);b.setAttribute("aria-pressed",snd);b.querySelector(".sl").textContent="Ocean Sound: "+(snd?"On":"Off")});if(snd)clink()}
+function clink(){if(!snd||!ac)return;[0,.07].forEach((dl,j)=>{const t=ac.currentTime+dl,f=2600+Math.random()*900;[1,2.76].forEach((m,i)=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f*m;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime((i?.015:.05)/(j+1),t+.004);g.gain.exponentialRampToValueAtTime(.0001,t+.35);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.4)})})}
 
-function render() {
-  renderControls();
-  document.getElementById("favCount").textContent = state.favs.size;
-  document.getElementById("favToggleBtn").classList.toggle("active", state.onlyFavs);
-  document.getElementById("statTotal").textContent = COCKTAILS.length;
-  document.getElementById("statNew").textContent = COCKTAILS.filter(c => c.isNew).length;
+/* ---------- gate ---------- */
+function gate(){const v=store.get(LS_UNLOCK),ok=!!v&&v!=="0"&&v!=="false";const g=$("#gate");
+ if(ok){g.hidden=true;document.body.classList.remove("noscroll")}else{g.style.backgroundImage='url("'+small(SCENES.gate.url,bw)+'")';g.classList.remove("out");g.hidden=false;document.body.classList.add("noscroll")}}
+$("#gateForm").addEventListener("submit",e=>{e.preventDefault();const f=$("#gateForm");
+ if($("#gateInput").value.trim().toUpperCase()===ACCESS_CODE){store.set(LS_UNLOCK,"1");$("#gateErr").textContent="";$("#gateInput").value="";$("#gateInput").blur();$("#gate").classList.add("out");document.body.classList.remove("noscroll");setTimeout(()=>$("#gate").hidden=true,800)}
+ else{$("#gateErr").textContent="That code didn't work. Try again.";f.classList.remove("shake");void f.offsetWidth;f.classList.add("shake")}});
+$("#lockBtn").onclick=()=>{store.del(LS_UNLOCK);scrollTo({top:0,behavior:"instant"});gate()};
+render();gate();onScroll();fxH.start();
 
-  const list = filtered();
-  const hasActive = state.search || state.chapter !== "All Chapters" || state.flavor !== "All Flavors" || state.sweetness !== "All Sweetness" || state.difficulty !== "All Levels" || state.spirit !== "All Spirits" || state.onlyFavs || state.pantry.size > 0;
-  document.getElementById("resultsCount").textContent = `Showing ${list.length} of ${COCKTAILS.length} pages`;
-  document.getElementById("resetFiltersBtn").style.display = hasActive ? "inline" : "none";
-
-  const grid = document.getElementById("grid");
-  if (!list.length) {
-    grid.innerHTML = `<div class="empty" style="grid-column:1/-1;"><p style="font-size:16px;margin-bottom:8px;color:var(--text);">No pages match that combo.</p><p>Tap Reset filters to jump back into the full book.</p></div>`;
-    return;
-  }
-
-  grid.innerHTML = list.map(c => {
-    const saved = state.favs.has(c.id);
-    return `
-      <article class="card" data-id="${c.id}">
-        <div class="card-img-wrap">
-          <img class="card-img" src="${c.image}" alt="${c.name}" loading="lazy" />
-          <div class="card-img-overlay"></div>
-          <div class="card-badges">
-            <span class="badge ${c.difficulty==='Simple'?'badge-simple':'badge-advanced'}">${c.difficulty}</span>
-            ${c.isNew ? '<span class="badge badge-new">New</span>' : ''}
-          </div>
-          <span class="folio-num mono">NO. ${c.folio}</span>
-          <button class="fav-btn ${saved?'saved':''}" data-fav="${c.id}" type="button" aria-label="Favorite">${saved ? '♥' : '♡'}</button>
-        </div>
-        <div class="card-body">
-          <div class="card-meta"><span>${c.flavor}</span><span>${c.spirit}</span></div>
-          <h3 class="card-title serif">${c.name}</h3>
-          <p class="card-sub">${c.subtitle}</p>
-          <div class="card-footer">
-            <span class="sweet-tag">${c.sweetness}</span>
-            <span>${c.prepTime} · ${c.ingredients.length} items</span>
-          </div>
-        </div>
-      </article>
-    `;
-  }).join("");
-
-  grid.querySelectorAll(".card").forEach(card => {
-    card.onclick = () => openModal(COCKTAILS.find(x => x.id === card.dataset.id));
-  });
-  grid.querySelectorAll("[data-fav]").forEach(btn => {
-    btn.onclick = (e) => toggleFav(btn.dataset.fav, e);
-  });
-}
-
-function fmtAmt(oz) {
-  const scaled = oz * state.scale;
-  if (state.unit === "ml") return `${Math.round(scaled * 29.5735)} ml`;
-  return `${Number(scaled.toFixed(2))} oz`;
-}
-
-function renderModalIngredients() {
-  const c = state.modalDrink;
-  if (!c) return;
-  document.getElementById("mIngredients").innerHTML = c.ingredients.map(i => `
-    <li class="ing-item" onclick="this.classList.toggle('checked')">
-      <span>${i.name}</span>
-      <span class="ing-amt mono">${fmtAmt(i.oz)}</span>
-    </li>
-  `).join("");
-}
-
-function openModal(c) {
-  if (!c) return;
-  state.modalDrink = c;
-  state.scale = 1;
-  document.querySelectorAll("#scaleSeg button").forEach(b => b.classList.toggle("active", b.dataset.scale === "1"));
-
-  const backdrop = document.getElementById("modalBackdrop");
-  const sceneUrl = SCENES[c.sceneKey] || SCENES.tropical_island;
-  backdrop.style.backgroundImage = `url("${sceneUrl}")`;
-
-  document.getElementById("mFolio").textContent = `PAGE ${c.folio} · ${c.chapter.toUpperCase()}`;
-  document.getElementById("mSceneBadge").textContent = c.sceneTitle;
-  document.getElementById("mImg").src = c.image;
-  document.getElementById("mImg").alt = c.name;
-  document.getElementById("mFlavor").textContent = c.flavors.join(" · ");
-  document.getElementById("mSpirit").textContent = c.spirit;
-  document.getElementById("mTitle").textContent = c.name;
-  document.getElementById("mSub").textContent = c.subtitle;
-  document.getElementById("mChips").innerHTML = `
-    <span class="info-chip">${c.sweetness}</span>
-    <span class="info-chip">${c.difficulty}</span>
-    <span class="info-chip">${c.prepTime}</span>
-    <span class="info-chip">${c.glass}</span>
-  `;
-  const p = c.profile;
-  document.getElementById("mMeters").innerHTML = [
-    ["Sweetness", p.sweetness],
-    ["Fruitiness", p.fruitiness],
-    ["Creaminess", p.creaminess],
-    ["Strength", p.strength]
-  ].map(([lbl, val]) => `
-    <div class="meter-row">
-      <div class="meter-top"><span>${lbl}</span><span class="mono">${val}%</span></div>
-      <div class="meter-track"><div class="meter-fill" style="width:${val}%"></div></div>
-    </div>
-  `).join("");
-
-  renderModalIngredients();
-  document.getElementById("mSteps").innerHTML = c.steps.map((s, idx) => `
-    <li class="step-item"><span class="step-num">${idx+1}</span><span>${s}</span></li>
-  `).join("");
-  document.getElementById("mTip").textContent = c.tip;
-  backdrop.classList.add("open");
-}
-
-function flipPage(delta) {
-  const list = filtered();
-  const pool = list.length ? list : COCKTAILS;
-  const idx = pool.findIndex(x => x.id === state.modalDrink?.id);
-  const nextIdx = (idx + delta + pool.length) % pool.length;
-  openModal(pool[nextIdx]);
-}
-
-document.getElementById("mPrev").onclick = () => flipPage(-1);
-document.getElementById("mNext").onclick = () => flipPage(1);
-document.getElementById("mClose").onclick = () => document.getElementById("modalBackdrop").classList.remove("open");
-document.getElementById("modalBackdrop").onclick = (e) => {
-  if (e.target.id === "modalBackdrop" || e.target.classList.contains("modal-scene-veil")) {
-    document.getElementById("modalBackdrop").classList.remove("open");
-  }
-};
-document.querySelectorAll("#scaleSeg button").forEach(b => b.onclick = () => {
-  state.scale = Number(b.dataset.scale);
-  document.querySelectorAll("#scaleSeg button").forEach(x => x.classList.toggle("active", x === b));
-  renderModalIngredients();
-});
-document.querySelectorAll("#unitSeg button").forEach(b => b.onclick = () => {
-  state.unit = b.dataset.unit;
-  document.querySelectorAll("#unitSeg button").forEach(x => x.classList.toggle("active", x === b));
-  renderModalIngredients();
-});
-
-document.getElementById("searchInput").addEventListener("input", (e) => { state.search = e.target.value; render(); });
-document.getElementById("barToggleBtn").onclick = () => {
-  const p = document.getElementById("barPanel");
-  p.classList.toggle("open");
-  document.getElementById("barToggleBtn").classList.toggle("active", p.classList.contains("open"));
-};
-document.getElementById("clearBarBtn").onclick = () => { state.pantry.clear(); render(); };
-document.getElementById("favToggleBtn").onclick = () => { state.onlyFavs = !state.onlyFavs; render(); };
-document.getElementById("surpriseBtn").onclick = () => {
-  const pool = filtered();
-  const pick = (pool.length ? pool : COCKTAILS)[Math.floor(Math.random() * (pool.length || COCKTAILS.length))];
-  openModal(pick);
-};
-document.getElementById("resetFiltersBtn").onclick = () => {
-  state.search = ""; document.getElementById("searchInput").value = "";
-  state.chapter = "All Chapters"; state.flavor = "All Flavors"; state.sweetness = "All Sweetness";
-  state.difficulty = "All Levels"; state.spirit = "All Spirits";
-  state.onlyFavs = false; state.pantry.clear();
-  render();
-};
-
-checkGate();
-render();
-</script>
-</body>
-</html>
+document.addEventListener("pointerover",e=>{const t=e.target.closest&&e.target.closest("[data-id]");if(t){const c=byId(t.dataset.id),s=c&&SCENES[c.sceneKey];if(s&&!s._p){s._p=1;new Image().src=small(s.url,bw)}}});
+</script></body></html>
