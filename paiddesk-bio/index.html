@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07090f">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%230b1220%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2726%27 text-anchor=%27middle%27 fill=%27%237dd3fc%27%3EPD%3C/text%3E%3C/svg%3E">
+<meta name="description" content="PaidDesk (@paiddeskhq): two free checks for Central Florida businesses. DeskOps free 15-minute missed-call check, or Margevue free 1-statement 48-hour margin audit.">
+<title>PaidDesk · Pick your free check</title>
+<!-- paiddesk-bio-build-01af516af5ca -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh;background:#07090f;color:#f4f6fb;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.45;-webkit-font-smoothing:antialiased;
+ background-image:radial-gradient(120% 60% at 50% -10%,rgba(56,189,248,.16),transparent 60%),radial-gradient(90% 50% at 100% 100%,rgba(251,191,36,.10),transparent 60%)}
+a{color:inherit}
+.wrap{max-width:480px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px calc(18px + env(safe-area-inset-bottom))}
+header{text-align:center;margin-bottom:16px}
+.mark{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;background:linear-gradient(145deg,#1e293b,#0b1220);border:1px solid rgba(255,255,255,.14);font-weight:800;font-size:20px;letter-spacing:-.5px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.mark span{background:linear-gradient(135deg,#7dd3fc,#fcd34d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.handle{margin-top:8px;font-size:14px;font-weight:600;color:#aab4c8;letter-spacing:.2px}
+h1{margin-top:10px;font-size:24px;line-height:1.2;font-weight:800;letter-spacing:-.4px}
+.sub{margin-top:8px;font-size:14.5px;color:#b8c1d3}
+.options{display:flex;flex-direction:column;gap:12px}
+.option{display:block;text-decoration:none;border-radius:20px;padding:14px 16px 14px;background:#0f1420;border:1.5px solid rgba(255,255,255,.12);box-shadow:0 8px 24px rgba(0,0,0,.35);transition:transform .12s ease,border-color .12s ease;-webkit-tap-highlight-color:transparent}
+.option:active{transform:scale(.985)}
+.option:focus-visible,.btn:focus-visible,.ghost:focus-visible,input:focus-visible,.close:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.option.deskops{border-color:rgba(56,189,248,.55)}
+.option.margevue{border-color:rgba(251,191,36,.55)}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.8px;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.deskops .tag{background:rgba(56,189,248,.16);color:#7dd3fc}
+.margevue .tag{background:rgba(251,191,36,.16);color:#fcd34d}
+.title{display:block;margin-top:8px;font-size:20px;font-weight:800;letter-spacing:-.3px;line-height:1.25}
+.aud{display:block;margin-top:4px;font-size:14px;font-weight:600;color:#e2e8f0}
+.sum{display:block;margin-top:6px;font-size:14px;color:#a7b1c4}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;min-height:48px;border-radius:14px;font-size:16px;font-weight:800;color:#06101a}
+.deskops .cta{background:linear-gradient(135deg,#38bdf8,#7dd3fc)}
+.margevue .cta{background:linear-gradient(135deg,#f59e0b,#fcd34d)}
+.foot{margin-top:16px;text-align:center;font-size:12.5px;color:#7f8aa0}
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.62);opacity:0;pointer-events:none;transition:opacity .18s ease;z-index:10}
+.drawer{position:fixed;left:0;right:0;bottom:0;z-index:11;max-height:92dvh;overflow:auto;-webkit-overflow-scrolling:touch;background:#0d1220;border-top:1px solid rgba(255,255,255,.14);border-radius:22px 22px 0 0;transform:translateY(105%);transition:transform .22s ease;padding:10px 18px calc(20px + env(safe-area-inset-bottom))}
+@media (min-width:560px){.drawer{left:50%;right:auto;width:480px;margin-left:-240px}}
+body.open .scrim{opacity:1;pointer-events:auto}
+body.open .drawer{transform:translateY(0)}
+.grab{width:42px;height:5px;border-radius:3px;background:rgba(255,255,255,.22);margin:4px auto 12px}
+.close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:#161d2e;color:#fff;font-size:20px;line-height:1;cursor:pointer}
+.drawer h2{font-size:20px;font-weight:800;padding-right:48px;letter-spacing:-.3px}
+.drawer .dsub{margin-top:6px;font-size:14px;color:#b8c1d3}
+form{margin-top:14px;display:flex;flex-direction:column;gap:11px}
+label{display:block;font-size:13px;font-weight:600;color:#cbd5e1;margin-bottom:5px}
+input{width:100%;min-height:48px;border-radius:12px;border:1.5px solid rgba(255,255,255,.16);background:#07090f;color:#fff;font-size:16px;padding:10px 12px}
+input::placeholder{color:#64748b}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;border:0;border-radius:14px;font-size:16px;font-weight:800;color:#06101a;cursor:pointer;text-decoration:none;margin-top:4px}
+.btn.deskops{background:linear-gradient(135deg,#38bdf8,#7dd3fc)}
+.btn.margevue{background:linear-gradient(135deg,#f59e0b,#fcd34d)}
+.hint{font-size:12.5px;color:#8d98ad;text-align:center}
+.alt{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;gap:9px}
+.ghost{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:12px;border:1.5px solid rgba(255,255,255,.2);background:transparent;color:#f4f6fb;font-size:15px;font-weight:700;text-decoration:none;cursor:pointer;width:100%}
+.fallback{display:none;margin-top:6px;padding:12px;border-radius:12px;background:#07090f;border:1px solid rgba(255,255,255,.14);font-size:13.5px;color:#dbe2ee;white-space:pre-wrap;word-break:break-word}
+.fallback.show{display:block}
+.copied{font-size:12.5px;color:#86efac;text-align:center;min-height:16px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-height:720px){.wrap{padding-top:calc(10px + env(safe-area-inset-top))}.mark{width:42px;height:42px;border-radius:13px;font-size:17px}h1{font-size:22px}.sum{display:none}.option{padding:12px 14px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="mark" aria-hidden="true"><span>PD</span></div>
+    <div class="handle">@paiddeskhq · PaidDesk</div>
+    <h1>Pick the free check that fits your business</h1>
+    <p class="sub">Two free offers for Central Florida businesses. Choose one and send a short request. Geo replies personally.</p>
+  </header>
+
+  <section class="options" aria-label="Choose one free check">
+    <a class="option deskops" data-option="deskops" href="mailto:geovaniejoseph@gmail.com?subject=DeskOps%3A%20Free%2015-Minute%20Missed-Call%20Check&amp;body=Hi%20Geo%2C%20I%27d%20like%20the%20free%2015-minute%20DeskOps%20missed-call%20check.">
+      <span class="tag">Option 1 · DeskOps</span>
+      <span class="title">Free 15-Minute Missed-Call Check</span>
+      <span class="aud">For Central Florida local businesses</span>
+      <span class="sum">See what happens to calls you miss, and watch text-back work live with your business name.</span>
+      <span class="cta">Request my free check <span aria-hidden="true">&rarr;</span></span>
+    </a>
+    <a class="option margevue" data-option="margevue" href="mailto:geovaniejoseph@gmail.com?subject=Margevue%3A%20Free%201-Statement%2048-Hour%20Margin%20Audit&amp;body=Hi%20Geo%2C%20I%27d%20like%20the%20free%20Margevue%201-statement%2048-hour%20margin%20audit.%20I%27ll%20attach%20one%20recent%20supply-house%20statement%20to%20this%20email.">
+      <span class="tag">Option 2 · Margevue</span>
+      <span class="title">Free 1-Statement 48-Hour Margin Audit</span>
+      <span class="aud">For Central Florida contractors</span>
+      <span class="sum">Send one recent supply-house statement and get a free line-by-line check within 48 hours. No obligation.</span>
+      <span class="cta">Request my free audit <span aria-hidden="true">&rarr;</span></span>
+    </a>
+  </section>
+
+  <p class="foot">PaidDesk · @paiddeskhq · Central Florida</p>
+</main>
+
+<div class="scrim" id="scrim" hidden></div>
+<section class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" hidden>
+  <div class="grab" aria-hidden="true"></div>
+  <button class="close" id="close" type="button" aria-label="Close">&times;</button>
+  <h2 id="dTitle"></h2>
+  <p class="dsub" id="dSub"></p>
+  <form id="form" novalidate></form>
+  <div class="alt">
+    <a class="ghost" id="mailDirect" href="mailto:geovaniejoseph@gmail.com">Email geovaniejoseph@gmail.com directly</a>
+    <a class="ghost" id="callDirect" href="tel:+14079860250">Call or text 407-986-0250</a>
+    <button class="ghost" id="copyBtn" type="button">Copy my request + email address</button>
+    <div class="copied" id="copied" aria-live="polite"></div>
+    <div class="fallback" id="fallback"></div>
+  </div>
+</section>
+
+<script id="cfg" type="application/json">{"brand":{"handle":"@paiddeskhq"},"contact":{"email":"geovaniejoseph@gmail.com","phone_display":"407-986-0250","phone_e164":"+14079860250"},"options":[{"id":"deskops","number":"Option 1","brand":"DeskOps","title":"Free 15-Minute Missed-Call Check","audience":"For Central Florida local businesses","summary":"See what happens to calls you miss, and watch text-back work live with your business name.","cta":"Request my free check","email_subject":"DeskOps: Free 15-Minute Missed-Call Check","email_intro":"Hi Geo, I'd like the free 15-minute DeskOps missed-call check.","fields":[{"name":"business","label":"Business name","type":"text","required":true,"autocomplete":"organization"},{"name":"name","label":"Your name","type":"text","required":true,"autocomplete":"name"},{"name":"phone","label":"Best phone number","type":"tel","required":true,"autocomplete":"tel"},{"name":"trade","label":"Type of business (e.g. HVAC, med spa, auto repair)","type":"text","required":false,"autocomplete":"off"},{"name":"time","label":"Good time for a 15-minute call","type":"text","required":false,"autocomplete":"off"}]},{"id":"margevue","number":"Option 2","brand":"Margevue","title":"Free 1-Statement 48-Hour Margin Audit","audience":"For Central Florida contractors","summary":"Send one recent supply-house statement and get a free line-by-line check within 48 hours. No obligation.","cta":"Request my free audit","email_subject":"Margevue: Free 1-Statement 48-Hour Margin Audit","email_intro":"Hi Geo, I'd like the free Margevue 1-statement 48-hour margin audit. I'll attach one recent supply-house statement to this email.","fields":[{"name":"business","label":"Business name","type":"text","required":true,"autocomplete":"organization"},{"name":"name","label":"Your name","type":"text","required":true,"autocomplete":"name"},{"name":"phone","label":"Best phone or email","type":"text","required":true,"autocomplete":"tel"},{"name":"supplier","label":"Supply house (e.g. Ferguson, Johnstone, CED)","type":"text","required":false,"autocomplete":"off"}]}]}</script>
+<script>
+(function(){
+  var cfg = JSON.parse(document.getElementById("cfg").textContent);
+  var byId = {}; cfg.options.forEach(function(o){ byId[o.id] = o; });
+  var body = document.body, drawer = document.getElementById("drawer"), scrim = document.getElementById("scrim");
+  var form = document.getElementById("form"), dTitle = document.getElementById("dTitle"), dSub = document.getElementById("dSub");
+  var mailDirect = document.getElementById("mailDirect"), copyBtn = document.getElementById("copyBtn");
+  var fallback = document.getElementById("fallback"), copied = document.getElementById("copied");
+  var current = null, lastFocus = null;
+
+  function values(){
+    var v = {};
+    if (!current) return v;
+    current.fields.forEach(function(f){ var el = document.getElementById("f_" + f.name); v[f.name] = el ? el.value.trim() : ""; });
+    return v;
+  }
+  function messageText(){
+    var o = current, v = values(), lines = [o.email_intro, ""];
+    o.fields.forEach(function(f){ lines.push(f.label.replace(/\s*\(.*\)$/, "") + ": " + (v[f.name] || "")); });
+    lines.push("", "Found you via " + cfg.brand.handle + ".");
+    return lines.join("\n");
+  }
+  function mailtoHref(){
+    return "mailto:" + cfg.contact.email + "?subject=" + encodeURIComponent(current.email_subject) + "&body=" + encodeURIComponent(messageText());
+  }
+  function refreshLinks(){
+    if (!current) return;
+    mailDirect.href = mailtoHref();
+    var sb = document.getElementById("sendBtn"); if (sb) sb.href = mailtoHref();
+  }
+  function openDrawer(id, trigger){
+    var o = byId[id]; if (!o) return;
+    current = o; lastFocus = trigger || document.activeElement;
+    dTitle.textContent = o.brand + " — " + o.title;
+    dSub.textContent = o.audience + ". Fill in what you can, then tap Send. Your email app opens with the request ready.";
+    form.innerHTML = "";
+    o.fields.forEach(function(f){
+      var wrap = document.createElement("div");
+      var lab = document.createElement("label"); lab.htmlFor = "f_" + f.name; lab.textContent = f.label + (f.required ? "" : " (optional)");
+      var inp = document.createElement("input"); inp.id = "f_" + f.name; inp.name = f.name; inp.type = f.type || "text";
+      if (f.autocomplete) inp.autocomplete = f.autocomplete;
+      if (f.required) inp.required = true;
+      inp.addEventListener("input", refreshLinks);
+      wrap.appendChild(lab); wrap.appendChild(inp); form.appendChild(wrap);
+    });
+    var send = document.createElement("a"); send.className = "btn " + o.id; send.id = "sendBtn";
+    send.textContent = "Send request by email";
+    send.href = mailtoHref();
+    send.addEventListener("click", function(e){
+      var missing = o.fields.filter(function(f){ return f.required && !values()[f.name]; });
+      if (missing.length){
+        e.preventDefault();
+        var el = document.getElementById("f_" + missing[0].name); if (el) el.focus();
+        copied.textContent = "Please add: " + missing.map(function(f){ return f.label.replace(/\s*\(.*\)$/, ""); }).join(", ");
+        return;
+      }
+      copied.textContent = "";
+      send.href = mailtoHref();
+      setTimeout(function(){ showFallback(); }, 1200);
+    });
+    form.appendChild(send);
+    var hint = document.createElement("p"); hint.className = "hint";
+    hint.textContent = o.id === "margevue" ? "Attach one recent supply-house statement to the email before sending." : "Free, 15 minutes, no obligation.";
+    form.appendChild(hint);
+    fallback.classList.remove("show"); fallback.textContent = ""; copied.textContent = "";
+    refreshLinks();
+    drawer.hidden = false; scrim.hidden = false;
+    requestAnimationFrame(function(){ body.classList.add("open"); });
+    setTimeout(function(){ var first = form.querySelector("input"); if (first) first.focus({preventScroll:true}); }, 240);
+  }
+  function closeDrawer(){
+    body.classList.remove("open");
+    setTimeout(function(){ drawer.hidden = true; scrim.hidden = true; }, 220);
+    if (lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
+  }
+  function showFallback(){
+    fallback.textContent = "If your email app didn't open, send this to " + cfg.contact.email + ":\n\nSubject: " + current.email_subject + "\n\n" + messageText();
+    fallback.classList.add("show");
+  }
+  function copyText(t){
+    if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(t);
+    return new Promise(function(res, rej){
+      var ta = document.createElement("textarea"); ta.value = t; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy") ? res() : rej(); } catch (e) { rej(e); }
+      document.body.removeChild(ta);
+    });
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll("a.option"), function(a){
+    a.addEventListener("click", function(e){
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      openDrawer(a.getAttribute("data-option"), a);
+    });
+  });
+  form.addEventListener("submit", function(e){ e.preventDefault(); });
+  document.getElementById("close").addEventListener("click", closeDrawer);
+  scrim.addEventListener("click", closeDrawer);
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && body.classList.contains("open")) closeDrawer(); });
+  copyBtn.addEventListener("click", function(){
+    if (!current) return;
+    copyText("To: " + cfg.contact.email + "\nSubject: " + current.email_subject + "\n\n" + messageText()).then(function(){
+      copied.textContent = "Copied. Paste it into an email to " + cfg.contact.email + ".";
+    }, function(){ showFallback(); copied.textContent = "Copy didn't work here. The request is shown below."; });
+  });
+})();
+</script>
+</body>
+</html>
